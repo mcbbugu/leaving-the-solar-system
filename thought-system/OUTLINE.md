@@ -74,3 +74,5 @@
 2026-12-11 · [BookFn-P4a](reviews/LS-BookFn-P4a-mission-scout-braking.md)：U017–019有界审查，7222项独立核查，强化121年轨迹最终制动条件及86g质量分配，候选未采纳。P4b U020–021，P4c U025–026，P5全局终验准备依实际结果；不冻结目录或发布。
 
 2026-12-11 · [BookFn-P4b](reviews/LS-BookFn-P4b-science-and-infrastructure.md)：U020–021有界审查，1867项独立核查，保留观测/证据/服务边界及四处未采纳候选。P4c U025–026与路线综合，之后P5全局终验准备；不冻结目录或发布。
+
+2026-12-11 · [BookFn-P4c](reviews/LS-BookFn-P4c-launch-and-integrated-case.md)：U025–026有界审查与六类任务综合，2788项独立核查。P1–P4固定26篇分块覆盖完成；下一P5a整合修订清单并核锚点，随后按实际结果全局逻辑、异议、引注与媒体/计算终验。未冻结正式章界或发布。
