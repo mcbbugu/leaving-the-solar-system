@@ -1,0 +1,40 @@
+{
+  "count": 159,
+  "parameters": {
+    "g": 9.81,
+    "H": 1.8,
+    "gradientLimit": 0.01,
+    "rpmLimit": 2,
+    "allowableSpecificStressJPerKg": 50000
+  },
+  "rMinSpin": 223.6411825945501,
+  "rMinGrad": 180,
+  "rMin": 223.6411825945501,
+  "rMax": 5096.83995922528,
+  "rows": [
+    {
+      "radiusM": 56,
+      "rpm": 3.99679498915381,
+      "headFootDifferencePercent": 3.2142857142857144,
+      "ringToPayloadMassRatio": 0.011109259657711205
+    },
+    {
+      "radiusM": 224,
+      "rpm": 1.998397494576905,
+      "headFootDifferencePercent": 0.8035714285714286,
+      "ringToPayloadMassRatio": 0.045969086174464296
+    },
+    {
+      "radiusM": 1000,
+      "rpm": 0.9458143213010684,
+      "headFootDifferencePercent": 0.18,
+      "ringToPayloadMassRatio": 0.24409056979348095
+    },
+    {
+      "radiusM": 4000,
+      "rpm": 0.4729071606505342,
+      "headFootDifferencePercent": 0.045,
+      "ringToPayloadMassRatio": 3.646840148698885
+    }
+  ]
+}
