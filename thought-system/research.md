@@ -27,3 +27,7 @@
 ## LS-U004（2026-12-11）
 
 [注23–30](research/LS-U004-notes.md)与[正文](../chapters/004-carried-energy-and-heat.md)。KA/ODC：JPL MMRTG历史设计资料与NASA半衰期、KRUSTY地面试验/40kW项目目标，NASA Thermal Control HTML，OpenStax卡诺与热辐射、NIST常数；NASA TN D-472 1960原PDF解析式(7)–(10)，两次截图失败（不使用图中数据）；Wang等2022 Energy Reports原刊摘要/书目，全文未获。比较真实地面试验、模型、未来设计目标；JS实际复算，初始整数断言误差已修订为近似比例。进一步研究系统质量/寿命、运动和推进约束；不宣称穷尽最新研究。
+
+## LS-U005（2026-12-11）
+
+[注31–37](research/LS-U005-notes.md)与[正文](../chapters/005-cost-of-speed.md)。KA/ODC：2023Brandt等Interstellar Probe原刊§7.3–7.4及可靠性相关段、2022IEEE摘要，NASA Voyager历史快照与引力辅助官方HTML，OpenStax相对论能量/时间及经典净功，2017Heller/Hippke原刊HTML摘要/§2.2/3/5相关原文。非完整全文/系统综述；不采用PDF或图中数据。新增低速任务能量权衡及媒体模型，V8复算通过；实际推进、载体质量、外部动力、制动、寿命待核。

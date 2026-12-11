@@ -34,3 +34,6 @@
 ## 科学图解与交互阅读的持久化（2026-12-11，作者授权）
 
 已回补U001–U004，[媒体索引](../media/README.md)及[实际审查](reviews/LS-MEDIA-001-review.md)。上游固定 759e25e54c0bbe9f71e8f306d41405273c812a7c；不增层、不修改上游。以后每批正文的真实有效图解、交互、动画（如果有）及科学图像默认与正文同批保存。每项保留稳定ID、原文锚点、证据、模型/输入/假设、默认静态图、源码/复算、版权/署名、无法使用交互时的充分阅读路径。无认识职责不强制生成；图片不可归档时标真实状态。复用ParagraphFn/SectionFn/RCRM/CYM及AR/PER/CCP；不宣称阅读效果或浏览器已实测，无独立网页部署或博客发布授权。当前媒介单元仅表达与持久化，不计科学增量；下一科学任务仍Q007。
+
+
+2026-12-11 · 上游 835aa58bb0e41c2971328c55050da46ea3bc799b 新增[RCRM/CER](https://github.com/mcbbugu/explorability-of-existence/blob/835aa58bb0e41c2971328c55050da46ea3bc799b/thought-system/reader-cognitive-resource-management.md)套话语境复核，继承至本书：对当前交付正文实际定位和重构无职责否定表达，保留关键非蕴涵、反例及证据限定，不设禁词或词频配额。见[U005审查](reviews/LS-U005-review.md)。不修改上游。

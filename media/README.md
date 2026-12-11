@@ -16,14 +16,15 @@
 | [LS-U001](../chapters/001-meaning-of-leaving.md) | [太阳二体逃逸速度曲线](../media/figures/escape.svg) | [引注](../thought-system/research/LS-U001-notes.md) |
 | [LS-U003](../chapters/003-sunlight-and-energy.md) | [累计太阳能积分收敛曲线](../media/figures/harvest.svg) | [引注](../thought-system/research/LS-U003-notes.md) |
 | [LS-U004](../chapters/004-carried-energy-and-heat.md) | [发电余热与整船排热](../media/figures/heat.svg) | [引注](../thought-system/research/LS-U004-notes.md) |
+| [LS-U005](../chapters/005-cost-of-speed.md) | [速度的两种代价](figures/speed-cost.svg) · [实验源码入口](labs/index.html#speed-cost) | [引注](../thought-system/research/LS-U005-notes.md) |
 
 静态图均为本书模型或概念示意，不是NASA遥测。全部图与实验的稳定ID、默认值、对应原文及限制见 [manifest.json](manifest.json)。[图像来源与许可](images/README.md) 单独记录；官方照片与艺术概念图使用已核URL，原始JPG二进制仍待下载。不可用网络时不影响论证。
 
 ## 维护
 
 - `node media/labs/test.cjs`：独立计算、边界状态、默认值及非有限数检查。
-- `node media/labs/build-static.cjs`：用相同纯JS模型重建十二个SVG，避免不同载体公式漂移。
-- 浏览器打开 `media/labs/index.html`：八项实验；时间轴有显式播放、暂停、拖动和恢复默认值。尊重减少动态效果设置；所有默认数值可回到书稿的计算依据。无自动播放。无需安装 npm 包。
+- `node media/labs/build-static.cjs`：用相同纯JS模型重建十三个SVG，避免不同载体公式漂移。
+- 浏览器打开 `media/labs/index.html`：九项实验；时间轴有显式播放、暂停、拖动和恢复默认值。尊重减少动态效果设置；所有默认数值可回到书稿的计算依据。无自动播放。无需安装 npm 包。
 - 浏览器/读者测试尚未完成。提交时的V8验证范围见[实际审查](../thought-system/reviews/LS-MEDIA-001-review.md)。
 
 ## 后续书稿默认契约（作者2026-12-11授权）

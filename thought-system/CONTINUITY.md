@@ -14,3 +14,6 @@
 
 
 2026-12-11 · LS-MEDIA-001：作者授权回补首四单元交互及图片并纳入后续默认交付。输入main ee542d94e9d84bf22e778dd69acec9ad8d663fc9，上游 759e25e54c0bbe9f71e8f306d41405273c812a7c（差异无规范更新）。12个本地SVG、8个交互实验、同源模型与构建/测试脚本、媒体manifest及4条核实的JPL官方图片来源；外部原图二进制下载阻断未归档，留下载/验收路径。四篇正文仅增加媒体片段，剥离后与原稿完全一致。V8 217项断言通过；浏览器/独立读者实测开放；无部署及博客发布。见[审查](reviews/LS-MEDIA-001-review.md)。下一科学任务LS-Q007不变。
+
+
+2026-12-11 · LS-U005：输入main b0e25143ecea49b11acc7b4682f470b32ad918f3、上游 835aa58bb0e41c2971328c55050da46ea3bc799b；继承CER最新修订。读U004与A12–14、媒体契约。[正文](../chapters/005-cost-of-speed.md)、[注31–37](research/LS-U005-notes.md)、[计算](../calculations/LS-U005-results.txt)、[审查](reviews/LS-U005-review.md)。实际核2023Interstellar Probe、OpenStax、NASA引力辅助、2017光帆原刊HTML；低速模型E=mv²/2+PD/v及v*，期限与动能对照，制动区别。新增第9项交互/第13张SVG，56项本轮模型断言通过；未重跑旧217项、未做浏览器读者实测。首次组合调用超限后HEAD未变，分块暂存完整树再快进。原有正文不变；下一Q008动量交换/推进质量，Q007整体open。无改上游、其他著作或博客。

@@ -1,0 +1,11 @@
+# LS-U005 · 引注与核查范围
+
+2026-12-11。延续U001–U004编号1–30；使用实际核查的原刊HTML、NASA HTML与本书计算，不分析检索返回的PDF。
+
+31. Brandt, P. C. et al. (2023), [Future Exploration of the Outer Heliosphere and Very Local Interstellar Medium by Interstellar Probe](https://doi.org/10.1007/s11214-022-00943-x), Space Science Reviews 219, 18. 核原刊HTML §7.3–7.4（约7 AU/yr、跨日球层、轨迹取舍）及§7可靠性相关段（50年设计寿命）。属任务概念，不是已飞行任务或50年保证。另核2022 [Practical Interstellar Probe Concepts: Mission Study Results](https://ieeexplore.ieee.org/abstract/document/9843339) 摘要，未通读全文。
+32. NASA [Voyager 1](https://science.nasa.gov/mission/voyager/voyager-1/)，核2024-08-21历史快照17.0 km/s日心速度；4.24光年尺度、AU及Julian year复用注7–8。7 AU/yr约33.19 km/s，4.24光年按7 AU/yr约3.8万年；固定距离除速，不预测实航线。
+33. OpenStax, University Physics Volume 1, [§7.3 Work-Energy Theorem](https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem)，核HTML净功等于动能变化、减速为负功。固定质量、指定惯性参考系，忽略势能和其他自由度。不将净功等同推进剂成本。
+34. OpenStax, University Physics Volume 3, [§5.9 Relativistic Energy](https://openstax.org/books/university-physics-volume-3/pages/5-9-relativistic-energy) 与 [§5.3 Time Dilation](https://openstax.org/books/university-physics-volume-3/pages/5-3-time-dilation)，核HTML公式、低速极限、固有时。匀速段t=D/v，船上τ=t/γ；不外推加减速轨迹。
+35. [本书复算](../../calculations/LS-U005.cjs)及[结果](../../calculations/LS-U005-results.txt)，共享[媒体模型](../../media/labs/speed-cost.js)。SI常数c=299792458 m/s、Julian year=31557600 s，D=4.24*c*year。相对论动能用数值稳定的γ−1=β²/[sqrt(1−β²)(1+sqrt(1−β²))]。经典账目E=mv²/2+PD/v仅固定质量、低速、恒负载、匀速、无制动回收或额外制动能耗；不计其他系统及实际推进。E''>0给唯一数学最小点，若速度受限须在可行域重新求最小。图中10–15000 km/s最高约0.05c，经典动能误差约0.19%；相对论表另算。100年限制的0.0424c及22.47 TWh是固定端点瞬时加减速极限的最低匀速速度与对应动能，不是完整旅程成本。
+36. NASA [Basics of Space Flight: Chapter 4, Trajectories](https://science.nasa.gov/learn/basics-of-space-flight/chapter4-1/) 的Gravity Assist Trajectories段及 [A Gravity Assist Primer](https://science.nasa.gov/learn/basics-of-space-flight/primer/)，核HTML伽利略号/木卫一减能与节省推进剂叙述。未重算实际轨迹；多体能量交换不等于无代价推进。
+37. Heller, R. & Hippke, M. (2017), [Deceleration of High-velocity Interstellar Photon Sails into Bound Orbits at α Centauri](https://doi.org/10.3847/2041-8213/835/2/L32), ApJL 835 L32. 核原刊HTML摘要、§2.2、§3、§5的可见原文；辐射压力+引力、帆面质量密度、材料和轨迹条件。未逐图、全文或代码复算，不采用其具体速度与面积作为本书工程参数。理论研究H/T，未宣称实现。

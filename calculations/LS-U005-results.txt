@@ -1,0 +1,58 @@
+{
+  "default": {
+    "mass": 1,
+    "load": 1,
+    "logSpeed": 2.4771212547196626,
+    "v": 300.0000000000001,
+    "optimalSpeed": 342.31834636332076,
+    "kinetic": 12.50000000000001,
+    "loadEnergy": 37.14212704050238,
+    "total": 49.642127040502395,
+    "years": 4237.066739733332,
+    "optimal": {
+      "kinetic": 16.275256980127562,
+      "loadEnergy": 32.55051396025512,
+      "total": 48.82577094038268,
+      "years": 3713.268761151622
+    }
+  },
+  "relativity": [
+    {
+      "beta": 0.001,
+      "earthYears": 4240,
+      "shipYears": 4239.997879999471,
+      "K_TWh": 0.012482720177830045,
+      "gamma": 1.0000005000003749
+    },
+    {
+      "beta": 0.01,
+      "earthYears": 424,
+      "shipYears": 423.9787994699735,
+      "K_TWh": 1.2483647097124089,
+      "gamma": 1.0000500037503126
+    },
+    {
+      "beta": 0.1,
+      "earthYears": 42.4,
+      "shipYears": 42.18746733332068,
+      "K_TWh": 125.77118204822823,
+      "gamma": 1.005037815259212
+    },
+    {
+      "beta": 0.9,
+      "earthYears": 4.711111111111111,
+      "shipYears": 2.053525724512495,
+      "K_TWh": 32309.183618387004,
+      "gamma": 2.294157338705618
+    },
+    {
+      "beta": 0.0424,
+      "earthYears": 100,
+      "shipYears": 99.91007156438233,
+      "K_TWh": 22.47122113626405,
+      "gamma": 1.0009000937964467
+    }
+  ],
+  "assertions": 56
+}
+PASS: V8 execution of the same functions serialized in media/labs/speed-cost.js.

@@ -2,7 +2,7 @@
   "version": 1,
   "scope": "Leaving the Solar System only",
   "baseline": "ee542d94e9d84bf22e778dd69acec9ad8d663fc9",
-  "sourceVersion": "759e25e54c0bbe9f71e8f306d41405273c812a7c",
+  "sourceVersion": "835aa58bb0e41c2971328c55050da46ea3bc799b",
   "figures": [
     {
       "id": "travel",
@@ -176,6 +176,23 @@
       "fallback": "media/figures/heat.svg",
       "caption": "发电余热与整船排热",
       "limitations": "仅稳态、全船内耗散且无其他能量出入"
+    },
+    {
+      "id": "speed-cost",
+      "unit": "LS-U005",
+      "chapter": "chapters/005-cost-of-speed.md",
+      "evidence": "thought-system/research/LS-U005-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/speed-cost.js",
+      "interactive": "media/labs/index.html#speed-cost",
+      "fallback": "media/figures/speed-cost.svg",
+      "defaults": {
+        "mass": 1,
+        "load": 1,
+        "logSpeed": 2.4771212547196626
+      },
+      "caption": "改变保留质量、持续负载和巡航速度，观察两项能量需求的权衡。",
+      "limitations": "固定4.24光年，低速牛顿模型，恒质量与负载，匀速，理想加速、制动不回收且不另计制动动力。忽略加减速时间、引力、推进剂和供能设备质量变化及损失；两项能量账目非真实燃料成本。双对数轴。"
     }
   ],
   "externalImages": [
@@ -239,5 +256,6 @@
       "policy": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
-  ]
+  ],
+  "latestMediaUnit": "LS-U005"
 }

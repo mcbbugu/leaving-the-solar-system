@@ -19,3 +19,5 @@
 ## 科学图解与交互阅读
 
 [本书图解、实验、来源及许可索引](media/README.md) · [离线实验页面源码](media/labs/index.html)（下载仓库后在浏览器打开，GitHub文件浏览器不执行HTML）。
+
+- [续稿：速度的代价](chapters/005-cost-of-speed.md)（LS-U005；动能、任务时长及抵达状态）
