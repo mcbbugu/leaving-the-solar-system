@@ -67,3 +67,7 @@
 ## LS-U014（2026-12-11）
 
 [注84–90](research/LS-U014-notes.md)与[恢复重建正文](../chapters/014-preserving-and-continuing-life.md)。核2020/2026长期种子保存HTML，2017长时演化作者稿HTML，2005海草实验HTML方法及结果，2024等位基因变化与2014保护建议原刊摘要；Wright1931仅原刊身份，未分析PDF，独立二项抽样公式与变规模乘积。下一Q017人口学等。
+
+## LS-U015（2026-12-11）
+
+[注91–96](research/LS-U015-notes.md)与[正文](../chapters/015-born-on-the-ship.md)。核HERITAGE预印本/期刊摘要，2011人口惯性PubMed与可见HTML（直开PMC验证码）、Leslie/Keyfitz身份，2025生殖伦理原刊可见段（直开失败）和PubMed、2026综述摘要、WHO/UNFPA权利HTML。未读PDF或重跑HERITAGE。独立四年龄组模型、守恒量、收敛及容量反例；真实生殖和治理不作推断。下一Q018知识技能与实际能力。

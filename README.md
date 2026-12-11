@@ -39,3 +39,5 @@
 - [续稿：如何让一个生态系统活过一千年？](chapters/013-ecosystem-recovery.md)（LS-U013；生态动力学、扰动与恢复）
 
 - [续稿：保存生命与延续生命](chapters/014-preserving-and-continuing-life.md)（LS-U014；种质储备、遗传漂变与生态功能）
+
+- [续稿：在飞船上出生的一代人](chapters/015-born-on-the-ship.md)（LS-U015；人口年龄结构、容量历程与跨代任务判据）

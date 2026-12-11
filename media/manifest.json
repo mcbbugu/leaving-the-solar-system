@@ -352,6 +352,23 @@
       },
       "caption": "理想中性模型中恒定有效大小与开头瓶颈后规模恢复的预期杂合度",
       "limitations": "理想二倍体Wright–Fisher抽样；中性位点，无突变、迁入、选择；世代互不重叠。展示预期杂合度相对初值，不是物种存活概率、实际人数、等位基因数或功能可靠性。瓶颈在最初若干代，之后恢复到常态有效大小，未使用种质补充。所有数值均为假设，非实际飞船设计。"
+    },
+    {
+      "id": "population-momentum",
+      "unit": "LS-U015",
+      "chapter": "chapters/015-born-on-the-ship.md",
+      "evidence": "thought-system/research/LS-U015-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/population-momentum.js",
+      "interactive": "media/labs/index.html#population-momentum",
+      "fallback": "media/figures/population-momentum.svg",
+      "defaults": {
+        "skew": 100,
+        "capacity": 170,
+        "years": 200
+      },
+      "caption": "同初始人数和递推规则，不同年龄结构的普查人口历程与容量反例",
+      "limitations": "四个20年年龄组；假设前三组全数进入下一组，最后一组全部退出；按起始成人组计入下一普查时的新增人数0.75A+0.25B。无迁移、无其他死亡，年龄粗分、系数固定且为任意假设。连续数值是模型人口期望/量级，非逐人预测；仅比较普查时点，不能断言区间峰值或真实生命保障。系数不是对个人的生育要求，年龄也不规定劳动能力。"
     }
   ],
   "externalImages": [
@@ -416,5 +433,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U014"
+  "latestMediaUnit": "LS-U015"
 }

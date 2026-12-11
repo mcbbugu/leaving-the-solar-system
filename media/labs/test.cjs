@@ -8,6 +8,7 @@ const H=require("./shield-geometry.js");H.install(M);
 const RC=require("./repair-continuity.js");RC.install(M);
 const FR=require("./factory-restart.js");FR.install(M);
 const CL=require("./carbon-loop.js");CL.install(M);
+const DM=require("./population-momentum.js");DM.install(M);console.log("PASS: "+DM.checks()+" demography-specific checks");
 const G=require("./genetic-continuity.js");G.install(M);console.log("PASS: "+G.checks()+" genetics-specific checks");
 const ER=require("./ecosystem-recovery.js");ER.install(M);console.log("PASS: "+ER.checks()+" recovery-specific checks");console.log("PASS: "+CL.checks()+" carbon-specific checks");console.log("PASS: "+FR.checks()+" factory-specific checks");console.log("PASS: "+RC.checks()+" repair-specific checks");console.log("PASS: "+H.checks()+" shield-specific checks");console.log("PASS: "+I.checks()+" medium-specific checks");console.log("PASS: "+B.checks()+" beam-specific checks");console.log("PASS: "+P.checks()+" propulsion-specific checks");console.log("PASS: "+S.checks()+" speed-specific checks");
 function runChecks(M){
