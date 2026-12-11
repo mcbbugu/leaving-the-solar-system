@@ -12,3 +12,5 @@
 - [续稿：一艘飞船能够带走多少地球？](chapters/002-conditions-and-deadlines.md)（LS-U002；供给与响应时限）
 
 - [续稿：太阳仍然照耀着我们](chapters/003-sunlight-and-energy.md)（LS-U003；太阳能与储能的距离约束）
+
+- [续稿：黑暗中的炉火](chapters/004-carried-energy-and-heat.md)（LS-U004；携带式供电、寿命及散热）

@@ -23,3 +23,7 @@
 ## LS-U003（2026-12-11）
 
 [注18–22](research/LS-U003-notes.md)及[正文](../chapters/003-sunlight-and-energy.md)。实际KA/ODC：NASA Goddard TSI（HTML），Kopp 2025原刊综述摘要及§1相关可见段，JPL Juno入轨Quick Facts和逆平方教学HTML，NASA RPS/Voyager设备资料，2026-04-17实际任务报告。检索：total solar irradiance 1361、Juno solar array watts Jupiter、Voyager RTG、inverse square spacecraft、low intensity low temperature photovoltaics（PDF结果未用于论证）；未完整审太阳电池LILT与老化或实时遥测。实际模型SI积分及储能峰值，证据限制见审查。后续携带能源、热控、材料寿命、真实质量/功率与轨迹为Q006或其依赖；未预设系统技术路线。
+
+## LS-U004（2026-12-11）
+
+[注23–30](research/LS-U004-notes.md)与[正文](../chapters/004-carried-energy-and-heat.md)。KA/ODC：JPL MMRTG历史设计资料与NASA半衰期、KRUSTY地面试验/40kW项目目标，NASA Thermal Control HTML，OpenStax卡诺与热辐射、NIST常数；NASA TN D-472 1960原PDF解析式(7)–(10)，两次截图失败（不使用图中数据）；Wang等2022 Energy Reports原刊摘要/书目，全文未获。比较真实地面试验、模型、未来设计目标；JS实际复算，初始整数断言误差已修订为近似比例。进一步研究系统质量/寿命、运动和推进约束；不宣称穷尽最新研究。
