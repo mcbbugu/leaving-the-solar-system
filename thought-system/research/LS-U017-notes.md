@@ -1,0 +1,8 @@
+# LS-U017 · 引注103–106
+
+- [103] NASA Science Editorial Team, “NASA’s Voyager 1 Sending Data to Earth Again,” 2026-12-10, https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/ 。实际核HTML L240–257：12月8日工程遥测恢复，11月14日数据中断、载波仍在；重置FDS并校正状态向量，1981记录提供帮助；故障根因尚调查，科学数据尚未恢复；单程约一个光日。更新为与U010的2023–2024故障不同事件，说明A04/A07/A48可在同一实例中承担职责，不声称完全恢复或新原因已经查明。
+- [104] NASA Systems Engineering Handbook, web §4.1 Stakeholder Expectations Definition, https://www.nasa.gov/reference/4-1-stakeholder-expectations-definition/ 。实际核HTML §§4.1.1.2.4–2.7、2.9、4.1.1.3，包括运行概念、任务阶段、异常与地面/空间职责、成功判据和可追溯性。采用已有工程方法，不冒称原创理论；未分析PDF。
+- [105] NASA Science, Interstellar Mission, https://science.nasa.gov/mission/voyager/interstellar-mission/ 。实际核官方HTML及摘要：Voyager 1/2分别2012/2018进入星际介质。延续U001日球层顶与引力边界区分，不推断已抵达另一恒星或离开奥尔特云。
+- [106] Brandt et al. (2023), Future Exploration of the Outer Heliosphere and Very Local Interstellar Medium by Interstellar Probe, Space Science Reviews 219:18, https://doi.org/10.1007/s11214-022-00943-x 。实际回读原刊HTML L605–621、705–718、739–741：50年名义寿命约375 AU、研究方案估计可运行至550 AU、1000 AU通信子系统设计；寿命末期两台设想的NextGen RTG共300 W电、所有子系统同时工作73 W余量为方案研究估计。相关2022运行概念会议论文摘要 https://doi.org/10.1109/AERO53065.2022.9843219 同样区分50年寿命与1000 AU能力要求。非已发射/批准/完成任务或真实设备寿命保证。未重审所有设计数据，不分析PDF。
+
+T/F：四任务为有条件的成功判据示例，非穷尽分类或技术优劣排名。集合交集陈述为基本逻辑：在相同设计域中，各要求存在各自满足者不蕴涵同一设计满足所有要求。0.7+0.7>1是假定同一母线、同一必须并发时段、无储能/其他供电的反例；错峰只有各期限允许才可改变。未给出真实飞船参数或新工程可行性证明。使用静态表/文字即足以表达，不为媒体配额添加新交互。

@@ -75,3 +75,7 @@
 ## LS-U016（2026-12-11）
 
 [注97–102](research/LS-U016-notes.md)与[正文](../chapters/016-inheriting-capabilities.md)。核2025技能元分析PubMed摘要（直开验证码），NASA HRR 2025任务HTML、2020地面阶段NTRS HTML，2024 AMOS两份NTRS摘要/HTML，1935 Hall身份、2026 Cameron原刊HTML可见定理/概要。未分析PDF、全样本或原始图像。独立4×4资格矩阵/全子集判据与全排列核查，训练小时示例；真实能力开放，返回路线综合Q019。
+
+## LS-U017（2026-12-11）
+
+[注103–106](research/LS-U017-notes.md)、[正文](../chapters/017-what-to-take-with-us.md)与[跨单元组合审查](reviews/LS-Q019-01-composition-review.md)。实核NASA 2026-12-10 Voyager工程遥测新事件HTML、NASA运行概念与任务判据HTML、Voyager任务HTML、Brandt 2023原刊设计/寿命/通信/同时功率相关段及2022会议摘要；非完整方案验证。无新定量模型或媒体资产，下一Q020信息时限与目的地观测。
