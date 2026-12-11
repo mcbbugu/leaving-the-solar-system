@@ -2,7 +2,7 @@
   "version": 1,
   "scope": "Leaving the Solar System only",
   "baseline": "ee542d94e9d84bf22e778dd69acec9ad8d663fc9",
-  "sourceVersion": "c0195e3b2de4b75c27fb0f90c38e7e3dc33a6f0b",
+  "sourceVersion": "a1184ee4f6f1812c663f0015754e445e18572be2",
   "figures": [
     {
       "id": "travel",
@@ -228,6 +228,24 @@
       },
       "caption": "改变假想光束的发射功率、耦合距离尺度和总质量，观察固定传播条件下的动能上界。",
       "limitations": "固定惯性系，理想反射帆从静止出发，不回收反射光。假定截获比例上界 f=1（z≤L）、(L/z)²（z>L），L为抽象耦合尺度，非实际光学系统设计。忽略引力、指向、热、结构、制动与其他能量/动量交换。动能、速度均为上界而非轨迹预测。"
+    },
+    {
+      "id": "medium-exposure",
+      "unit": "LS-U008",
+      "chapter": "chapters/008-interstellar-medium.md",
+      "evidence": "thought-system/research/LS-U008-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/medium-exposure.js",
+      "interactive": "media/labs/index.html#medium-exposure",
+      "fallback": "media/figures/medium-exposure.svg",
+      "defaults": {
+        "beta": 0.1,
+        "density": 0.2,
+        "distance": 4.24,
+        "diameter": 10
+      },
+      "caption": "比较固定航程下的粒子总数、累计入射动能、船上单位时间入射功率，并改变假想尘埃直径。",
+      "limitations": "均匀静止介质、1 m²迎风截面、直线匀速、无偏转，氢质量取质子质量近似；球形尘埃密度假设3000 kg/m³。三条曲线各自除以同密度、同航程、0.1c时的值。只计几何遭遇和入射动能，不估计实际沉积热、损伤、尘埃丰度或失效概率。"
     }
   ],
   "externalImages": [
@@ -292,5 +310,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U007"
+  "latestMediaUnit": "LS-U008"
 }

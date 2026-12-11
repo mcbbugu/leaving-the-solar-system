@@ -23,3 +23,6 @@
 
 
 2026-12-11 · LS-U007：输入main 57c5ad55ba953685a0d72a28ba665445e743f69f、上游 c0195e3b2de4b75c27fb0f90c38e7e3dc33a6f0b；无架构条款更新，继承MTR/CER。恢复U006、A18–20及U005制动职责。[正文](../chapters/007-engine-left-behind.md)、[注42–48](research/LS-U007-notes.md)、[计算](../calculations/LS-U007-results.txt)、[审查](reviews/LS-U007-review.md)。实际核JAXA IKAROS、OpenStax、Kipping 2017原刊和2018勘误、Parkin 2018及2025/2026论文摘要/可见原文；单次反射累计能量与动量守恒，规定截获上界下的有限空间功积分，区别外部供能与动量、制动职责。新增第11项交互、第15张SVG；249项同源模型断言通过，未重跑旧测试或做浏览器/独立读者验收。Q009实际设施与制动仍open，下一Q010转入各种高速推进路线共通的星际介质风险。未改旧正文、上游、其他著作或博客。历史4张JPL原图仍未离线归档。
+
+
+2026-12-11 · LS-U008：输入main 10c38d8a127817f57df30af5f0ecbcf492083d09、上游 a1184ee4f6f1812c663f0015754e445e18572be2；三次上游提交未改架构规范，继承MTR/CER等。恢复U007、A15/A21–23、Q010。[正文](../chapters/008-interstellar-medium.md)、[注49–53](research/LS-U008-notes.md)、[计算](../calculations/LS-U008-results.txt)、[审查](reviews/LS-U008-review.md)。核Swaczyna等2020局部中性氢推断及误差、NIST常数、Hoang等2017损伤研究摘要、Baalmann等2025 Ulysses尘埃研究摘要；部分原刊访问失败，未核全文或图表。独立验证固定几何柱体N=nAD、固有时通量与计数闭合、累计入射动能/入射功率、假想尘埃尺寸三次方及条件泊松遭遇。不将入射量全数作为沉积热或损伤、不填真实失效概率。新增第12项交互、第16张SVG；同源模型644项断言通过，未重跑旧测试或做独立浏览器/读者验收。下一Q011材料响应与屏蔽质量反馈，真实航线及材料仍open。旧4项JPL JPEG归档缺口仍在；不改旧正文、上游、其他著作或博客。

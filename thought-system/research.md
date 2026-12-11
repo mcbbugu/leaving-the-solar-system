@@ -39,3 +39,7 @@
 ## LS-U007（2026-12-11）
 
 [注42–48](research/LS-U007-notes.md)与[正文](../chapters/007-engine-left-behind.md)。实际KA：JAXA 2010 IKAROS官方HTML、OpenStax辐射压力及有限孔径衍射、Kipping 2017原刊§2.1和2018光行时勘误、Parkin 2018原刊及预印本摘要、Michaeli等2025原刊摘要、Sengupta等2026评估摘要/Highlights；另定位2026光帆稳定性理论摘要。未分析PDF或宣称全文通读。物理实证、理论模型、工程概念分开；独立复算光能动量关系和固定传播力积分上界，不作实际光学设计。下一Q010查星际气体与尘埃、高速材料损伤及统计不确定性。
+
+## LS-U008（2026-12-11）
+
+[注49–53](research/LS-U008-notes.md)与[正文](../chapters/008-interstellar-medium.md)。KA：Swaczyna等2020 ApJ原刊检索摘要/相关讨论和Princeton摘要；NIST CODATA质子质量与能量；Hoang等2017 Harvard DASH与arXiv摘要；Baalmann等2025 A&A检索摘要及ETH摘要。部分原刊直接访问失败，未核PDF或图表。区分局部中性氢估计与假想全程均匀密度；独立推导船系入射功率、固有时及总数闭合；颗粒尺寸三次方和条件泊松，不代入实际失效概率。材料损伤、阻止/次级辐射、结构寿命与屏蔽需下一Q011另证。
