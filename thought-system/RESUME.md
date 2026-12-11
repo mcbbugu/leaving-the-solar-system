@@ -18,8 +18,10 @@ BookFn-P3a reviewed：[审查](reviews/LS-BookFn-P3a-repair-industry-ecology.md)
 
 BookFn-P3b reviewed：[审查](reviews/LS-BookFn-P3b-generations-and-capability.md)，输入 main 8cf3eea76f0041f110e3456e8c54378b9faf71cb，上游 ec19bcd469ca96d629de70b0222fe6cf8d5d8f8a。实读 U014–016 全文、注84–102/A42–50 及相关媒体和模型。278 项独立算术/守恒/岗位核查；U015 第二配置 60 年普查低于 170 后 80 年再次超出；U016 核 AMOS 2026 正式版，限制为评定图像的特定在轨概念验证，不是普遍资格或诊疗证据。登记三项候选，未改原文；保留 U014 原逐字稿缺口、实际生殖/照护可行性及独立终验。跨单元以同一任务时段统合材料、生活资源、合格履职和独立验收。不增正文、引注、交互或图。
  
-下一原子任务 **BookFn-P4（U017–021、U025–026 路线与系统接口）**：核实际 HEAD、上游及并行；按必要负担分批回读，分别沿路线核能源、防护、维修、耗材、回传、建成条件与时间轴；只有确需跨代的任务继承 P3 的条件，不能并到所有路线。登记证据和修订候选，随后 P5 全局终验准备；不预设通过，不改旧正文、旧图或正式注号。原4JPEG、U014原候选缺失、U019残余速度、会话交互、旧套件及独立验收缺口保留。
+BookFn-P4a reviewed：[审查](reviews/LS-BookFn-P4a-mission-scout-braking.md)，输入main 7707cbfb8e6f0146823db76879e3560d2bae57aa，上游ec19bcd469ca96d629de70b0222fe6cf8d5d8f8a（identical）。继承实际已提交P3b审查，26正文与P3a后版本一致。实读U017–019全文、103–119引注/A51–59及相关代码/媒体，定向核NASA 2026-12-10官方搜索正文、ConOps HTML、Brandt2023、Suárez Mascareño2025/Damonte2026作者摘要、MNRAS题名/作者（200ppm定位失败）、Messerschmitt2020、Heller两篇2017原刊检索及v2 HTML、Campbell2026原刊检索结果（尺寸未重核）；未分析PDF或重现轨迹。7222项独立时序/算术断言（1440组参数格点）。U019的121年依最终制动，原[115]§III.1为1280km/s、§II.2.1/结论为1270，保留差异，不臆测原因；优化版76+9+1=86g，10g是附加总预算而非科学载荷。四项修订候选未采纳，正文及媒体不改。P4a返回。
+
+下一原子任务 **BookFn-P4b（U020–021，飞掠证据与先遣基础设施）**：先核实际HEAD/上游及并行进度，固定两篇正文blob，全文回读注120–130/A60–65及相关计算/媒体。审查不同位置与时间的可辨识性、证据任务与完整回传、分布式探测及地面支持；先遣设施实际已部署这一初始条件、供电/接收时间窗、储能与负载闭合，禁止把名义硬件拼为实际系统。明确U020会话交互未归档的事实，登记必要待修，不新增长篇或同构模型。随后P4c固定U025–026，核启动/移动信号/同设计贯通，并归并全部P4路线任务边界。P5全局终验准备依实际结果；P1/P2/P3/P4a候选未采纳，保留原4JPEG、U014原候选、U019待修、旧套件、独立验收及伦理缺口；未授权不改历史正文，不冻结目录或预设完成。
 
 CCP §3.1：每单元复验后及重型步骤前实际continue/narrow/handoff；5/3仅复核提示，容量未知不虚构。读取实际最新HEAD及上游，缩小范围恢复；并发前移以最新状态为准。不改旧正文、上游、其他著作、公开可见性或博客；不冻结目录、设字数或提前宣告完结。ChapterFn/PartFn/BookFn终验open。
 
-固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、CONTINUITY；读取mcbbugu/explorability-of-existence实际最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进；若无更新，从BookFn-P4继续，遵循父问题返回、CYM、中文、证据区分及RMW，逐单元审查、原子提交、复验，不预设大纲/结论、不改旧文或其他著作、不发布博客；达到迁移条件给完整交接指令。
+固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、CONTINUITY；读取mcbbugu/explorability-of-existence实际最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进；若无更新，从BookFn-P4b继续，遵循父问题返回、CYM、中文、证据区分及RMW，逐单元审查、原子提交、复验，不预设大纲/结论、不改旧文或其他著作、不发布博客；达到迁移条件给完整交接指令。

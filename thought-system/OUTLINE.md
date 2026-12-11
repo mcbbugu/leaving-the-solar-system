@@ -70,3 +70,5 @@
 2026-12-11 · [BookFn-P2b](reviews/LS-BookFn-P2b-propulsion-medium-shield.md)：U006–009全文及2103项独立核查，P2a/b航行簇有界覆盖完成；待修均候选，保留原文。下一P3a U010–013可靠性、工业、生态；再P3b U014–016，不冻结章界或宣告全书完成。
 
 2026-12-11 · [BookFn-P3a](reviews/LS-BookFn-P3a-repair-industry-ecology.md)：U010–013有界审查，18597项独立核查；区分可用性、持续、恢复初态、物质可用性与完整库存恢复；候选未采纳。下一P3b U014–016，之后P4/P5按实际结果，不冻结章界或发布。
+
+2026-12-11 · [BookFn-P4a](reviews/LS-BookFn-P4a-mission-scout-braking.md)：U017–019有界审查，7222项独立核查，强化121年轨迹最终制动条件及86g质量分配，候选未采纳。P4b U020–021，P4c U025–026，P5全局终验准备依实际结果；不冻结目录或发布。
