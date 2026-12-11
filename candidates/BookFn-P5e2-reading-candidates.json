@@ -1,0 +1,82 @@
+{
+  "status": "unadopted-reading-candidates",
+  "input": "38d158da32938a8bda9198767ec117bd3fb452ea",
+  "upstream": "a79334cc4a3803e3922909016d8df8263faa9534",
+  "readChapters": [
+    {
+      "path": "chapters/007-engine-left-behind.md",
+      "sha": "2c4d6cce5684f0857de53456340db98794e40627"
+    },
+    {
+      "path": "chapters/008-interstellar-medium.md",
+      "sha": "6b48c635bbc45ad50545ac43847f6e16ddaa46c3"
+    },
+    {
+      "path": "chapters/009-cost-of-a-shield.md",
+      "sha": "1b2a7f5008b1b6fd1aca3069871eb3e2d94e83d8"
+    },
+    {
+      "path": "chapters/010-self-repairing-ship.md",
+      "sha": "37196bb284286256eb7ad1132434ebff341927a2"
+    },
+    {
+      "path": "chapters/011-factory-that-makes-itself.md",
+      "sha": "14b7f195c5501f114de18710073d7b345866a627"
+    },
+    {
+      "path": "chapters/012-a-small-earth.md",
+      "sha": "5979bcc55ddeaffc90674c4dae84da6f5f98ff29"
+    },
+    {
+      "path": "chapters/013-ecosystem-recovery.md",
+      "sha": "e99613ff073f94b8486141bc31d597b79bcd7170"
+    }
+  ],
+  "adjacentChapters": [
+    {
+      "path": "chapters/006-propulsion-mass-feedback.md",
+      "sha": "ed42980ab0bb91de53cd7646b48976260a27421c"
+    },
+    {
+      "path": "chapters/014-preserving-and-continuing-life.md",
+      "sha": "fb1bd2a0e6ee4d573ae88cc9dd2f92d373225cc7"
+    }
+  ],
+  "edits": [
+    {
+      "id": "R-CRUISE-01",
+      "path": "chapters/008-interstellar-medium.md",
+      "before": "在此前的研究中，我们一直在寻找能够让飞船获得速度的方法。\n\n但当飞船真正获得了这样的速度，一个原本几乎可以忽略的问题，便会逐渐成为航行中的主要风险之一：宇宙空间中那些极其稀薄的物质。\n\n对于静止在星际空间中的观察者而言，一颗尘埃或许微不足道。对于以十分之一光速迎面飞来的航行者而言，它却携带着不容忽视的动能。",
+      "after": "无论飞船靠自身推进，还是由远方的光推动，获得速度都只是第一步。接下来要问：飞船能以这个速度安全航行吗？\n\n在星际介质中，一颗随气体缓慢漂移的尘埃几乎无足轻重。在与它以十分之一光速相遇的飞船上，同一颗尘埃却带着不容忽视的动能。",
+      "reason": "从上一单元的加速与制动切到巡航暴露；第一例明确了所说速度是相对速度。",
+      "baseBlob": "6b48c635bbc45ad50545ac43847f6e16ddaa46c3"
+    },
+    {
+      "id": "R-RECOVERY-01",
+      "path": "chapters/013-ecosystem-recovery.md",
+      "before": "2021年，MELiSSA地面中试设施的一项实验，揭示了生物再生生命维持系统所面临的另一种困难。\n\n研究人员将负责硝化的生物反应器、负责光合作用的蓝藻培养装置，以及模拟乘员呼吸的动物舱连接起来。原本属于三个不同生命过程的活动，开始通过物质流相互影响。",
+      "after": "《飞船之内，一颗缩小的地球》提到过一次2021年的MELiSSA地面试验：硝化反应器、进行光合作用的蓝藻培养装置和动物舱被接在一起，物质从一个环节流向另一个环节。在那一单元，我们关心这些环节能否一起工作。现在回看同一次试验，重点是其中一个环节出了问题以后，其他环节会怎样。",
+      "reason": "把同一实验的复用从独立新开篇改为明确回访；保留 E06 关于110天、不同批次及长期稳态的候选。",
+      "baseBlob": "e99613ff073f94b8486141bc31d597b79bcd7170"
+    }
+  ],
+  "checks": [
+    {
+      "id": "R-CRUISE-01",
+      "unique": true,
+      "reverseExact": true,
+      "citationMarkersUnchanged": true,
+      "composesWith": []
+    },
+    {
+      "id": "R-RECOVERY-01",
+      "unique": true,
+      "reverseExact": true,
+      "citationMarkersUnchanged": true,
+      "composesWith": [
+        "F01",
+        "E06"
+      ]
+    }
+  ]
+}

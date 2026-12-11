@@ -117,3 +117,5 @@
 2026-12-12 · BookFn-P5d2b preflight：[报告](reviews/LS-BookFn-P5d2b-preflight.md)及[回执](reviews/LS-BookFn-P5d2b-preflight.json)。26 篇正文和 26 个本地输入 blob 已核；Node 代身实际验证三组处理逻辑，查到四幅内联图共用无障碍标识。浏览器入口受限，未完成真实浏览器测试、未修图或发布；下次可补测，若环境不变优先 P5e 独立连续阅读。CCP 窄化。
 
 2026-12-12 · BookFn-P5e1 reviewed：[开篇连续阅读](reviews/LS-BookFn-P5e1-opening-read.md)。输入 cbd90696f2ec203e016c856774cddabec00fcede、上游 a79334cc4a3803e3922909016d8df8263faa9534；实读 U001–006，核五处相邻承接、26 正文 blob 和 P5a 现有 34 项的模拟应用。提出两项未采纳读取候选：固定太阳能模型的峰值储能随减速增加；澄清低速算例与两个百年条件。未修改正式稿、旧候选、媒体或博客；浏览器与独立读者未验。下一 U007–013，CCP narrow。
+
+2026-12-12 · BookFn-P5e2 reviewed：[巡航到生态恢复的连续阅读](reviews/LS-BookFn-P5e2-cruise-and-recovery-read.md)。输入 38d158da32938a8bda9198767ec117bd3fb452ea、上游 a79334cc4a3803e3922909016d8df8263faa9534。26 篇固定正文相符，实际读 U007–013 与相邻入口。两处候选：推进方式转巡航暴露；同一 MELiSSA 试验由连接转向故障恢复。不重复已有术语及来源提案；新旧候选皆未采纳，不改正文和博客。下一 U014–018，CCP narrow。
