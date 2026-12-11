@@ -2,7 +2,7 @@
   "version": 1,
   "scope": "Leaving the Solar System only",
   "baseline": "ee542d94e9d84bf22e778dd69acec9ad8d663fc9",
-  "sourceVersion": "9f8a1dc219411db09d93dca8f7ce2e25d0bd467f",
+  "sourceVersion": "b21250ea903bacfcc8ce9d8b2d8e27d278a29ab9",
   "figures": [
     {
       "id": "travel",
@@ -282,6 +282,25 @@
       },
       "caption": "比较长期可用性与任务全程从未全停的概率，改变失效率、维修时长、任务时长与独立共同致命事件率。",
       "limitations": "两台同时工作、任一足够，独立恒故障率、单一指数维修通道、完美修复、无限备件、即时诊断和切换。长期可用性参考允许全停后修复且不含共同致命事件；连续性首次全停判失败，共同事件另设独立永久致命泊松过程。参数是假设，非真实航天器数据。"
+    },
+    {
+      "id": "factory-restart",
+      "unit": "LS-U011",
+      "chapter": "chapters/011-factory-that-makes-itself.md",
+      "evidence": "thought-system/research/LS-U011-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/factory-restart.js",
+      "interactive": "media/labs/index.html#factory-restart",
+      "fallback": "media/figures/factory-restart.svg",
+      "defaults": {
+        "a": 0,
+        "b": 0,
+        "sa": 0,
+        "sb": 1,
+        "deadline": 3
+      },
+      "caption": "改变两台设备初始状态、独立备件及恢复期限，检查所有允许的串行恢复方案。",
+      "limitations": "指定模块故障、独立电源与原料/检验/装配工具可用、单一维修通道、无新增故障和外援。A正常时3天恢复B，B正常时2天恢复A，独立备件1天安装。参数是假设，非真实设备性能或无限自给证明。"
     }
   ],
   "externalImages": [
@@ -346,5 +365,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U010"
+  "latestMediaUnit": "LS-U011"
 }

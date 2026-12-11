@@ -1,0 +1,245 @@
+{
+  "default": {
+    "a": 0,
+    "b": 0,
+    "sa": 0,
+    "sb": 1,
+    "deadline": 3,
+    "reachable": true,
+    "onTime": true,
+    "days": 3,
+    "steps": [
+      {
+        "label": "使用B备件，恢复B",
+        "days": 1,
+        "finish": 1
+      },
+      {
+        "label": "B制造并安装A模块",
+        "days": 2,
+        "finish": 3
+      }
+    ],
+    "paths": [
+      {
+        "days": 3,
+        "steps": [
+          {
+            "label": "使用B备件，恢复B",
+            "days": 1,
+            "finish": 1
+          },
+          {
+            "label": "B制造并安装A模块",
+            "days": 2,
+            "finish": 3
+          }
+        ]
+      }
+    ]
+  },
+  "allSpareCases": [
+    {
+      "a": 0,
+      "b": 0,
+      "sa": 0,
+      "sb": 0,
+      "deadline": 3,
+      "reachable": false,
+      "onTime": false,
+      "days": null,
+      "steps": [],
+      "paths": []
+    },
+    {
+      "a": 0,
+      "b": 0,
+      "sa": 0,
+      "sb": 1,
+      "deadline": 3,
+      "reachable": true,
+      "onTime": true,
+      "days": 3,
+      "steps": [
+        {
+          "label": "使用B备件，恢复B",
+          "days": 1,
+          "finish": 1
+        },
+        {
+          "label": "B制造并安装A模块",
+          "days": 2,
+          "finish": 3
+        }
+      ],
+      "paths": [
+        {
+          "days": 3,
+          "steps": [
+            {
+              "label": "使用B备件，恢复B",
+              "days": 1,
+              "finish": 1
+            },
+            {
+              "label": "B制造并安装A模块",
+              "days": 2,
+              "finish": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "a": 0,
+      "b": 0,
+      "sa": 1,
+      "sb": 0,
+      "deadline": 3,
+      "reachable": true,
+      "onTime": false,
+      "days": 4,
+      "steps": [
+        {
+          "label": "使用A备件，恢复A",
+          "days": 1,
+          "finish": 1
+        },
+        {
+          "label": "A制造并安装B模块",
+          "days": 3,
+          "finish": 4
+        }
+      ],
+      "paths": [
+        {
+          "days": 4,
+          "steps": [
+            {
+              "label": "使用A备件，恢复A",
+              "days": 1,
+              "finish": 1
+            },
+            {
+              "label": "A制造并安装B模块",
+              "days": 3,
+              "finish": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "a": 0,
+      "b": 0,
+      "sa": 1,
+      "sb": 1,
+      "deadline": 3,
+      "reachable": true,
+      "onTime": true,
+      "days": 2,
+      "steps": [
+        {
+          "label": "使用A备件，恢复A",
+          "days": 1,
+          "finish": 1
+        },
+        {
+          "label": "使用B备件，恢复B",
+          "days": 1,
+          "finish": 2
+        }
+      ],
+      "paths": [
+        {
+          "days": 2,
+          "steps": [
+            {
+              "label": "使用A备件，恢复A",
+              "days": 1,
+              "finish": 1
+            },
+            {
+              "label": "使用B备件，恢复B",
+              "days": 1,
+              "finish": 2
+            }
+          ]
+        },
+        {
+          "days": 2,
+          "steps": [
+            {
+              "label": "使用B备件，恢复B",
+              "days": 1,
+              "finish": 1
+            },
+            {
+              "label": "使用A备件，恢复A",
+              "days": 1,
+              "finish": 2
+            }
+          ]
+        },
+        {
+          "days": 3,
+          "steps": [
+            {
+              "label": "使用B备件，恢复B",
+              "days": 1,
+              "finish": 1
+            },
+            {
+              "label": "B制造并安装A模块",
+              "days": 2,
+              "finish": 3
+            }
+          ]
+        },
+        {
+          "days": 4,
+          "steps": [
+            {
+              "label": "使用A备件，恢复A",
+              "days": 1,
+              "finish": 1
+            },
+            {
+              "label": "A制造并安装B模块",
+              "days": 3,
+              "finish": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mass": {
+    "exclusive": {
+      "stock": 200,
+      "worst": 100,
+      "feed": 125,
+      "factory": 175,
+      "advantage": 25,
+      "maxFacilityMass": 75
+    },
+    "joint": {
+      "stock": 200,
+      "worst": 200,
+      "feed": 250,
+      "factory": 300,
+      "advantage": -100,
+      "maxFacilityMass": -50
+    },
+    "known": {
+      "stock": 100,
+      "worst": 100,
+      "feed": 125,
+      "factory": 175,
+      "advantage": -75,
+      "maxFacilityMass": -25
+    }
+  },
+  "checks": 653
+}
+PASS: actual V8 execution of same model functions.
