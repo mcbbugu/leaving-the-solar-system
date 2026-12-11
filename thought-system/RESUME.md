@@ -46,8 +46,10 @@ BookFn-P5d2a reviewed：[静态媒体验收](reviews/LS-BookFn-P5d2a-static-medi
 
 BookFn-P5d2b preflight（浏览器验收未完成）：[报告](reviews/LS-BookFn-P5d2b-preflight.md)与[回执](reviews/LS-BookFn-P5d2b-preflight.json)。输入 main 593f12892fb5d41fe24fd2ac0eea00b0b45747b5、上游 a79334cc4a3803e3922909016d8df8263faa9534；26 篇正文固定 blob 和本地 26 个输入 blob 已核对。实际加载 15 个 JS 与 21 个实验，Node DOM 代身验证 travel 数值/图形变化和复位，signal 两种偏好分支的播放/暂停或手动调节，人口普查峰值 182.5→120→182.5。四图复用同页 title/desc ID，进浏览器后需验证可访问名称；未改图。云端浏览器无法打开本地固定稿，独立 Chromium 缺主程序；未运行实际浏览器断言，不将预检记为浏览器、移动端或读屏通过。
 
-下一原子任务：按实际 HEAD 和作者会话恢复。若固定稿已可在准许的云端浏览器打开，补 P5d2b 真实控件、无脚本回退及返回路径验证；若环境缺口仍未解决，保留待办、不要重复预检，直接开始不依赖浏览器的 P5e 连续阅读和修订整合。保留 4 JPEG、历史会话交互、U014 原逐字稿及工程/独立终验缺口。
+BookFn-P5e1 reviewed（开篇连续阅读）：[报告](reviews/LS-BookFn-P5e1-opening-read.md) · [两项可逆阅读候选](../candidates/BookFn-P5e1-reading-candidates.json)。基于 cbd90696f2ec203e016c856774cddabec00fcede、上游 a79334cc4a3803e3922909016d8df8263faa9534；26 正文 blob 一致。实际连读 U001–006、核五处承接；明确 U003 减速不改理想距离却增储能、U005/006 两个百年不是同一截止条件。P5a 34 项顺序干跑唯一，模拟媒体清单可解析；两项新阅读候选分列、全未采纳，正式正文/图/博客不改。
+
+下一原子任务 **BookFn-P5e2**：按实际 HEAD 和作者进度恢复；连续阅读 U007–013，核 U006 末段外部设备与 U007 的承接，再追踪介质、防护、维修、生产与物质循环；必要时复查 U014 首段但不提前宣称后组已验。P5d2b 真实浏览器仍待补测，有可用的准许云端入口才重开，保留 4 JPEG、历史会话交互、U014 原逐字稿与实际工程/独立验收缺口。
 
 CCP §3.1：每单元复验后及重型步骤前实际continue/narrow/handoff；5/3仅复核提示，容量未知不虚构。读取实际最新HEAD及上游，缩小范围恢复；并发前移以最新状态为准。不改旧正文、上游、其他著作、公开可见性或博客；不冻结目录、设字数或提前宣告完结。ChapterFn/PartFn/BookFn终验open。
 
-固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、CONTINUITY；读取mcbbugu/explorability-of-existence实际最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进；若无更新，按上段在浏览器补测与 P5e 之间选择，遵循父问题返回、CYM、中文、证据区分及RMW，逐单元审查、原子提交、复验，不预设大纲/结论、不改旧文或其他著作、不发布博客；达到迁移条件给完整交接指令。
+固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、CONTINUITY；读取mcbbugu/explorability-of-existence实际最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进；若无更新，继续 BookFn-P5e2，遵循父问题返回、CYM、中文、证据区分及RMW，逐单元审查、原子提交、复验，不预设大纲/结论、不改旧文或其他著作、不发布博客；达到迁移条件给完整交接指令。

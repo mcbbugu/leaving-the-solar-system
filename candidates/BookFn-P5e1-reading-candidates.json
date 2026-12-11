@@ -1,0 +1,79 @@
+{
+  "status": "unadopted-reading-candidates",
+  "input": "cbd90696f2ec203e016c856774cddabec00fcede",
+  "upstream": "a79334cc4a3803e3922909016d8df8263faa9534",
+  "readChapters": [
+    {
+      "path": "chapters/001-meaning-of-leaving.md",
+      "sha": "399eff1775532a435da2a34b29191ed656243de6"
+    },
+    {
+      "path": "chapters/002-conditions-and-deadlines.md",
+      "sha": "5d493afc3613172afa261327722f934f4dd985d2"
+    },
+    {
+      "path": "chapters/003-sunlight-and-energy.md",
+      "sha": "f08b5aedc9c2e175c3c163a1129991eeb28dd091"
+    },
+    {
+      "path": "chapters/004-carried-energy-and-heat.md",
+      "sha": "3bc7e6b9bd9a09976e372376aa3f4128ebc7165b"
+    },
+    {
+      "path": "chapters/005-cost-of-speed.md",
+      "sha": "a6e90a87253026ff28be65f92d1baefc9ee9fbc7"
+    },
+    {
+      "path": "chapters/006-propulsion-mass-feedback.md",
+      "sha": "ed42980ab0bb91de53cd7646b48976260a27421c"
+    }
+  ],
+  "previousEdits": {
+    "artifact": "candidates/BookFn-P5a-exact-candidates.json",
+    "sha": "e48498bc4a2e76a383e87262d9d7e768c62ce8d5",
+    "count": 34,
+    "allUniqueOnOriginalAndInOrder": true,
+    "simulatedMediaManifestParses": true
+  },
+  "edits": [
+    {
+      "id": "R-ENERGY-01",
+      "path": "chapters/003-sunlight-and-energy.md",
+      "before": "值得注意的是，在这个特定模型中，改变恒定航行速度并不能改变40.83 AU的距离上界：速度减半，沿途发电总量增加一倍，持续负载消耗的电能也增加一倍。较慢的航行不能单独解决这里的缺口。",
+      "after": "在这个模型中，放慢一半，沿途发电和用电都翻倍，储能峰值也翻倍。理想供电上界仍是40.83 AU，但要走到那里，飞船得有两倍的储能容量。此前约24.14兆瓦时的峰值，对应的是每秒50千米的原设定。",
+      "reason": "把不变的距离与增大的储能需求放在同一处；既有 P2a 审查已指出，这次仅转成可读候选。",
+      "baseBlob": "f08b5aedc9c2e175c3c163a1129991eeb28dd091"
+    },
+    {
+      "id": "R-ENERGY-02",
+      "path": "chapters/006-propulsion-mass-feedback.md",
+      "before": "现在沿用上一单元每秒300千米的巡航尺度。设飞船从静止开始加速，随后在与出发地相对静止的目的地减速至静止；两次推进均由船上携带的物质完成，忽略引力、分级和损失。所需的速度增量绝对值之和为600千米每秒。",
+      "after": "先沿用上一单元每秒300千米的低速算例。上一单元问的是：一吨保留质量要获得多少动能？这里要把途中会排掉的推进剂也算进出发质量。设飞船从静止加速，到达相对出发地静止的目的地时再减速至静止；两次都用船上携带的推进剂，忽略引力、分级和损失，加速与制动的速度增量各为每秒300千米，两者绝对值之和为每秒600千米。这里没有沿用上一单元另设的百年抵达期限。",
+      "reason": "显式分开 U005 两项能量需求与 U006 的初始质量；避免两个百年数字被误读为同一次任务的两个验收结果。",
+      "baseBlob": "ed42980ab0bb91de53cd7646b48976260a27421c"
+    }
+  ],
+  "ck": [
+    {
+      "id": "R-ENERGY-01",
+      "uniqueInBase": true,
+      "uniqueAfterExistingEdits": true,
+      "inverseMatches": true,
+      "inTextCitationMarkersUnchanged": true
+    },
+    {
+      "id": "R-ENERGY-02",
+      "uniqueInBase": true,
+      "uniqueAfterExistingEdits": true,
+      "inverseMatches": true,
+      "inTextCitationMarkersUnchanged": true
+    }
+  ],
+  "sample": {
+    "peak_MWh_at_50": 24.14,
+    "peak_MWh_at_25": 48.28,
+    "limit_AU_at_both": 40.83,
+    "cruiseSpeed_km_per_s_for_4point24ly_under_100y": 12711.2002192,
+    "cruiseYears_at_300km_per_s": 4237.066739733334
+  }
+}

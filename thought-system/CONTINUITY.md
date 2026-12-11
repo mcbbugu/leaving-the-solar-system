@@ -115,3 +115,5 @@
 2026-12-12 · BookFn-P5d2a reviewed：[静态媒体验收](reviews/LS-BookFn-P5d2a-static-media.md) · [回执](reviews/LS-BookFn-P5d2a-media-receipt.json)。固定 main 41464fee40c5ecaf939a0b344caa30424cc04d57、上游 a79334cc4a3803e3922909016d8df8263faa9534，26 正文 blob 一致。88 份输入逐 blob 核对；39 SVG、21 实验锚点、24 篇内 60 项本地图文链接一一匹配。25 模型图实生成，24 逐字节相同；速度图三横坐标各差 1 ULP、渲染像素一致，14 幅手写图未被改写。39 原 SVG 实际转位图均非空；非真实浏览器、读屏或字体终验。4 JPEG 仍仅外链，不改旧正文/资产/34 项候选/博客。 下一 P5d2b 云端浏览器，之后 P5e；不自动采纳。
 
 2026-12-12 · BookFn-P5d2b preflight：[报告](reviews/LS-BookFn-P5d2b-preflight.md)及[回执](reviews/LS-BookFn-P5d2b-preflight.json)。26 篇正文和 26 个本地输入 blob 已核；Node 代身实际验证三组处理逻辑，查到四幅内联图共用无障碍标识。浏览器入口受限，未完成真实浏览器测试、未修图或发布；下次可补测，若环境不变优先 P5e 独立连续阅读。CCP 窄化。
+
+2026-12-12 · BookFn-P5e1 reviewed：[开篇连续阅读](reviews/LS-BookFn-P5e1-opening-read.md)。输入 cbd90696f2ec203e016c856774cddabec00fcede、上游 a79334cc4a3803e3922909016d8df8263faa9534；实读 U001–006，核五处相邻承接、26 正文 blob 和 P5a 现有 34 项的模拟应用。提出两项未采纳读取候选：固定太阳能模型的峰值储能随减速增加；澄清低速算例与两个百年条件。未修改正式稿、旧候选、媒体或博客；浏览器与独立读者未验。下一 U007–013，CCP narrow。
