@@ -1,0 +1,215 @@
+{
+  "schema": "LS-BookFn-P5f1-adoption-index/v1",
+  "status": "awaiting-author-not-applied",
+  "baseline": "f139ac8f43367d0b97c7265095f001711995349f",
+  "upstream": "69edb12fc757e45ff9d9580ef6abedbd6bd50c23",
+  "sequence": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "E15",
+    "E16",
+    "R-ENERGY-01",
+    "R-ENERGY-02",
+    "R-CRUISE-01",
+    "R-RECOVERY-01",
+    "R-HANDOVER-01",
+    "R-PRECURSOR-01",
+    "R-MEASUREMENT-01",
+    "R-POLICY-EQUAL-01",
+    "R-TRANSITION-01",
+    "R-NAVIGATION-01"
+  ],
+  "sourceFiles": [
+    {
+      "path": "candidates/BookFn-P5a-exact-candidates.json",
+      "blob": "e48498bc4a2e76a383e87262d9d7e768c62ce8d5"
+    },
+    {
+      "path": "candidates/BookFn-P5e1-reading-candidates.json",
+      "blob": "917104be07eb9bee9174383b32c31554f29b5591"
+    },
+    {
+      "path": "candidates/BookFn-P5e2-reading-candidates.json",
+      "blob": "5f8be7b97304018cc5c838106e62a952ce49c5b0"
+    },
+    {
+      "path": "candidates/BookFn-P5e3-reading-candidates.json",
+      "blob": "b63ce27cc3ba68c7b6e7c650136fc2937d9dd858"
+    },
+    {
+      "path": "candidates/BookFn-P5e4a-reading-candidates.json",
+      "blob": "056784d980564f9a65d69705a9a5085046cb9a93"
+    },
+    {
+      "path": "candidates/BookFn-P5e4b-reading-candidates.json",
+      "blob": "83d1719fdaa5e296eeeda836d268ac17e49e0864"
+    }
+  ],
+  "evidenceBundle": [
+    {
+      "id": "A1",
+      "title": "U013 暂存量的上界与同一试验的边界",
+      "edits": [
+        "F01",
+        "E06"
+      ]
+    },
+    {
+      "id": "A2",
+      "title": "U016 在轨样本及评分口径",
+      "edits": [
+        "F02",
+        "E11"
+      ]
+    },
+    {
+      "id": "A3",
+      "title": "U019 最终制动、名义质量及同步口径",
+      "edits": [
+        "F03",
+        "F04",
+        "F05",
+        "E12",
+        "S04",
+        "S08",
+        "S09"
+      ]
+    },
+    {
+      "id": "A4",
+      "title": "U021 有效窗口内持续取得功率",
+      "edits": [
+        "F06",
+        "S01"
+      ]
+    },
+    {
+      "id": "A5",
+      "title": "U024 运输质量与断供脆弱性",
+      "edits": [
+        "F07",
+        "S03"
+      ]
+    },
+    {
+      "id": "A6",
+      "title": "U026 模型容量与实际净回传",
+      "edits": [
+        "F08",
+        "F09",
+        "E13",
+        "S02"
+      ]
+    },
+    {
+      "id": "A7",
+      "title": "U004 任务资料的 14 年口径与媒介同步",
+      "edits": [
+        "E02",
+        "S05",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "id": "A8",
+      "title": "其余来源定位、条件或书目澄清",
+      "edits": [
+        "E01",
+        "E03",
+        "E04",
+        "E05",
+        "E07",
+        "E08",
+        "E09",
+        "E10",
+        "E14",
+        "E15",
+        "E16"
+      ]
+    }
+  ],
+  "readingBundle": [
+    "R-ENERGY-01",
+    "R-ENERGY-02",
+    "R-CRUISE-01",
+    "R-RECOVERY-01",
+    "R-HANDOVER-01",
+    "R-PRECURSOR-01",
+    "R-MEASUREMENT-01",
+    "R-POLICY-EQUAL-01",
+    "R-TRANSITION-01",
+    "R-NAVIGATION-01"
+  ],
+  "additionalExact": [
+    {
+      "id": "R-TRANSITION-01",
+      "path": "chapters/025-before-faster-ships.md",
+      "before": "下一步应回到全书整体，判断我们已经回答了什么，哪些真正影响远航选择的依赖还没有获得充分证据，以及现有论证是否适合进入更高层的结构与证据审查。",
+      "after": "在回到全书之前，不妨用同一艘飞船检验：速度改变了它能获得的能量，而取能又会不会改变报告抵达地球的时间？",
+      "source": "P5b1 B1-R2；P5e4b 连读确认",
+      "baseBlob": "6e6ffb5a8729ed811c355088c127022038074c45"
+    },
+    {
+      "id": "R-NAVIGATION-01",
+      "path": "chapters/024-conditions-for-living.md",
+      "before": "第二篇曾用回收率计算要补多少水。",
+      "after": "[《一艘飞船能够带走多少地球？》](002-conditions-and-deadlines.md)曾用回收率计算要补多少水。",
+      "source": "P1-R3；P5a 报告阅读候选 S02（非精确操作 S02）",
+      "baseBlob": "6f9394f8962cce9787bd1a15aacf2e8fe56ce02e"
+    }
+  ],
+  "check": {
+    "frozenChapters": 26,
+    "operations": 44,
+    "targetPaths": 28,
+    "forwardUnique": 44,
+    "reverseOriginalPaths": 28,
+    "manifestParses": true,
+    "changedChapterCitationTokens": [
+      [
+        "U019",
+        "[114]",
+        "[114–115]"
+      ]
+    ]
+  },
+  "hold": [
+    "B1-R1",
+    "B2-R1",
+    "B2-R2",
+    "B3-R1/P1-R5",
+    "B3-R2",
+    "RH"
+  ]
+}

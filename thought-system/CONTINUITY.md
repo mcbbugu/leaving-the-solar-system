@@ -125,3 +125,5 @@
 2026-12-12 · BookFn-P5e4a reviewed：[抵达、数据和供电服务连续阅读](reviews/LS-BookFn-P5e4a-arrival-data-and-service-read.md)。输入 8f7484c01f4ed450331bd26262dfd250778d4852、上游 a79334cc4a3803e3922909016d8df8263faa9534；26 篇正文 blob 比对通过，实际连读 U019–021 与邻接入口。保存一项未采纳候选，明确 1000 位是 U019 轨道算例的回传预算，不是飞掠证据充足性的判据；既有短期供电验收不意味着后来者可依赖。锚点模拟可逆，旧稿、旧候选、媒体、博客保持。下一 U022–026，CCP narrow。
 
 2026-12-12 · BookFn-P5e4b reviewed：[远航理由与路线](reviews/LS-BookFn-P5e4b-reasons-and-route-read.md)。固定 e953ebba22fabc8f671811eb5aaa713ee825c2ec，上游 a79334cc4a3803e3922909016d8df8263faa9534；26 篇正文与 P1 一致，连读 U022–026 与 U021 末段。新增一项未采纳候选：相同地球失败率无需失败历程相同，四情形核对条件概率；未改正文、旧候选、图或博客。26 节分段连读覆盖完成，尚非终稿或独立验收。下一 P5f1 整合待采纳候选，CCP narrow。
+
+2026-12-12 · BookFn-P5f1 reviewed：[待采纳修订清单](reviews/LS-BookFn-P5f1-adoption-guide.md)。固定 f139ac8f43367d0b97c7265095f001711995349f、上游 69edb12fc757e45ff9d9580ef6abedbd6bd50c23，26 个正式正文 blob 与 P1 一致。顺序模拟 44 项、28 个文件；唯一锚点及完整逆向还原通过，模拟媒体清单可解析。事实/来源/同步 34 项，阅读 10 项，其余留审查。未修改旧稿、旧候选、图或博客；等待作者定范围或实质新证据，CCP narrow 后停驻。
