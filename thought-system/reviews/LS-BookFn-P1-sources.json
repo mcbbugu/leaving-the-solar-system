@@ -1,0 +1,251 @@
+{
+  "baseline": "d2e4cf8bc8bcbbfb381fc0bea9ad623d17679225",
+  "upstream": "148afc6a456d61b2624006e895a09c492d89d4da",
+  "allPinned": [
+    {
+      "path": "chapters/001-meaning-of-leaving.md",
+      "sha": "399eff1775532a435da2a34b29191ed656243de6"
+    },
+    {
+      "path": "chapters/002-conditions-and-deadlines.md",
+      "sha": "5d493afc3613172afa261327722f934f4dd985d2"
+    },
+    {
+      "path": "chapters/003-sunlight-and-energy.md",
+      "sha": "f08b5aedc9c2e175c3c163a1129991eeb28dd091"
+    },
+    {
+      "path": "chapters/004-carried-energy-and-heat.md",
+      "sha": "3bc7e6b9bd9a09976e372376aa3f4128ebc7165b"
+    },
+    {
+      "path": "chapters/005-cost-of-speed.md",
+      "sha": "a6e90a87253026ff28be65f92d1baefc9ee9fbc7"
+    },
+    {
+      "path": "chapters/006-propulsion-mass-feedback.md",
+      "sha": "ed42980ab0bb91de53cd7646b48976260a27421c"
+    },
+    {
+      "path": "chapters/007-engine-left-behind.md",
+      "sha": "2c4d6cce5684f0857de53456340db98794e40627"
+    },
+    {
+      "path": "chapters/008-interstellar-medium.md",
+      "sha": "6b48c635bbc45ad50545ac43847f6e16ddaa46c3"
+    },
+    {
+      "path": "chapters/009-cost-of-a-shield.md",
+      "sha": "1b2a7f5008b1b6fd1aca3069871eb3e2d94e83d8"
+    },
+    {
+      "path": "chapters/010-self-repairing-ship.md",
+      "sha": "37196bb284286256eb7ad1132434ebff341927a2"
+    },
+    {
+      "path": "chapters/011-factory-that-makes-itself.md",
+      "sha": "14b7f195c5501f114de18710073d7b345866a627"
+    },
+    {
+      "path": "chapters/012-a-small-earth.md",
+      "sha": "5979bcc55ddeaffc90674c4dae84da6f5f98ff29"
+    },
+    {
+      "path": "chapters/013-ecosystem-recovery.md",
+      "sha": "e99613ff073f94b8486141bc31d597b79bcd7170"
+    },
+    {
+      "path": "chapters/014-preserving-and-continuing-life.md",
+      "sha": "fb1bd2a0e6ee4d573ae88cc9dd2f92d373225cc7"
+    },
+    {
+      "path": "chapters/015-born-on-the-ship.md",
+      "sha": "0f75569ad4fd62e13b19de8954c3f774efb377cd"
+    },
+    {
+      "path": "chapters/016-inheriting-capabilities.md",
+      "sha": "00d742d3a0d342c57833653b125db3c87db6af0f"
+    },
+    {
+      "path": "chapters/017-what-to-take-with-us.md",
+      "sha": "e8076001713382ec184109e66e7e0a3adc89c974"
+    },
+    {
+      "path": "chapters/018-before-we-arrive.md",
+      "sha": "d23cd65de3fc1e05b7587867dc24683629df401c"
+    },
+    {
+      "path": "chapters/019-common-design.md",
+      "sha": "85a6d09cee48f4afab130dbb853bed5603b25237"
+    },
+    {
+      "path": "chapters/020-first-interstellar-mission.md",
+      "sha": "12eba00f4f13c2ed22804cd4475bbc4fba618572"
+    },
+    {
+      "path": "chapters/021-first-infrastructure.md",
+      "sha": "b50de9f6f48aa763fd7f7c2e28d8d09ebf7869c4"
+    },
+    {
+      "path": "chapters/022-more-than-one-home.md",
+      "sha": "365724a90a0af51c1c3b9140016d501570ab3088"
+    },
+    {
+      "path": "chapters/023-exploration-itself.md",
+      "sha": "3c3b5ec02919e47a81218c946ba3fd85d18f0a38"
+    },
+    {
+      "path": "chapters/024-conditions-for-living.md",
+      "sha": "6f9394f8962cce9787bd1a15aacf2e8fe56ce02e"
+    },
+    {
+      "path": "chapters/025-before-faster-ships.md",
+      "sha": "6e6ffb5a8729ed811c355088c127022038074c45"
+    },
+    {
+      "path": "chapters/026-power-from-motion.md",
+      "sha": "096e1334d85b402ea4c126df4e8da053414b9414"
+    }
+  ],
+  "firstBlock": {
+    "readFully": [
+      1,
+      2,
+      22,
+      23,
+      24
+    ],
+    "contextOnly": [
+      17,
+      25,
+      26
+    ],
+    "citationIdCoverage": [
+      {
+        "unit": 1,
+        "body": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "own": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "inherit": [],
+        "missing": []
+      },
+      {
+        "unit": 2,
+        "body": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "own": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "inherit": [],
+        "missing": []
+      },
+      {
+        "unit": 22,
+        "body": [
+          63,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137
+        ],
+        "own": [
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137
+        ],
+        "inherit": [
+          63
+        ],
+        "missing": []
+      },
+      {
+        "unit": 23,
+        "body": [
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145
+        ],
+        "own": [
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145
+        ],
+        "inherit": [],
+        "missing": []
+      },
+      {
+        "unit": 24,
+        "body": [
+          146,
+          147,
+          148,
+          149,
+          150,
+          151
+        ],
+        "own": [
+          146,
+          147,
+          148,
+          149,
+          150,
+          151
+        ],
+        "inherit": [],
+        "missing": []
+      }
+    ],
+    "scope": "编号可定位性核查，不等于全部外部原文逐条验真；未做独立读者或浏览器复验"
+  }
+}
