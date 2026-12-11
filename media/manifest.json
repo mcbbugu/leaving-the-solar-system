@@ -2,7 +2,7 @@
   "version": 1,
   "scope": "Leaving the Solar System only",
   "baseline": "ee542d94e9d84bf22e778dd69acec9ad8d663fc9",
-  "sourceVersion": "b21250ea903bacfcc8ce9d8b2d8e27d278a29ab9",
+  "sourceVersion": "2f643c5f722a598bffff451051bb0ec31ad8f906",
   "figures": [
     {
       "id": "travel",
@@ -301,6 +301,24 @@
       },
       "caption": "改变两台设备初始状态、独立备件及恢复期限，检查所有允许的串行恢复方案。",
       "limitations": "指定模块故障、独立电源与原料/检验/装配工具可用、单一维修通道、无新增故障和外援。A正常时3天恢复B，B正常时2天恢复A，独立备件1天安装。参数是假设，非真实设备性能或无限自给证明。"
+    },
+    {
+      "id": "carbon-loop",
+      "unit": "LS-U012",
+      "chapter": "chapters/012-a-small-earth.md",
+      "evidence": "thought-system/research/LS-U012-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/carbon-loop.js",
+      "interactive": "media/labs/index.html#carbon-loop",
+      "fallback": "media/figures/carbon-loop.svg",
+      "defaults": {
+        "q": 100,
+        "f": 0.6,
+        "h": 0.5,
+        "r": 1
+      },
+      "caption": "改变食物来源、植物净固定碳可食比例和残余物氧化比例，比较碳固定、CO₂返回、气体及碳库净变化。",
+      "limitations": "CH₂O当量、净光合/有氧氧化1:1摩尔计量、当期恒流，库存食物来自出发时携带；无其他源汇、泄漏、时延或旧残余氧化；资源和处理能力假定充足。参数非真实膳食、浓度、安全或生存预测。"
     }
   ],
   "externalImages": [
@@ -365,5 +383,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U011"
+  "latestMediaUnit": "LS-U012"
 }

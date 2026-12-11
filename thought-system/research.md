@@ -55,3 +55,7 @@
 ## LS-U011（2026-12-11）
 
 [注66–71](research/LS-U011-notes.md)与[正文](../chapters/011-factory-that-makes-itself.md)。KA：NASA 2014 ISS地面上传棘轮扳手；ESA 2024在轨金属试样、2025地面性能检验、2026-11-11开放空间打印与展开太阳翼官方HTML；Owens/de Weck 2016、2017支持性NTRS摘要；1980/1982自复制系统研究NTRS摘要；2026-11 Li等备件生产时间窗期刊检索摘要（原刊打不开）。NASA 2025制造计划PDF不可访问，未采用未核故障结论或PDF数据。独立推导有限需求范围质量阈值及枚举两设备重启路径，未证明真实工业持续性。下一Q014核生命维持物质循环及生物过程与资源耦合。
+
+## LS-U012（2026-12-11）
+
+[注72–77](research/LS-U012-notes.md)与[正文](../chapters/012-a-small-earth.md)。KA：1994 Severinghaus原刊HTML摘要、Biosphere 2历程研究检索片段；NASA ECLSS官方HTML与归档NGLS；UAB MELiSSA中试官方HTML、Garcia-Gragera等2021原刊摘要/引言/表3及液相结果相关文字；Wheeler 2003 NTRS摘要与期刊检索摘要（原刊打开失败）；2026 Space Habitation综述摘要。未核完整原始数据/图表，未分析PDF。独立化学计量与碳氧模型复算，食物来源和收获/氧化比例耦合；不推断实际人体膳食或安全。下一Q015定位MELiSSA硝化容量与恢复及2024营养回收综述。

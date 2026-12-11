@@ -33,3 +33,5 @@
 - [续稿：一艘能够修复自己的飞船](chapters/010-self-repairing-ship.md)（LS-U010；功能恢复、连续性与维修依赖）
 
 - [续稿：一座能够制造自己的工厂](chapters/011-factory-that-makes-itself.md)（LS-U011；公共原料、生产依赖与重启）
+
+- [续稿：飞船之内，一颗缩小的地球](chapters/012-a-small-earth.md)（LS-U012；碳氧循环、食物来源与物质形态）
