@@ -40,8 +40,10 @@ BookFn-P5c2 reviewed：[剩余高影响引注与交叉引用](reviews/LS-BookFn-
 
 BookFn-P5d1a reviewed：[独立计算脚本实际验收](reviews/LS-BookFn-P5d1a-independent-calculations.md)，输入main 1450c01f91f1c6cc79deaab7c86d00abd47bf0e2，上游 a79334cc4a3803e3922909016d8df8263faa9534；26正文blob一致。Git直连DNS失败、固定归档无法取得，改由GitHub连接读取固定源码并本地重建验证12/12 blob；Python 3.13.5与Node 22.16.0实际运行U001–004、U019–026，12/12退出0且stderr空。8份stdout与历史blob一致，U002–004三份历史文本复验原blob并JSON精确相等（格式及PASS说明差异），U024断言通过且本身无输出。七份程序自报count共21429，另U024 3759断言；非全套、独立实验或真实工程验证。没有改旧结果、正文、正式注、媒体或34项待采纳操作。
 
-下一原子任务 **BookFn-P5d1b（共享模型与计算入口）**：核实际HEAD/并行状态及上游，取得media/labs/models.js与专用模块及test.cjs实际依赖，按大小分块恢复并核源码blob；实际执行剩余U005–016及U018共13个入口和共享测试，比较旧输出并记录失败。原12个不必重跑；若无法完整取得源或运行明确阻塞，不以静态检查/历史记录冒充本轮执行。随后P5d2媒体文件、链接、图生成与实际呈现可用性，P5e连续阅读/修订整合。保持作者采纳、结构、完成、发布决定；4JPEG、历史会话交互、U014原逐字稿、独立及真实工程缺口仍在。
+BookFn-P5d1b reviewed：[共享模型实跑](reviews/LS-BookFn-P5d1b-shared-calculations.md) · [哈希回执](reviews/LS-BookFn-P5d1b-receipt.json)。输入 main ae6c5d33bdb091b14f6ee40ee157603f097b8f5b、上游 a79334cc4a3803e3922909016d8df8263faa9534，26 正文 blob 与 P1 一致。43 份输入逐 blob 校验；云端 Node v24.24.0 实跑剩余 13 个入口与共享测试，14/14 退出 0 且 stderr 空。历史对照仅 U006 三个、U010 一个字段各差 1 ULP，未改判断；U018 另三个样例无旧快照。共享 655 项，13 个模块重复运行不重复计数。与 P5d1a 合计覆盖全部 25 个正式计算入口（U017 无入口），未验真实浏览器或工程，不改正文/34 项候选/博客。
+
+下一原子任务 **BookFn-P5d2（媒体与实际呈现）**：先恢复实际 HEAD、并行状态与上游。先用固定树审清单、图文件和书内链接映射，分块重生成静态图并区别字节差异与失效；再用云端真实浏览器离线核有代表性的交互控件与回退，明确键盘/辅助技术覆盖及未测项。若并行已前移，勿重做。后续 P5e 连续阅读与修订整合；保留作者采纳、结构、完成与发布决定，保留既有 4 JPEG、历史交互、U014 原逐字稿和工程/独立终验缺口。
 
 CCP §3.1：每单元复验后及重型步骤前实际continue/narrow/handoff；5/3仅复核提示，容量未知不虚构。读取实际最新HEAD及上游，缩小范围恢复；并发前移以最新状态为准。不改旧正文、上游、其他著作、公开可见性或博客；不冻结目录、设字数或提前宣告完结。ChapterFn/PartFn/BookFn终验open。
 
-固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、CONTINUITY；读取mcbbugu/explorability-of-existence实际最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进；若无更新，从BookFn-P5d1b继续，遵循父问题返回、CYM、中文、证据区分及RMW，逐单元审查、原子提交、复验，不预设大纲/结论、不改旧文或其他著作、不发布博客；达到迁移条件给完整交接指令。
+固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、CONTINUITY；读取mcbbugu/explorability-of-existence实际最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进；若无更新，从BookFn-P5d2继续，遵循父问题返回、CYM、中文、证据区分及RMW，逐单元审查、原子提交、复验，不预设大纲/结论、不改旧文或其他著作、不发布博客；达到迁移条件给完整交接指令。

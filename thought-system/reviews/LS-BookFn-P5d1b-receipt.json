@@ -1,0 +1,242 @@
+{
+  "baseline": "ae6c5d33bdb091b14f6ee40ee157603f097b8f5b",
+  "upstream": "a79334cc4a3803e3922909016d8df8263faa9534",
+  "runtime": {
+    "Node": "v24.24.0",
+    "Python": "3.12.16"
+  },
+  "verifiedInputs": {
+    "calculations/LS-U005-results.txt": "969067cf6cfb3db7a7d8c7309f559376a05eb62f",
+    "calculations/LS-U005.cjs": "86c0aa237a5cc040249355281c7abdfe70e15529",
+    "calculations/LS-U006-results.txt": "c2a620a8535244c449c030b627cc81c6df3e2bd4",
+    "calculations/LS-U006.cjs": "e32883375738590750bc5038208097c988cb8257",
+    "calculations/LS-U007-results.txt": "d52b75046b2755352d48c163f059b8fc773fda3d",
+    "calculations/LS-U007.cjs": "6dc5facefdfef1d662f4130eeee807d66c6950c1",
+    "calculations/LS-U008-results.txt": "3f1dbb432e1694c4518cd8d79bd47b1df98b2d3c",
+    "calculations/LS-U008.cjs": "2d59f2be1bd32847f4f10b735c0cafcc96320890",
+    "calculations/LS-U009-results.txt": "08c288de310b464ea46363a66006ea2859bb73ea",
+    "calculations/LS-U009.cjs": "42dcc20ddc0cb5bd376b234d70759c3567177df7",
+    "calculations/LS-U010-results.txt": "1c0908cb7c75c9d769ef2e7fd8817a78b6cc32ab",
+    "calculations/LS-U010.cjs": "9b580dc7392d6887a929dbf07da675a7e62a4ae5",
+    "calculations/LS-U011-results.txt": "2d58fecf91a8f337573f98ea0f01521f70135a6c",
+    "calculations/LS-U011.cjs": "7011523331b61afbf10a03b61298d458f462fcdd",
+    "calculations/LS-U012-results.txt": "f902761179aab241830d6d2a8a9e2845f0310807",
+    "calculations/LS-U012.cjs": "4a71a0bca21a87a39311254639976cb0cb1caf90",
+    "calculations/LS-U013-results.txt": "33e187c2c236b3759b9eac86afb099e9b2bf4ac2",
+    "calculations/LS-U013.cjs": "f54d20941730a52c1ff73c3285f8ff805f3f6823",
+    "calculations/LS-U014-results.txt": "3d893c5ce074fb34d13acee93e5d979a1827ce4f",
+    "calculations/LS-U014.cjs": "fb92135bb1baaab1123c6b2ef4bd7ee0d8c57b02",
+    "calculations/LS-U015-results.txt": "aa0a5f2126acc2227a8e45b213f31a03912eff40",
+    "calculations/LS-U015.cjs": "cc7694b8763047492fb65634d249a09a49d1cc1b",
+    "calculations/LS-U016-results.txt": "6b4e225813e3e223788b5d65483b9e7c94212bc1",
+    "calculations/LS-U016.cjs": "983c3e883aa3bb7e014419b172ac37e79fd40cca",
+    "calculations/LS-U018-results.txt": "0f4ece221525f92e1bc19d5717cd2988b6f34788",
+    "calculations/LS-U018.cjs": "a1ffe7a3de060d941b9a8f4061a44516b4ecec33",
+    "media/labs/beam-range.js": "53f5ae81769a03b4d7e3cda61f62bf80d32a4341",
+    "media/labs/carbon-loop.js": "c451c2d507aecbfc635ce4e3fc03d95238b0fa5a",
+    "media/labs/ecosystem-recovery.js": "39076975d3b1d2e42ddbc4949c8b3e41c85ac681",
+    "media/labs/factory-restart.js": "e66b1d2b2365c86a3d4bb44d0c8448c6091a3305",
+    "media/labs/genetic-continuity.js": "57880168be6afb25fdbd2a16c6eddc6719c86394",
+    "media/labs/medium-exposure.js": "65bae32cec5c08a813fbb94c978593a836c7bbb2",
+    "media/labs/models.js": "7e3345d2e6119ccdb56918a0e0995077477b0e4a",
+    "media/labs/population-momentum.js": "b411b5d5448e0e07071ac3b6f8ddbfb092e82522",
+    "media/labs/propulsion-budget.js": "520d718df77ba50ae8ffd1d29d25bbc1c938e2fb",
+    "media/labs/repair-continuity.js": "3ba417b2a0ed3444f8f3d2836a2dddd412be3fce",
+    "media/labs/scout-decision.js": "46605b1c9160023b9cb4013ee9cd79cf126b69da",
+    "media/labs/shield-geometry.js": "012cfa04fbd551016a47d4579dadd12cecc1c4d0",
+    "media/labs/skill-continuity.js": "a27dc5f098bf12dd010ed74837b489ab25c9c1a1",
+    "media/labs/speed-cost.js": "ab85fa71c3500a0b4e5dd460b6d99ca4cb01c98f",
+    "media/labs/test-results.txt": "cdb12fbc21d43719803104bbc151b6ccc45c8267",
+    "media/labs/test.cjs": "6c4e734d0991de813365cc60bf363a47f61a7054",
+    "thought-system/reviews/LS-BookFn-P1-sources.json": "1c314ed5e143f26a827885341e088796a78a650b"
+  },
+  "manuscriptBlobsVerified": 26,
+  "executions": [
+    {
+      "file": "calculations/LS-U005.cjs",
+      "exit": 0,
+      "stderr": "",
+      "bytes": 1342,
+      "sha": "6888ced10f489ee01ddb6e68997b8f0685eafbb9",
+      "expected": "969067cf6cfb3db7a7d8c7309f559376a05eb62f",
+      "equal": false,
+      "count": 56
+    },
+    {
+      "file": "calculations/LS-U006.cjs",
+      "exit": 0,
+      "stderr": "",
+      "bytes": 2413,
+      "sha": "15829e39be6d7e6ba7f63ed9c379dde3f0cacf32",
+      "expected": "c2a620a8535244c449c030b627cc81c6df3e2bd4",
+      "equal": false,
+      "count": 1004
+    },
+    {
+      "file": "calculations/LS-U007.cjs",
+      "exit": 0,
+      "stderr": "",
+      "bytes": 1292,
+      "sha": "d399216a2428fa5e1ee1978355c58bb9323fa351",
+      "expected": "d52b75046b2755352d48c163f059b8fc773fda3d",
+      "equal": false,
+      "count": 249
+    },
+    {
+      "file": "calculations/LS-U008.cjs",
+      "exit": 0,
+      "stderr": "",
+      "bytes": 3073,
+      "sha": "3238dd84dbb14181168c545072f5817f04fb3d95",
+      "expected": "3f1dbb432e1694c4518cd8d79bd47b1df98b2d3c",
+      "equal": false,
+      "count": 644
+    },
+    {
+      "file": "calculations/LS-U009.cjs",
+      "exit": 0,
+      "stderr": "",
+      "bytes": 3330,
+      "sha": "a8c5a787533ae9245e78b3ce473a48f1deca042d",
+      "expected": "08c288de310b464ea46363a66006ea2859bb73ea",
+      "equal": false,
+      "count": 3057
+    },
+    {
+      "file": "calculations/LS-U010.cjs",
+      "exit": 0,
+      "stderr": "",
+      "bytes": 1368,
+      "sha": "8e11f843416cbcd1766c82fa00049b6ebbe88294",
+      "expected": "1c0908cb7c75c9d769ef2e7fd8817a78b6cc32ab",
+      "equal": false,
+      "count": 441
+    },
+    {
+      "file": "calculations/LS-U011.cjs",
+      "exit": 0,
+      "stderr": "",
+      "bytes": 4702,
+      "sha": "7d56a5d4ede333db3f6bcb7a3636de147a1174f7",
+      "expected": "2d58fecf91a8f337573f98ea0f01521f70135a6c",
+      "equal": false,
+      "count": 653
+    },
+    {
+      "file": "calculations/LS-U012.cjs",
+      "exit": 0,
+      "stderr": "",
+      "bytes": 2817,
+      "sha": "7c7ec8fb3bae05906ded039a36a167a7ad31fa4d",
+      "expected": "f902761179aab241830d6d2a8a9e2845f0310807",
+      "equal": false,
+      "count": 624
+    },
+    {
+      "file": "calculations/LS-U013.cjs",
+      "exit": 0,
+      "stderr": "",
+      "bytes": 12053,
+      "sha": "dd46c7d459cba485a62ff65b817ee6442dbfc1c3",
+      "expected": "33e187c2c236b3759b9eac86afb099e9b2bf4ac2",
+      "equal": false,
+      "count": 520
+    },
+    {
+      "file": "calculations/LS-U014.cjs",
+      "exit": 0,
+      "stderr": "",
+      "bytes": 172,
+      "sha": "222b52fe2e3d9954fa2b5b9b31ed5a0f351d5973",
+      "expected": "3d893c5ce074fb34d13acee93e5d979a1827ce4f",
+      "equal": false,
+      "count": 488
+    },
+    {
+      "file": "calculations/LS-U015.cjs",
+      "exit": 0,
+      "stderr": "",
+      "bytes": 2117,
+      "sha": "7fc691cffc799e4ada3c8e0c260b31e301ce1fb9",
+      "expected": "aa0a5f2126acc2227a8e45b213f31a03912eff40",
+      "equal": false,
+      "count": 5927
+    },
+    {
+      "file": "calculations/LS-U016.cjs",
+      "exit": 0,
+      "stderr": "",
+      "bytes": 592,
+      "sha": "69b3d4812e6f9ad71fa6060cba72f51f3633e5e5",
+      "expected": "6b4e225813e3e223788b5d65483b9e7c94212bc1",
+      "equal": false,
+      "count": 131226
+    },
+    {
+      "file": "calculations/LS-U018.cjs",
+      "exit": 0,
+      "stderr": "",
+      "bytes": 2020,
+      "sha": "708eed34238b45f8360fda647026d2abc187ac47",
+      "expected": "0f4ece221525f92e1bc19d5717cd2988b6f34788",
+      "equal": false,
+      "count": 7509
+    },
+    {
+      "file": "media/labs/test.cjs",
+      "exit": 0,
+      "stderr": "",
+      "bytes": 460,
+      "sha": "60d59c1863a3df08a0dcdec7f15698db97f40e1e",
+      "expected": "cdb12fbc21d43719803104bbc151b6ccc45c8267",
+      "equal": false,
+      "count": [
+        7509,
+        131226,
+        5927,
+        488,
+        520,
+        624,
+        653,
+        441,
+        3057,
+        644,
+        249,
+        1004,
+        56,
+        655
+      ]
+    }
+  ],
+  "comparison": {
+    "byteExact": 0,
+    "exactLeadingJson": [
+      5,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13
+    ],
+    "oneULPDifferences": {
+      "U006": [
+        "/rows/3/q",
+        "/rows/3/jetGWhPerTonne",
+        "/rows/3/minYears"
+      ],
+      "U010": [
+        "/horizons/1/noRepair"
+      ]
+    },
+    "normalizedHistoricalSnapshots": [
+      14,
+      15,
+      16,
+      18
+    ],
+    "additionalU018CasesWithoutSnapshot": 3,
+    "specialized": 152398,
+    "shared": 655
+  }
+}
