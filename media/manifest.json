@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "scope": "Leaving the Solar System only",
+  "baseline": "ee542d94e9d84bf22e778dd69acec9ad8d663fc9",
+  "sourceVersion": "759e25e54c0bbe9f71e8f306d41405273c812a7c",
+  "figures": [
+    {
+      "id": "travel",
+      "unit": "LS-U001",
+      "chapter": "chapters/001-meaning-of-leaving.md",
+      "evidence": "thought-system/research/LS-U001-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/models.js",
+      "interactive": "media/labs/index.html#travel",
+      "fallback": "media/figures/travel.svg",
+      "defaults": {
+        "logSpeed": 1.2304489213782739
+      },
+      "caption": "改变恒定巡航速度，比较固定的两段距离；这是运动学尺度，不是航线预测。",
+      "limitations": "起点取固定距离的原点，直线匀速，不计加减速、引力与相对论。光年是距离单位。"
+    },
+    {
+      "id": "water",
+      "unit": "LS-U002",
+      "chapter": "chapters/002-conditions-and-deadlines.md",
+      "evidence": "thought-system/research/LS-U002-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/models.js",
+      "interactive": "media/labs/index.html#water",
+      "fallback": "media/figures/water.svg",
+      "defaults": {
+        "rate": 98,
+        "years": 10
+      },
+      "caption": "比较有无回收时的净补水量。高回收率本身不能证明整个系统更轻或更可靠。",
+      "limitations": "固定处理流量4 kg/日，稳定回收率；不计初始充水、设备质量、电力、备件、额外损失。100%是理想设定。"
+    },
+    {
+      "id": "inventory",
+      "unit": "LS-U002",
+      "chapter": "chapters/002-conditions-and-deadlines.md",
+      "evidence": "thought-system/research/LS-U002-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/models.js",
+      "interactive": "media/labs/index.html#inventory",
+      "fallback": "media/figures/inventory.svg",
+      "defaults": {
+        "arrival": 4
+      },
+      "caption": "移动补给日期，观察任务是否在到货前就出现缺口。",
+      "limitations": "初始2.5 kg，需求1 kg/日，补给2 kg，任务4日。零线以下为计划累计缺口，不是负物理库存；中断后活动不会自动恢复。"
+    },
+    {
+      "id": "signal",
+      "unit": "LS-U002",
+      "chapter": "chapters/002-conditions-and-deadlines.md",
+      "evidence": "thought-system/research/LS-U002-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/models.js",
+      "interactive": "media/labs/index.html#signal",
+      "fallback": "media/figures/signal.svg",
+      "defaults": {
+        "distance": 4.24,
+        "fraction": 0.1,
+        "progress": 100
+      },
+      "caption": "调节固定端点距离、假想货运速度，沿时间轴查看故障报告和回复。",
+      "limitations": "静止端点、光速通信、地球立即回复；货运从收到求助后才发出，速度为假设。不代表0.1c货运已可实现。动画时间压缩，不是实际运动画面。"
+    },
+    {
+      "id": "sunlight",
+      "unit": "LS-U003",
+      "chapter": "chapters/003-sunlight-and-energy.md",
+      "evidence": "thought-system/research/LS-U003-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/models.js",
+      "interactive": "media/labs/index.html#sunlight",
+      "fallback": "media/figures/sunlight.svg",
+      "defaults": {
+        "area": 100,
+        "load": 1,
+        "distance": 120
+      },
+      "caption": "调整面积、持续负载及目标距离，比较直接发电与累计电能的两个不同判据。",
+      "limitations": "1 AU起步，η=30%，50 km/s径向匀速，零初始储能；无限无损储能是理想上界。不计推进和设备质量；若起始功率不足则不能从起点维持。"
+    },
+    {
+      "id": "rtg",
+      "unit": "LS-U004",
+      "chapter": "chapters/004-carried-energy-and-heat.md",
+      "evidence": "thought-system/research/LS-U004-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/models.js",
+      "interactive": "media/labs/index.html#rtg",
+      "fallback": "media/figures/rtg.svg",
+      "defaults": {
+        "units": 10,
+        "years": 100
+      },
+      "caption": "比较以毅力号MMRTG初始参数为参照的衰变功率与固定负载。",
+      "limitations": "110 W、45 kg/台、88年近似半衰期，恒转换效率；14年是标称运行寿命，不能将百年外推当作设备寿命保证。不计储能/热控/配电质量。"
+    },
+    {
+      "id": "radiator",
+      "unit": "LS-U004",
+      "chapter": "chapters/004-carried-energy-and-heat.md",
+      "evidence": "thought-system/research/LS-U004-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/models.js",
+      "interactive": "media/labs/index.html#radiator",
+      "fallback": "media/figures/radiator.svg",
+      "defaults": {
+        "heat": 100,
+        "temp": 300
+      },
+      "caption": "改变排热功率和绝对温度，观察辐射面积的四次方依赖。",
+      "limitations": "发射率0.9，背景吸收可忽略，均匀等温有效发射面积，非单面投影；不计真实热传输、遮挡和结构。"
+    },
+    {
+      "id": "carnot",
+      "unit": "LS-U004",
+      "chapter": "chapters/004-carried-energy-and-heat.md",
+      "evidence": "thought-system/research/LS-U004-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/models.js",
+      "interactive": "media/labs/index.html#carnot",
+      "fallback": "media/figures/carnot.svg",
+      "defaults": {
+        "hot": 600,
+        "power": 1,
+        "ratio": 0.75
+      },
+      "caption": "改变冷端温度比例，考察固定热源温度下的理想热机，而非整船最优设计。",
+      "limitations": "可逆卡诺极限、全部机械功转换成电、冷端与辐射器等温、发射率0.9；仅发电余热。可逆极限不保证有限装置的实际功率。图中超范围面积截断。"
+    },
+    {
+      "id": "boundary",
+      "unit": "LS-U001",
+      "chapter": "chapters/001-meaning-of-leaving.md",
+      "evidence": "thought-system/research/LS-U001-notes.md",
+      "type": "static-diagram",
+      "source": "media/labs/models.js",
+      "fallback": "media/figures/boundary.svg",
+      "caption": "日球层顶与奥尔特云的距离尺度",
+      "limitations": "非精确边界和几何形状"
+    },
+    {
+      "id": "escape",
+      "unit": "LS-U001",
+      "chapter": "chapters/001-meaning-of-leaving.md",
+      "evidence": "thought-system/research/LS-U001-notes.md",
+      "type": "static-diagram",
+      "source": "media/labs/models.js",
+      "fallback": "media/figures/escape.svg",
+      "caption": "太阳二体逃逸速度曲线",
+      "limitations": "日心速度，不是地表发射Δv"
+    },
+    {
+      "id": "harvest",
+      "unit": "LS-U003",
+      "chapter": "chapters/003-sunlight-and-energy.md",
+      "evidence": "thought-system/research/LS-U003-notes.md",
+      "type": "static-diagram",
+      "source": "media/labs/models.js",
+      "fallback": "media/figures/harvest.svg",
+      "caption": "累计太阳能积分收敛曲线",
+      "limitations": "固定匀速、面积、效率与恒定光源"
+    },
+    {
+      "id": "heat",
+      "unit": "LS-U004",
+      "chapter": "chapters/004-carried-energy-and-heat.md",
+      "evidence": "thought-system/research/LS-U004-notes.md",
+      "type": "static-diagram",
+      "source": "media/labs/models.js",
+      "fallback": "media/figures/heat.svg",
+      "caption": "发电余热与整船排热",
+      "limitations": "仅稳态、全船内耗散且无其他能量出入"
+    }
+  ],
+  "externalImages": [
+    {
+      "id": "PIA21728",
+      "unit": "LS-U001",
+      "type": "archival-photo",
+      "title": "旅行者2号装入发射整流罩的历史照片",
+      "page": "https://www.jpl.nasa.gov/images/pia21728-voyager-2-encapsulation/",
+      "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA21728.jpg",
+      "credit": "NASA/JPL-Caltech",
+      "chapter": "chapters/001-meaning-of-leaving.md",
+      "local": "media/images/PIA21728.jpg",
+      "status": "source-and-image-verified; binary-download-blocked",
+      "checked": "2026-12-11",
+      "policy": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
+    },
+    {
+      "id": "PIA14172",
+      "unit": "LS-U003",
+      "type": "ground-test-photo",
+      "title": "朱诺号发射前收拢太阳翼的地面照片",
+      "page": "https://www.jpl.nasa.gov/images/pia14172-packing-junos-power/",
+      "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA14172.jpg",
+      "credit": "NASA/JPL-Caltech/KSC",
+      "chapter": "chapters/003-sunlight-and-energy.md",
+      "local": "media/images/PIA14172.jpg",
+      "status": "source-and-image-verified; binary-download-blocked",
+      "checked": "2026-12-11",
+      "policy": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
+    },
+    {
+      "id": "PIA20703",
+      "unit": "LS-U003",
+      "type": "artist-concept",
+      "title": "朱诺号在木星附近指向地球和太阳（艺术概念图）",
+      "page": "https://www.jpl.nasa.gov/images/pia20703-juno-points-homeward-artists-concept/",
+      "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA20703.jpg",
+      "credit": "NASA/JPL-Caltech",
+      "chapter": "chapters/003-sunlight-and-energy.md",
+      "local": "media/images/PIA20703.jpg",
+      "status": "source-and-image-verified; binary-download-blocked",
+      "checked": "2026-12-11",
+      "policy": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
+    },
+    {
+      "id": "PIA14111",
+      "unit": "LS-U003",
+      "type": "artist-concept",
+      "title": "旅行者号及RTG支架（艺术渲染图，非在轨实拍）",
+      "page": "https://www.jpl.nasa.gov/images/pia14111-model-of-voyager-artist-concept/",
+      "url": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA14111.jpg",
+      "credit": "NASA/JPL-Caltech",
+      "chapter": "chapters/003-sunlight-and-energy.md",
+      "local": "media/images/PIA14111.jpg",
+      "status": "source-and-image-verified; binary-download-blocked",
+      "checked": "2026-12-11",
+      "policy": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
+    }
+  ]
+}

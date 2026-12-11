@@ -1,6 +1,6 @@
 # RESUME · 固定恢复入口
 
-2026-12-11。PTS 0.5.4 / CCP 2.0；本轮上游固定main aa260b6513e6f6116f064b2048ecc8bb9b20851e。[本书适配](README.md)；最新中文语义资源与母语校准前移、五级函数条款继承，CYM整体边际判定继续有效。每轮重查上游实际HEAD及差异。
+2026-12-11。PTS 0.5.4 / CCP 2.0；本轮上游固定main 759e25e54c0bbe9f71e8f306d41405273c812a7c（与aa260b6比较，规范未变）。[本书适配](README.md)；最新中文语义资源与母语校准前移、五级函数条款继承，CYM整体边际判定继续有效。每轮重查上游实际HEAD及差异。
 
 当前 LS-U004 reviewed：输入main f5a244b5eab2099046cebfc81920d421637e3e53；[正式正文](../chapters/004-carried-energy-and-heat.md)、[注23–30](research/LS-U004-notes.md)、[复算](../calculations/LS-U004.js)、[审查](reviews/LS-U004-review.md)。前三单元原件保持blob U001 224f6b73f9e21fb084094afa7a9b14547e63125f、U002 6b4ec24efd43d78e4cd671d94f353f8d3b902154、U003 7bdc396ac765d5e1f8cac48d589efb3e2d73ebd6。四个工作书稿单元经局部审查，未出版，尚无正式章界；远端接受以实际HEAD及文件树复验为准。无待审替代稿。恢复核[CONTINUITY](CONTINUITY.md)、[THOUGHT_GRAPH](THOUGHT_GRAPH.md)、[arguments](arguments.md)、[questions](questions.md)及必要原文。
 
@@ -11,3 +11,8 @@
 固定执行：KA/ODC/CYM整体边际判定/RMW五级/RCRM/按需CRA/AR/PER/CCP；母语校准从中文思想形成、论证组织开始，复核自然现代汉语的词语、语义保真，不设用典或成语指标；每批真实ParagraphFn+SectionFn、证据/单位/逻辑/压缩/中文/RER；高层按自然边界和依赖冲突触发，不虚报。ContinuityFn先恢复，成果和入口同一提交、非强制快进、远端复验；每有效单元后及下一重型前continue/narrow/handoff，5/3仅复核提示。无预设大纲、字数或结论；无修改上游、其他著作、博客发布/部署或仓库可见性授权。
 
 固定恢复指令：继续《离开太阳系》。读取 mcbbugu/leaving-the-solar-system 实际最新main、thought-system/RESUME.md及必要原文、证据、依赖、CONTINUITY；读取 mcbbugu/explorability-of-existence 最新main的PTS和必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进，若无更新从LS-Q007继续。严格执行最新架构函数、CYM整体边际判定与中文母语校准，逐有效单元审查、原子提交并复验；不预设篇幅、结构、结论，不修改上游及其他著作，不发布博客。达到迁移条件给完整交接指令。
+
+
+## 最新已审资产检查点 LS-MEDIA-001（作者授权）
+
+输入main ee542d94e9d84bf22e778dd69acec9ad8d663fc9。四份书稿已加入媒体片段；上述原件blob仍作为科学正文原始基线，当前书稿文件blob以实际main为准，剥除新增媒体片段后原文完全一致。见[图解/实验索引](../media/README.md)、[清单](../media/manifest.json)、[审查](reviews/LS-MEDIA-001-review.md)。本地12个SVG与8项交互源码、同源公式和测试已准备，远端状态由实际提交复验。4条真实JPL图源与署名已核，原始JPEG下载失败未在Git中归档；以后下载并核收据再替换链接。浏览器和读者实测未完成。以后新正文按实际认识职责，同批持久化科学图、互动、动画及静态回退和证据/许可；无有益交互不硬造。此次为媒体回补而非新增科学正文，下一原子科学任务仍LS-Q007；无其他著作/上游修改，无博客发布。

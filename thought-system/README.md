@@ -29,3 +29,8 @@
 2026-12-11 · LS-U003实际恢复上游 68f7b90733461bd09cf99a276a9ec143d9660d6b，与e5296e8的比较仅有上游书稿/审查与恢复记录更新，CYM/五级函数/CCP规范未变。继承前述约束，不作新的架构升级。具体见[审查](reviews/LS-U003-review.md)。
 
 2026-12-11 · 上游 aa260b6513e6f6116f064b2048ecc8bb9b20851e 新增[中文语义资源与母语校准](https://github.com/mcbbugu/explorability-of-existence/blob/aa260b6513e6f6116f064b2048ecc8bb9b20851e/thought-system/README.md)及[五级函数](https://github.com/mcbbugu/explorability-of-existence/blob/aa260b6513e6f6116f064b2048ecc8bb9b20851e/thought-system/structure-functions.md)相应职责，继承AR有界试行：思想形成即使用自然中文，词语/熟语如常选用，必要时核其语义与证据，不强制用典、造词、成语配额；结合既有逻辑/CYM/RCRM/RER，不增模块。对本书科学证据与公式保真为硬约束；未宣称实测母语收益。见[U004审查](reviews/LS-U004-review.md)。
+
+
+## 科学图解与交互阅读的持久化（2026-12-11，作者授权）
+
+已回补U001–U004，[媒体索引](../media/README.md)及[实际审查](reviews/LS-MEDIA-001-review.md)。上游固定 759e25e54c0bbe9f71e8f306d41405273c812a7c；不增层、不修改上游。以后每批正文的真实有效图解、交互、动画（如果有）及科学图像默认与正文同批保存。每项保留稳定ID、原文锚点、证据、模型/输入/假设、默认静态图、源码/复算、版权/署名、无法使用交互时的充分阅读路径。无认识职责不强制生成；图片不可归档时标真实状态。复用ParagraphFn/SectionFn/RCRM/CYM及AR/PER/CCP；不宣称阅读效果或浏览器已实测，无独立网页部署或博客发布授权。当前媒介单元仅表达与持久化，不计科学增量；下一科学任务仍Q007。

@@ -14,3 +14,8 @@
 - [续稿：太阳仍然照耀着我们](chapters/003-sunlight-and-energy.md)（LS-U003；太阳能与储能的距离约束）
 
 - [续稿：黑暗中的炉火](chapters/004-carried-energy-and-heat.md)（LS-U004；携带式供电、寿命及散热）
+
+
+## 科学图解与交互阅读
+
+[本书图解、实验、来源及许可索引](media/README.md) · [离线实验页面源码](media/labs/index.html)（下载仓库后在浏览器打开，GitHub文件浏览器不执行HTML）。
