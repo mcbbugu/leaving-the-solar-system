@@ -405,6 +405,36 @@
       },
       "caption": "先遣与后续航行、直传与地球转发的时空线及决策截止",
       "limitations": "固定静止端点、直线瞬时加速后匀速，地球/目的地静止坐标年；假定先遣端可在目标位置完成报告并发送，完整报告的最后一位以光速传播，可靠接收、解码及地球转发无额外延迟，地球先收到可随船携带。未计真实探测、加减速、光束指向、功率/带宽、数据错误、处理、目标运动、后续飞船改轨能力。到达时限仅为理想必要条件，不代表真实可通信或载人航行。"
+    },
+    {
+      "id": "stellar-braking-route",
+      "unit": "LS-U019",
+      "chapter": "chapters/019-common-design.md",
+      "evidence": "thought-system/research/LS-U019-notes.md",
+      "type": "static",
+      "source": "media/figures/stellar-braking-route.svg",
+      "fallback": "media/figures/stellar-braking-route.svg",
+      "defaults": {
+        "earthToABYears": 75,
+        "ABToProximaYears": 46
+      },
+      "caption": "太阳→α Cen A/B→比邻星束缚轨道，名义75+46年",
+      "limitations": "概念示意，不按比例，不为实际轨迹，历元与入射速度/热/控制需重新验证。"
+    },
+    {
+      "id": "sail-density-gap",
+      "unit": "LS-U019",
+      "chapter": "chapters/019-common-design.md",
+      "evidence": "thought-system/research/LS-U019-notes.md",
+      "type": "static",
+      "source": "media/figures/sail-density-gap.svg",
+      "fallback": "media/figures/sail-density-gap.svg",
+      "defaults": {
+        "nominalFilmGPerM2": 0.00076,
+        "experimentalFilmGPerM2": 0.7
+      },
+      "caption": "对数尺度：2017名义帆膜与2026波纹样品面密度",
+      "limitations": "面积与面密度换算，不同光学/力学设计域，非可直接互换或真实放大证明。"
     }
   ],
   "externalImages": [
@@ -469,5 +499,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U018"
+  "latestMediaUnit": "LS-U019"
 }

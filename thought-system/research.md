@@ -83,3 +83,7 @@
 ## LS-U018（2026-12-11）
 
 [注107–113](research/LS-U018-notes.md)与[正文](../chapters/018-before-we-arrive.md)。核ESO 2016网页、2025 NIRPS作者摘要、2019 Spitzer原刊摘要/HTML、2026 XMM作者稿HTML及书目、NASA宜居带网页、2024 HARMONI模拟摘要、2020星际通信原刊检索段及2018相关作者稿HTML。直开若干原刊失败，未分析PDF或原始数据。独立固定端点直传/转发时序，返回Q019-02。
+
+## LS-U019（2026-12-11）
+
+[注114–119](research/LS-U019-notes.md)、[正文](../chapters/019-common-design.md)与[审查](reviews/LS-U019-review.md)。KA：2017 Heller/Hippke原刊检索HTML摘要及§2.2、3、5、Heller/Hippke/Kervella后续原刊摘要及meta §3.1，2026 Campbell等材料实验HTML方法/面密度/讨论，2018 Parkin、2017 Hoang等、2020 Messerschmitt等摘要。部分直开失败，未复算轨迹或核PDF/原始实验。独立名义面积质量、材料密度比及任务时窗账目，1346项V8断言通过；共同可行域未证。返回Q019-03。

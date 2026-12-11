@@ -1,0 +1,11 @@
+{
+  "count": 1346,
+  "filmG": 76,
+  "totalG": 86,
+  "extraG": 9.999999999999993,
+  "prototypeKg": 70,
+  "ratio": 921.0526315789473,
+  "oldSlack": -16.240000000000002,
+  "newSlack": 3.76,
+  "minimumBitsPerYear": 265.95744680851067
+}
