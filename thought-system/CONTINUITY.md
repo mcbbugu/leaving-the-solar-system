@@ -95,3 +95,5 @@
 2026-12-11 · BookFn-P4c：输入main 025f55ca64be33525899c6b73a7892f564d49016、上游ec19bcd469ca96d629de70b0222fe6cf8d5d8f8a（identical）。核26正文与P1清单相同，实读U025–026、注152–157/A75–80、计算/媒体及局部自审；核Kennedy/Heller/Messerschmitt、NASA DS1/Dawn、Parkin2018/2020作者PDF截图、Kong2026书目/摘要。2788项独立复算及β方程RK4，近零舍入容差修正后通过；非旧全套/真实工程。四项候选未采纳，归并六类任务接口，[审查](reviews/LS-BookFn-P4c-launch-and-integrated-case.md)。固定26篇分块正文覆盖完成，旧稿/图/注不变。下一P5a合并去重修订与原文锚点，再核全局/证据/异议/媒体及计算。未发布。
 
 2026-12-11 · BookFn-P5a：输入main 92b83f47dd03bde74673d013843b234dd19ccd72，上游 a79334cc4a3803e3922909016d8df8263faa9534。截图中未提交整合未能直接恢复；按八份正式分块报告和26固定blob恢复，核关键原句、注释及论证记录。归并H01–H10、S01–S09及可选/不重写项，见[修订清单](reviews/LS-BookFn-P5a-revision-candidates.md)。无旧正文、图、正式引注或博客改动，未重复旧数值审查。下一P5b1先核全局逻辑及任务终点，再分块异议、证据、媒体计算及阅读；历史稿采纳、结构、结束和发布待作者决定。CCP narrow，真实容量未知。
+
+2026-12-11 · P5a-X1：并行main已完成P5a 5501a69b0b193bee47c123673a6fc622d6aad8ae，交互侧保留实际新增精确执行附件，不重写报告。固定原始92b83f47dd03bde74673d013843b234dd19ccd72的23项/16路径锚点干跑通过，与实际并行树同blob；同步9项/4路径复核、模拟manifest可解析。保存32个原子候选及H/S映射，未应用正文，阅读组因工具上限/首次失败且已有报告不重做。详见[同一报告末节](reviews/LS-BookFn-P5a-revision-candidates.md)，下一仍P5b1；不发布。

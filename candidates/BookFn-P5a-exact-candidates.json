@@ -1,0 +1,373 @@
+{
+  "schema": "BookFn-P5a-exact-candidates-v1",
+  "status": "unadopted",
+  "baseline": "92b83f47dd03bde74673d013843b234dd19ccd72",
+  "integratedAt": "5501a69b0b193bee47c123673a6fc622d6aad8ae",
+  "upstream": "a79334cc4a3803e3922909016d8df8263faa9534",
+  "authoritativeReport": "thought-system/reviews/LS-BookFn-P5a-revision-candidates.md",
+  "checks": {
+    "coreUniqueAnchors": 23,
+    "corePaths": 16,
+    "coreOriginalBlobsUnchanged": true,
+    "syncUniqueAnchors": 9,
+    "syncPaths": 4,
+    "simulatedManifestParse": true,
+    "formalFilesChanged": false
+  },
+  "mapping": {
+    "H01": [
+      "F01"
+    ],
+    "H02": [
+      "F03",
+      "F04",
+      "E12",
+      "S04",
+      "S08",
+      "S09"
+    ],
+    "H03": [
+      "F05",
+      "E12"
+    ],
+    "H04": [
+      "F07",
+      "S03"
+    ],
+    "H05": [
+      "F02",
+      "E11"
+    ],
+    "H06": [
+      "F08",
+      "F09",
+      "E13",
+      "S02"
+    ],
+    "H07": [
+      "E08"
+    ],
+    "H08": [
+      "F06",
+      "S01"
+    ],
+    "H09": [
+      "E06"
+    ],
+    "H10": [
+      "E02",
+      "S05",
+      "S06",
+      "S07"
+    ],
+    "S01": [
+      "E01"
+    ],
+    "S04": [
+      "E09"
+    ],
+    "S05": [
+      "E03",
+      "E04",
+      "E05",
+      "E10"
+    ],
+    "S06": [
+      "E07"
+    ],
+    "S08": [
+      "E14"
+    ]
+  },
+  "edits": [
+    {
+      "id": "F01",
+      "group": "required",
+      "path": "chapters/013-ecosystem-recovery.md",
+      "before": "以这个时间上界计算，独立暂存库至少准备约7.22摩尔的空余容量，足以承担此次假设的分流；之后再按处理能力逐步回送，不能一次倾倒回去。[82]",
+      "after": "按这个保守的恢复时间上界，准备约7.22摩尔氮的独立暂存余量，就足以覆盖此次分流。实际所需余量可能更小。之后还须按照处理能力逐步回送，核查暂存库能否在规定期限内清空，以及回送期间各项必要功能能否持续满足。[82]",
+      "source": "P3a-R1/R2；A41",
+      "baseBlob": "e99613ff073f94b8486141bc31d597b79bcd7170"
+    },
+    {
+      "id": "F02",
+      "group": "required",
+      "path": "chapters/016-inheriting-capabilities.md",
+      "before": "据2024年NASA会议摘要，乘员在没有接受相关预先训练、也没有实时地面指导的情况下，借助即时教学和操作引导取得了具有临床使用价值的超声图像。同年公开的研究预印本将其作为特定自主成像流程的概念验证。[100]",
+      "after": "2024年的NASA会议摘要及预印本报告了这一概念验证，2026年发表的正式论文进一步限定了结果：两名参与乘员此前未接触过该软件，操作时没有实时地面指导；按研究采用的图像评级，除一个尝试视图外，所得图像均达到临床质量。[100]",
+      "source": "P3b-1；DOI 10.1177/15305627261422798",
+      "baseBlob": "00d742d3a0d342c57833653b125db3c87db6af0f"
+    },
+    {
+      "id": "F03",
+      "group": "required",
+      "path": "chapters/019-common-design.md",
+      "before": "航行者不必为了最后一次制动而把相应的推进剂从地球一路运到目的地。同年的后续研究进一步优化轨迹，将名义航行时间从95+46年缩短到75+46年，约121年。[114–115]",
+      "after": "若这一方案成立，航行者便无需从地球一路携带用于最后一次制动的相应推进剂。同年的后续研究进一步优化轨迹，将名义航行时间从95+46年缩短到75+46年，约121年。该估计仍以比邻星能够完成最终制动为条件：优化论文结果部分采用约1280千米每秒的残余速度，方法和结论部分则写作1270千米每秒。[114–115]",
+      "source": "P4a-R1",
+      "baseBlob": "85a6d09cee48f4afab130dbb853bed5603b25237"
+    },
+    {
+      "id": "F04",
+      "group": "required",
+      "path": "chapters/019-common-design.md",
+      "before": "*概念示意；75年与46年来自2017年后续研究的名义估计，不代表特定发射日期或按比例绘制的真实轨迹。*",
+      "after": "*概念示意；75年与46年来自2017年后续研究的名义估计，依赖发射历元、双星几何与比邻星最终制动条件，不代表按比例绘制的真实轨迹。*",
+      "source": "P4a-R1",
+      "baseBlob": "85a6d09cee48f4afab130dbb853bed5603b25237"
+    },
+    {
+      "id": "F05",
+      "group": "required",
+      "path": "chapters/019-common-design.md",
+      "before": "帆膜约占76克，留给反射涂层、仪器、导航和通信等的总质量约10克。[114]",
+      "after": "帆膜约占76克，剩余全部附加质量约10克。优化论文的具体名义分配是9克骨架及反射涂层、1克科学载荷。[114–115]",
+      "source": "P4a-R2",
+      "baseBlob": "85a6d09cee48f4afab130dbb853bed5603b25237"
+    },
+    {
+      "id": "F06",
+      "group": "required",
+      "path": "chapters/021-first-infrastructure.md",
+      "before": "接收端在窗口内最多可取得功率 \\(q\\)，其余时间为零",
+      "after": "假设在整个有效窗口内，接收端可按需持续取得最高为 \\(q\\) 的可用电功率，其余时间为零",
+      "source": "P4b-R3；A64",
+      "baseBlob": "b50de9f6f48aa763fd7f7c2e28d8d09ebf7869c4"
+    },
+    {
+      "id": "F07",
+      "group": "required",
+      "path": "chapters/024-conditions-for-living.md",
+      "before": "第三行说明，一台真的能从当地取得水的设备，仍可能让住处**更依赖**外来运输；差别在于，外面运来的物品从水部分换成了维持取水能力的东西。",
+      "after": "第三行说明，一台真的能从当地取得水的设备，仍可能增加需要运入的总质量：原本运来的部分水，换成了维持取水能力所需的外来物资。",
+      "source": "P1-R4/X1",
+      "baseBlob": "6f9394f8962cce9787bd1a15aacf2e8fe56ce02e"
+    },
+    {
+      "id": "F08",
+      "group": "required",
+      "path": "chapters/026-power-from-motion.md",
+      "before": "2020年通信候选给出的原始速率，视接收方式而定，约为260比特每秒到1.5千比特每秒。在飞掠恒星后的早期，背景星光散射可能明显降低这一速率。[156]",
+      "after": "在2020年通信论文规定的光学与噪声条件下，硬判决模型的信道容量约为260比特每秒，理想泊松信道模型的容量上界约为1.5千比特每秒。飞掠恒星后的早期，背景星光散射可能明显降低这些数值。两者都不是已经验证的净数据交付率。[156]",
+      "source": "P4c-R2",
+      "baseBlob": "096e1334d85b402ea4c126df4e8da053414b9414"
+    },
+    {
+      "id": "F09",
+      "group": "required",
+      "path": "chapters/026-power-from-motion.md",
+      "before": "而非将某一时刻的理论原始速率乘以任意年数。",
+      "after": "而非将某一时刻的理论信道容量乘以任意年数。",
+      "source": "P4c-R2",
+      "baseBlob": "096e1334d85b402ea4c126df4e8da053414b9414"
+    },
+    {
+      "id": "E01",
+      "group": "source",
+      "path": "chapters/001-meaning-of-leaving.md",
+      "before": "2012 年 8 月 25 日，人类制造的一件物体第一次越过了日球层顶。",
+      "after": "2012 年 8 月 25 日，是研究团队结合多种观测证据确定的旅行者 1 号穿越日球层顶的日期。人类制造的一件物体由此第一次进入了日球层之外的星际空间。",
+      "source": "P1-X1",
+      "baseBlob": "399eff1775532a435da2a34b29191ed656243de6"
+    },
+    {
+      "id": "E02",
+      "group": "source",
+      "path": "chapters/004-carried-energy-and-heat.md",
+      "before": "NASA对MMRTG的标称运行寿命为14年",
+      "after": "NASA JPL的任务资料给出的预期运行时间至少为14年",
+      "source": "P2a-R3",
+      "baseBlob": "3bc7e6b9bd9a09976e372376aa3f4128ebc7165b"
+    },
+    {
+      "id": "E03",
+      "group": "source",
+      "path": "chapters/010-self-repairing-ship.md",
+      "before": "损坏的芯片无法更换。",
+      "after": "不可用的存储芯片无法更换。",
+      "source": "P3a-R4",
+      "baseBlob": "37196bb284286256eb7ad1132434ebff341927a2"
+    },
+    {
+      "id": "E04",
+      "group": "source",
+      "path": "chapters/010-self-repairing-ship.md",
+      "before": "原来的芯片依然损坏，但飞船重新获得了原来的功能。",
+      "after": "原先不可用的存储区域并未恢复，但飞船重新获得了原来的功能。",
+      "source": "P3a-R4",
+      "baseBlob": "37196bb284286256eb7ad1132434ebff341927a2"
+    },
+    {
+      "id": "E05",
+      "group": "source",
+      "path": "chapters/011-factory-that-makes-itself.md",
+      "before": "2025年，研究人员在地球上对返回的试样进行了包括显微检查、CT扫描和力学性能测试在内的分析。2026年11月11日，欧洲航天局进一步公布，Orbital Matter的Replicator 2卫星成功在开放太空环境中打印出一根约32.5厘米长的中空结构",
+      "after": "2025年，研究人员在地球上对返回的试样进行了显微检查、CT扫描及力学性能测试，与地面试样的比较分析仍在进行。2026年11月11日，欧洲航天局进一步公布，Orbital Matter的Replicator 2卫星成功在开放太空环境中打印出一根约32.5厘米长的树脂中空结构",
+      "source": "P3a-R4",
+      "baseBlob": "14b7f195c5501f114de18710073d7b345866a627"
+    },
+    {
+      "id": "E06",
+      "group": "source",
+      "path": "chapters/013-ecosystem-recovery.md",
+      "before": "整个110天的连接试验中，动物的氧气需求仍得到满足。[78]",
+      "after": "这项110天的气相连接试验使用不同批次的实验鼠，期间动物舱的供氧需求得到满足。研究人员同时提醒，短时过渡期的产氧能力不能直接外推为长期稳态能力。[78]",
+      "source": "P3a-R3",
+      "baseBlob": "e99613ff073f94b8486141bc31d597b79bcd7170"
+    },
+    {
+      "id": "E07",
+      "group": "source",
+      "path": "chapters/018-before-we-arrive.md",
+      "before": "这是视向速度测量所约束的质量下限，而非已经确定的真实质量，更不能据此测出地表条件。",
+      "after": "这是视向速度观测给出的最低质量估计，真实质量还取决于未知的轨道倾角；单凭这一观测也无法确定地表条件。",
+      "source": "P4a-R3",
+      "baseBlob": "d23cd65de3fc1e05b7587867dc24683629df401c"
+    },
+    {
+      "id": "E08",
+      "group": "source",
+      "path": "chapters/026-power-from-motion.md",
+      "before": "200 GW峰值发射功率、63 GWh储能、约9分钟加速",
+      "after": "200 GW峰值发射光功率、63 GWh储能、光束发射约480秒、飞船加速约550秒",
+      "source": "P4c-R1",
+      "baseBlob": "096e1334d85b402ea4c126df4e8da053414b9414"
+    },
+    {
+      "id": "E09",
+      "group": "source",
+      "path": "thought-system/research/LS-U006-notes.md",
+      "before": "区别该文近似最小系统质量目标；",
+      "after": "区别该文近似最小系统质量目标；该文[1,1] Padé近似在速度增量与排气速度之比大于2时会给出超过1的推进剂质量分数，本书完整指数模型不采用该近似；",
+      "source": "P2b-R2",
+      "baseBlob": "42d8a5c5a3f78eea61aa8835f58975b5d8ce3b30"
+    },
+    {
+      "id": "E10",
+      "group": "source",
+      "path": "thought-system/research/LS-U011-notes.md",
+      "before": "[3D-printed space metal ready for tensile testing](https://www.esa.int/media/3d-printed-space-metal-ready-for-tensile-testing)，2025-11-12（实际核HTML L219–226显微/CT、地面加工和拉伸/弯曲试验）",
+      "after": "[A close-up look at the first metal part made in space](https://www.esa.int/articles/a-close-up-look-at-the-first-metal-part-made-in-space)，2025-11-13；2025-11-12[试样说明](https://www.esa.int/ESA_Multimedia/Images/2025/11/3D-printed_space_metal_ready_for_tensile_testing)（P3a核机构HTML：显微/CT、拉伸/弯曲试验与仍在进行的地面对照分析）",
+      "source": "P3a-R4",
+      "baseBlob": "90417a6b66f88f0afa2f21137a8b68690d7d4db7"
+    },
+    {
+      "id": "E11",
+      "group": "source",
+      "path": "thought-system/research/LS-U016-notes.md",
+      "before": "未取得全文、原始图像、具体操作者既有背景或独立临床结果，不推断所有医学能力可替代，不提供医学操作指导。",
+      "after": "P3b补核Ebert等2026年正式出版论文（https://doi.org/10.1177/15305627261422798）：两名乘员、两次操作、此前未接触该软件且无实时地面指导；按研究评级除一个尝试视图外均达临床质量。未重核完整操作数据、原始图像、操作者既有医学背景或独立临床结果，不推断所有医学能力可替代，不提供医学操作指导。",
+      "source": "P3b-1",
+      "baseBlob": "e4725120bd0032132ae826ef022678524afc3e1f"
+    },
+    {
+      "id": "E12",
+      "group": "source",
+      "path": "thought-system/research/LS-U019-notes.md",
+      "before": "75+46=121年为名义值，轨迹随双星轨道相位；",
+      "after": "75+46=121年为名义值，轨迹随双星轨道相位；P4a核作者v2 HTML（https://arxiv.org/html/1704.03871v2），§II.1的名义质量分配为76g膜、9g骨架及涂层、1g科学载荷；§III.1采用1280km/s的残速可吸收前提，§II.2.1及结论写1270km/s，保留原文差异，不推定原因。最终制动仍须满足相应条件；",
+      "source": "P4a-R1/R2",
+      "baseBlob": "7857fb6e95608d6f29b9a029fbaf685dd850337b"
+    },
+    {
+      "id": "E13",
+      "group": "source",
+      "path": "thought-system/research/LS-U026-notes.md",
+      "before": "260/1500 bit/s原始模型",
+      "after": "P4c核§4：1角秒分离条件下260 bit/s硬判决模型容量、1500 bit/s理想Poisson信道容量上界，非已验证净数据率",
+      "source": "P4c-R2",
+      "baseBlob": "637fc41947d94c9f12e97d6b403d7bb35375aeaf"
+    },
+    {
+      "id": "E14",
+      "group": "source",
+      "path": "thought-system/research/LS-U026-notes.md",
+      "before": "[157] Experimental study on electrostatic direct conversion of kinetic energy of charged energetic particles to electric energy. Plasma Science and Technology (2026-05-12).",
+      "after": "[157] Kong et al. (2026). Experimental study on electrostatic direct conversion of kinetic energy of charged energetic particles to electric energy. Plasma Science and Technology 28(5), 054001 (2026-05-12).",
+      "source": "P4c-R3",
+      "baseBlob": "637fc41947d94c9f12e97d6b403d7bb35375aeaf"
+    },
+    {
+      "id": "S01",
+      "group": "sync",
+      "path": "thought-system/arguments.md",
+      "before": "接收功率上限q、持续负载P>0",
+      "after": "有效窗口内可按需持续取得最高q的接收功率、持续负载P>0",
+      "dependsOn": "F06",
+      "baseBlob": "7112f84a8de56286902789a3230d83d9f5ffdacd"
+    },
+    {
+      "id": "S02",
+      "group": "sync",
+      "path": "thought-system/arguments.md",
+      "before": "原2020链路原始260–1500bps与100W平均/理想1024元PPM峰值102.4kW为不同接口条件",
+      "after": "原2020链路硬判决260bps与理想信道容量上界1500bps、100W平均/理想1024元PPM峰值102.4kW为不同接口条件",
+      "dependsOn": "F08/F09",
+      "baseBlob": "7112f84a8de56286902789a3230d83d9f5ffdacd"
+    },
+    {
+      "id": "S03",
+      "group": "sync",
+      "path": "thought-system/arguments.md",
+      "before": "稳态同服务假设，产水不自动降低外来依赖，非总体工程判据",
+      "after": "稳态同服务假设，产水不自动降低外运总质量，断供保障另证，非总体工程判据",
+      "dependsOn": "F07",
+      "baseBlob": "7112f84a8de56286902789a3230d83d9f5ffdacd"
+    },
+    {
+      "id": "S04",
+      "group": "sync",
+      "path": "thought-system/arguments.md",
+      "before": "起飞历元未定；未计入的发射、操作、处理及真实链路占用余量；",
+      "after": "起飞历元未定；优化轨迹以比邻星完成最终减速为条件（原文残速1270/1280km/s两种写法见注115）；未计入的发射、操作、处理及真实链路占用余量；",
+      "dependsOn": "F03/F04",
+      "baseBlob": "7112f84a8de56286902789a3230d83d9f5ffdacd"
+    },
+    {
+      "id": "S05",
+      "group": "sync",
+      "path": "thought-system/arguments.md",
+      "before": "14年标称寿命；百年外推T",
+      "after": "JPL任务资料预期至少14年；百年外推T",
+      "dependsOn": "E02",
+      "baseBlob": "7112f84a8de56286902789a3230d83d9f5ffdacd"
+    },
+    {
+      "id": "S06",
+      "group": "sync",
+      "path": "media/manifest.json",
+      "before": "14年是标称运行寿命，不能将百年外推当作设备寿命保证。",
+      "after": "JPL任务资料预期至少运行14年，不能将百年外推当作设备寿命保证。",
+      "dependsOn": "E02",
+      "baseBlob": "faf3d674058e68e1232fda37c33eaad1158e78bc"
+    },
+    {
+      "id": "S07",
+      "group": "sync",
+      "path": "media/labs/models.js",
+      "before": "14年是标称运行寿命，不能将百年外推当作设备寿命保证。",
+      "after": "JPL任务资料预期至少运行14年，不能将百年外推当作设备寿命保证。",
+      "dependsOn": "E02",
+      "baseBlob": "7e3345d2e6119ccdb56918a0e0995077477b0e4a"
+    },
+    {
+      "id": "S08",
+      "group": "sync",
+      "path": "media/manifest.json",
+      "before": "概念示意，不按比例，不为实际轨迹，历元与入射速度/热/控制需重新验证。",
+      "after": "概念示意，不按比例，不为实际轨迹，依赖比邻星最终制动；历元与入射速度/热/控制需重新验证。",
+      "dependsOn": "F03/F04",
+      "baseBlob": "faf3d674058e68e1232fda37c33eaad1158e78bc"
+    },
+    {
+      "id": "S09",
+      "group": "sync",
+      "path": "chapters/019-common-design.md",
+      "before": "把2017年的两个名义轨迹估计放入这项规定，",
+      "after": "在最终制动能够按各自论文假设完成的条件下，把2017年的两个名义轨迹估计放入这项规定，",
+      "dependsOn": "F03/F04",
+      "baseBlob": "85a6d09cee48f4afab130dbb853bed5603b25237"
+    }
+  ],
+  "instructions": "该文件是P5a既有报告的精确替换附件，未采纳。H/S编号以审查报告为准，本文件的F/E/S为原子操作ID，重复映射指同一操作只执行一次。依实际HEAD、基线blob、唯一原文锚点、全部相互依赖及作者授权验收后才可应用；不构成自动采纳授权。阅读候选与可选增量仍以原审查报告为准。"
+}
