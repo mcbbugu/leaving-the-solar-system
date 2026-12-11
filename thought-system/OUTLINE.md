@@ -68,3 +68,5 @@
 2026-12-11 · [BookFn-P2a](reviews/LS-BookFn-P2a-energy-speed.md)：U003–005有界审查、1440项独立核查，候选保留能量/质量与散热边界；未采纳，非整个P2终验。下一P2b U006–009，核推进、介质、防护及接口，再依实际进展转P3。
 
 2026-12-11 · [BookFn-P2b](reviews/LS-BookFn-P2b-propulsion-medium-shield.md)：U006–009全文及2103项独立核查，P2a/b航行簇有界覆盖完成；待修均候选，保留原文。下一P3a U010–013可靠性、工业、生态；再P3b U014–016，不冻结章界或宣告全书完成。
+
+2026-12-11 · [BookFn-P3a](reviews/LS-BookFn-P3a-repair-industry-ecology.md)：U010–013有界审查，18597项独立核查；区分可用性、持续、恢复初态、物质可用性与完整库存恢复；候选未采纳。下一P3b U014–016，之后P4/P5按实际结果，不冻结章界或发布。
