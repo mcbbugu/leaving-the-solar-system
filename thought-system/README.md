@@ -1,0 +1,23 @@
+# PTS 继承与《离开太阳系》的科学写作适配
+
+2026-12-11。上游 `mcbbugu/explorability-of-existence`：PTS 0.5.4 / CCP 2.0；本轮查询最新提交返回 `b6e98eaf7ae315ce1276d3a438a2e2a8ed6cf635`，并在该固定版本核对 README、RESUME 的 blob 与 main 读取一致。上游是研究原型，不复制其哲学结论、正文任务、博客授权、篇幅触发值或自动运行设置。不修改上游。
+
+## 继承契约（固定版本入口）
+
+- [PTS 总规范](https://github.com/mcbbugu/explorability-of-existence/blob/b6e98eaf7ae315ce1276d3a438a2e2a8ed6cf635/thought-system/README.md)（c25839e21cef735559c61600194c8cca79352361）；[RESUME 中的作者最新原则](https://github.com/mcbbugu/explorability-of-existence/blob/b6e98eaf7ae315ce1276d3a438a2e2a8ed6cf635/thought-system/RESUME.md)（c1d5ac55b994e06972a69a1270d5bfa23d1e5d38）。
+- [CCP 2.0，特别是 §3.1](https://github.com/mcbbugu/explorability-of-existence/blob/b6e98eaf7ae315ce1276d3a438a2e2a8ed6cf635/thought-system/context-continuity.md)；[RMW](https://github.com/mcbbugu/explorability-of-existence/blob/b6e98eaf7ae315ce1276d3a438a2e2a8ed6cf635/thought-system/recursive-multiscale-writing.md)；[五级函数](https://github.com/mcbbugu/explorability-of-existence/blob/b6e98eaf7ae315ce1276d3a438a2e2a8ed6cf635/thought-system/structure-functions.md)。
+- [KA/ODC](https://github.com/mcbbugu/explorability-of-existence/blob/b6e98eaf7ae315ce1276d3a438a2e2a8ed6cf635/thought-system/domain-coverage.md)；[RCRM/CRA](https://github.com/mcbbugu/explorability-of-existence/blob/b6e98eaf7ae315ce1276d3a438a2e2a8ed6cf635/thought-system/reader-cognitive-resource-management.md)；[RER/ERR](https://github.com/mcbbugu/explorability-of-existence/blob/b6e98eaf7ae315ce1276d3a438a2e2a8ed6cf635/thought-system/reading-experience-review.md)。
+- [AR](https://github.com/mcbbugu/explorability-of-existence/blob/b6e98eaf7ae315ce1276d3a438a2e2a8ed6cf635/thought-system/architecture-review.md)；[PER 候选运行规范](https://github.com/mcbbugu/explorability-of-existence/blob/b6e98eaf7ae315ce1276d3a438a2e2a8ed6cf635/thought-system/reviews/persistent-evolution-runtime-01.md)；[独立 CYM](https://github.com/mcbbugu/cognitive-yield-monitor)。
+
+本轮读取总规范、RESUME、上述主要契约；长工具结果出现一次截断，随后定向补读 ODC、RCRM/CRA、AR 和 RER 的相关入口、标题/关键段。本轮不宣称完成所有规范、方法文献与上游实验的逐行审计。后续涉及具体条款时定向恢复原文；每次启动查询上游实际 main 并固定版本，不从旧摘要猜测变更。
+
+## 最小科学适配（复用 KA、RMW、既有交付前审查）
+
+- 每项重要主张标明证据类型与出处：O 已观测/验证/实现；T 明示假设下的理论或计算；H 未解决关键问题的技术设想/科学假说；F 明示设定的思想实验或科幻想象。类型不等于真值排序，观测也有不确定度；Oort 云的分布模型不列为直接观测。另以“工作规定/本书推论”标识定义及逻辑综合，不把它们伪装成观测结果。
+- 计算保留单位、输入、模型、数量级、适用范围、误差及可重复方法；对于方案另核能量、物质、维护、环境、制动等约束。不能将一个运动学算例当成完成任务的工程证明。初始计算见 `calculations/`，不启动完整轨道模拟以免夸大精度。
+- ODC 三方向：直接证据、异质入口发现、表达帮助。学科不设配额；高影响缺口在进入依赖推论前补查或限定。先科学事实再推论，不为概念造词。检索优先原刊、NASA/ESA/JPL、专业研究机构；明确摘要、全文及未取得原文之别。
+- RMW：ParagraphFn 与 SectionFn 每批实际执行；章、部、全书由自然边界及重大依赖变更触发。本书只因核心问题、反例、证据链、阅读价值及作者确认达到自然完成而结束；不设预定篇幅、章节或必然乐观终点。正式正文是经局部审查的工作书稿，不等于已发表或已验证全书。
+- RCRM：先提供可连续阅读正文，尺度比较承担理解职责，认知恢复锚点仅在依赖切换/实际重入需求时按需设置，保持可选且可回原文。当前首单元可自足，CRA 暂不另造；后续探索非传统电子书知识界面不阻断主线。无读者测试不得宣称测得效果。
+- AR：最小适配，使用现有文献/计算档案及审查，不增新层；未来只有真实瓶颈及高必要性才提出改进，不擅改上游。PER 依实际权限逐单元复验，不声称自动执行器已部署，不新增定时任务。CCP §3.1：高风险操作前及有效单元远端复验后实际决策 continue/narrow/handoff；5/3仅复核提示；未知容量不捏造。远端不可写则标为 blocked、先保全可见候选或本地检查点，不启动下一重型步骤，不冒充远端接受。
+
+作者授权：独立仓库默认 main 持久化、未有则在权限允许时建私有仓库；无博客发布、无其他著作改动；任何历史书稿重排/大规模改写、公开或部署不擅自进行。

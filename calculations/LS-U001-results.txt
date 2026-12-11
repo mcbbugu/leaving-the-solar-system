@@ -1,0 +1,13 @@
+     1 AU: light 8.317 min, 0.139 h, 0.006 d, 0.00002 y
+   120 AU: light 998.010 min, 16.633 h, 0.693 d, 0.00190 y
+  2000 AU: light 16633.493 min, 277.225 h, 11.551 d, 0.03163 y
+  5000 AU: light 41583.732 min, 693.062 h, 28.878 d, 0.07906 y
+ 10000 AU: light 83167.464 min, 1386.124 h, 57.755 d, 0.15813 y
+100000 AU: light 831674.640 min, 13861.244 h, 577.552 d, 1.58125 y
+120→100000 AU at 17 km/s radial constant: 27851.66 years
+4.24 ly at 17 km/s constant: 74771.77 years (distance from fixed origin, not trajectory)
+17 km/s = 3.5861 AU/year
+escape speed at 1 AU: 42.12192 km/s
+escape speed at 120 AU: 3.84519 km/s
+escape speed at 150 AU: 3.43924 km/s
+PASS: SI dimensional construction, scale checks, counterexample energy signs and threshold.
