@@ -1,0 +1,14 @@
+{
+  "status": "not-adopted",
+  "baseline": "e953ebba22fabc8f671811eb5aaa713ee825c2ec",
+  "upstream": "a79334cc4a3803e3922909016d8df8263faa9534",
+  "edits": [
+    {
+      "id": "R-POLICY-EQUAL-01",
+      "path": "chapters/022-more-than-one-home.md",
+      "baseBlob": "365724a90a0af51c1c3b9140016d501570ab3088",
+      "before": "如果两种政策对地球风险没有任何影响，即 \\(p_1=p_0>0\\)，只要存在真实的救济机会，即 \\(s>0\\)，全局失败概率就会下降。",
+      "after": "如果两种政策下地球未达到标准的概率相同，即 \\(p_1=p_0>0\\)，只要地外社会能在一部分地球未达标的历程里达到标准，即 \\(s>0\\)，两处均未达标的概率就会下降。"
+    }
+  ]
+}
