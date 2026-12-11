@@ -1,0 +1,9 @@
+# LS-U003 · 引注与实际核查记录
+
+2026-12-11。接U002的注13–17。只使用实际核查的HTML及既有常数；未分析检索返回的PDF。数据取近似，不声称实时遥测。
+
+18. NASA Goddard, [Solar Irradiance Science](https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/science)，核HTML第9–17行：连续卫星观测自1978年，SORCE约1361 W/m²，TSIS-1 2019极小期1361.6±0.3 W/m²，周期变化约0.1%。Kopp, Greg (2025), [Solar irradiance measurements](https://doi.org/10.1007/s41116-025-00040-5), Living Reviews in Solar Physics 22, 1，核原刊HTML摘要、§1.1及§1.2检索可见段；太阳辐射总功率、1 AU归一化通量和观测变化，未全文通读。计算采用1361的近似，不把TSI当作严格常数。
+19. NASA JPL, [Jupiter Orbit Insertion Press Kit: Quick Facts](https://www.jpl.nasa.gov/news/press_kits/juno/facts/)，核HTML Spacecraft段：太阳翼总表面积超过60 m²、地球距日条件约14 kW、木星距日条件约400 W，均是任务资料中的近似值而非当前在轨遥测。另核[JPL Calculating Solar Power in Space](https://www.jpl.nasa.gov/edu/resources/lesson-plan/calculating-solar-power-in-space/)（2024-10-21）HTML，逆平方关系及Juno有效太阳电池面积与太阳翼总面积的区别；不以总面积反推出精确在轨效率。
+20. 本书[LS-U003.js](../../calculations/LS-U003.js)及[运行结果](../../calculations/LS-U003-results.txt)。JPL单位复用U001注7；假定固定有效面积100 m²、η=0.3、1 AU起点、v=50 km/s、固定1 kW负载；x为无量纲日心距离，a为一AU的米数，1 MWh=3.6×10^9 J。无限距离积分极限来自解析推导，不是有限寿命真实太阳的预测；不计推进、热控、相对论、设备退化、初始储能、充放电损耗和容量限制。瞬时判据x≤sqrt(P1/PL)，理想储能判据x≤P1/PL（当P1≥PL时，x≥1；若P1<PL无初始储备则起点即不可维持）。前缀可行性由积分差的单调性分段论证；峰值储能位于两功率相等处。294 m²仅特定有限航程理想面积阈值，不是太阳翼设计推荐。用户提出“只要有太阳，是否就有源源不断的能量”，本单元将其具体化并检验反方。
+21. NASA, [Power: Radioisotope Thermoelectric Generators](https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/power-radioisotope-thermoelectric-generators/)及[Voyager Spacecraft](https://science.nasa.gov/mission/voyager/spacecraft/)，核HTML与检索返回的NASA设备资料：RTG将放射性衰变产生的热转换成电能，独立于阳光。未把RTG与核裂变反应堆混同，不外推数十年任务到文明尺度。
+22. NASA/JPL, [NASA Shuts Off Instrument on Voyager 1 to Keep Spacecraft Operating](https://science.nasa.gov/blogs/voyager/2026/04/17/nasa-shuts-off-instrument-on-voyager-1-to-keep-spacecraft-operating/)，2026-04-17，核HTML第240–265行：LECP关机指令、功率每年约减少4 W、加热器/仪器与维持运行的权衡。仅使用该日历史报告，不声称LECP此刻状态或每年固定减4 W的无限外推。

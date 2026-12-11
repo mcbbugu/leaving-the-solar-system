@@ -19,3 +19,7 @@
 ## LS-U002（2026-12-11）
 
 [注13–17及核查范围](research/LS-U002-notes.md)；[正文](../chapters/002-conditions-and-deadlines.md)。实际KA：NASA ISS 2023水回收实测（官方HTML）；Lynch等2026 ECLSS质量权衡（原始会议论文NTRS摘要）；NASA 2025通信延迟研究与Vera演讲摘要；2026 DTN运行说明（官方HTML）；库存守恒与固定端点因果模型（JS数值验证）。检索词 ISS 98% water recovery, life support spares logistics, deep space Earth Independent Operations communication delay, NTRS minimum-mass ECLSS, DTN. 无全文系统综述；不从有限案例外推全生态、自主或工程可行。能源、热、推进、材料/制造和社会维持待有界推进。2026 NASA太阳辐照度资料已初步定位：[Goddard TSI](https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/science)、[JPL inverse square](https://www.jpl.nasa.gov/edu/resources/lesson-plan/calculating-solar-power-in-space/)，仅作为Q005入口，不算当前能源论证完成。
+
+## LS-U003（2026-12-11）
+
+[注18–22](research/LS-U003-notes.md)及[正文](../chapters/003-sunlight-and-energy.md)。实际KA/ODC：NASA Goddard TSI（HTML），Kopp 2025原刊综述摘要及§1相关可见段，JPL Juno入轨Quick Facts和逆平方教学HTML，NASA RPS/Voyager设备资料，2026-04-17实际任务报告。检索：total solar irradiance 1361、Juno solar array watts Jupiter、Voyager RTG、inverse square spacecraft、low intensity low temperature photovoltaics（PDF结果未用于论证）；未完整审太阳电池LILT与老化或实时遥测。实际模型SI积分及储能峰值，证据限制见审查。后续携带能源、热控、材料寿命、真实质量/功率与轨迹为Q006或其依赖；未预设系统技术路线。

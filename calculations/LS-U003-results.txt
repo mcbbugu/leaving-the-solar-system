@@ -1,0 +1,19 @@
+{
+  "P1_W": 40830,
+  "direct_AU": 6.389835678638379,
+  "storage_AU": 40.83,
+  "direct_year": 0.5110071367576691,
+  "storage_year": 3.7762587712506654,
+  "E_infinite_MWh": 33.93378367045,
+  "at120": {
+    "year": 11.28231970320937,
+    "harvest_MWh": 33.65100213986292,
+    "demand_MWh": 98.90081451833333,
+    "deficit_MWh": 65.24981237847041,
+    "instant_W": 2.8354166666666667,
+    "instant_area_m2": 35268.185157972075,
+    "ideal_storage_area_m2": 293.9015429831006
+  },
+  "max_storage_MWh": 24.143707267147878
+}
+PASS: numeric checks.
