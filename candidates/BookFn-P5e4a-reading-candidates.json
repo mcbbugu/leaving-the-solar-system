@@ -1,0 +1,14 @@
+{
+  "status": "not-adopted",
+  "baseline": "8f7484c01f4ed450331bd26262dfd250778d4852",
+  "upstream": "a79334cc4a3803e3922909016d8df8263faa9534",
+  "edits": [
+    {
+      "id": "R-MEASUREMENT-01",
+      "path": "chapters/020-first-interstellar-mission.md",
+      "baseBlob": "12eba00f4f13c2ed22804cd4475bbc4fba618572",
+      "before": "前一节的一千位有效数据是人为规定的传输预算。现在可以更具体地规定科学职责：第一次飞掠至少需要让地球取得可解释的局部测量",
+      "after": "前一节在束缚轨道算例中规定了一千位有效数据，用来计算回传所需的时间和速率。这个数值不是飞掠任务的科学门槛。先问要凭什么回答问题：如果这次飞掠要区分空间差异和短时变化，地球就需要收到可解释的局部测量"
+    }
+  ]
+}
