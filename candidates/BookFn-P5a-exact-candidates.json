@@ -26,6 +26,32 @@
       "originalBlobsUnchanged": true,
       "formalFilesChanged": false,
       "report": "thought-system/reviews/LS-BookFn-P5c1-key-evidence.md"
+    },
+    "p5c2": {
+      "input": "360bfdd9711573d42932b8c91e1359f500811f0e",
+      "updatedEdits": [
+        "E14"
+      ],
+      "addedEdits": [
+        "E15",
+        "E16"
+      ],
+      "recheckedEdits": [
+        "E02",
+        "E05",
+        "E09",
+        "E10",
+        "E14",
+        "E15",
+        "E16",
+        "S05",
+        "S06",
+        "S07"
+      ],
+      "uniqueAnchorCount": 10,
+      "originalBlobsUnchanged": true,
+      "formalFilesChanged": false,
+      "report": "thought-system/reviews/LS-BookFn-P5c2-remaining-evidence.md"
     }
   },
   "mapping": {
@@ -297,8 +323,8 @@
       "group": "source",
       "path": "thought-system/research/LS-U026-notes.md",
       "before": "[157] Experimental study on electrostatic direct conversion of kinetic energy of charged energetic particles to electric energy. Plasma Science and Technology (2026-05-12).",
-      "after": "[157] Kong et al. (2026). Experimental study on electrostatic direct conversion of kinetic energy of charged energetic particles to electric energy. Plasma Science and Technology 28(5), 054001 (2026-05-12).",
-      "source": "P4c-R3",
+      "after": "[157] Kong, H. et al. (2026). Experimental study on electrostatic direct conversion of kinetic energy of charged energetic particles to electric energy. Plasma Science and Technology 28(5), 054001. 2026-02-11在线，2026-05-12正式发表.",
+      "source": "P4c-R3 / P5c2-C1；期刊官网正式卷期目录、作者书目及检索摘要",
       "baseBlob": "637fc41947d94c9f12e97d6b403d7bb35375aeaf"
     },
     {
@@ -381,7 +407,25 @@
       "after": "在最终制动能够按各自论文假设完成的条件下，把2017年的两个名义轨迹估计放入这项规定，",
       "dependsOn": "F03/F04",
       "baseBlob": "85a6d09cee48f4afab130dbb853bed5603b25237"
+    },
+    {
+      "id": "E15",
+      "group": "source",
+      "path": "thought-system/research/LS-U007-notes.md",
+      "before": "Nature Photonics 19:369–377，核原刊摘要：实验室微观薄膜光力测量。",
+      "after": "Nature Photonics 19:369–377，2025-01-30正式发表。P5c2核出版社检索可见摘要及Caltech正式版机构记录 https://authors.library.caltech.edu/records/05n2a-0wd28 ：微观50nm氮化硅悬膜，70fN、110W/cm²；2024-02-29作者预印本 https://arxiv.org/abs/2403.00117 摘要写80fN、100W/cm²。两者为同一研究的不同版本，不算两项独立实验；正文仅引用实验室光力测量，不采用任一版本的具体数值。",
+      "source": "P2b-R3 / P5c2-C5",
+      "baseBlob": "0dbbb4021f9b8929035b91bf38fbad981e99e812"
+    },
+    {
+      "id": "E16",
+      "group": "source",
+      "path": "thought-system/research/LS-U023-notes.md",
+      "before": "（网页注明2026-11-23有作者更正，未逐项复核更正前后差异）",
+      "after": "（2026-11-23作者更正 https://doi.org/10.1038/s41550-026-03052-9 ，P5c2核出版社检索可见更正正文及更新后原刊摘要：稀释系数计算错误影响甲胺、乙胺与总胺丰度、图5及扩展数据表2；作者说明核心发现不变。本书未使用受影响的丰度数值）",
+      "source": "P5c2-C7；更正与当前正文摘要",
+      "baseBlob": "67b009448bfb1c4fec30a1b6f5cb403d28ae20e7"
     }
   ],
-  "instructions": "该文件是P5a既有报告的精确替换附件，未采纳。H/S编号以审查报告为准，本文件的F/E/S为原子操作ID，重复映射指同一操作只执行一次。依实际HEAD、基线blob、唯一原文锚点、全部相互依赖及作者授权验收后才可应用；不构成自动采纳授权。阅读候选与可选增量仍以原审查报告为准。"
+  "instructions": "该文件是P5a既有报告的精确替换附件，未采纳。H/S编号以审查报告为准，本文件的F/E/S为原子操作ID，重复映射指同一操作只执行一次。依实际HEAD、基线blob、唯一原文锚点、全部相互依赖及作者授权验收后才可应用；不构成自动采纳授权。阅读候选与可选增量仍以原审查报告为准。 P5c2更新E14并新增E15/E16两项来源档案候选；均未采纳。前期32项统计为历史检查点，当前共34项，采纳时重新全量干跑。"
 }
