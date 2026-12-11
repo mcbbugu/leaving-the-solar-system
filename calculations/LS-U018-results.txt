@@ -1,0 +1,34 @@
+2026-12-11 LS-U018 actual V8 execution of serialized createScoutLab(): PASS 7509 assertions.
+{
+  "scout": 20,
+  "ship": 10,
+  "lag": 0,
+  "decision": 50,
+  "report": 0,
+  "D": 4.24,
+  "x": 2.12,
+  "a": 0.2,
+  "b": 0.1,
+  "scoutArrival": 21.2,
+  "emit": 21.2,
+  "earth": 25.439999999999998,
+  "deadline": 21.2,
+  "arrive": 42.4,
+  "directWave": 23.319999999999997,
+  "relayWave": 27.56,
+  "directSlack": -2.1199999999999974,
+  "relaySlack": -6.359999999999999,
+  "needDirect": 2.1199999999999974,
+  "needRelay": 6.359999999999999,
+  "directOK": false,
+  "relayOK": false,
+  "directReceipt": {
+    "t": 23.12727272727272,
+    "x": 2.312727272727272
+  },
+  "relayReceipt": {
+    "t": 28.266666666666662,
+    "x": 2.826666666666666
+  }
+}
+Old full suite, browser and assistive technology not rerun.

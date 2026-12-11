@@ -79,3 +79,7 @@
 ## LS-U017（2026-12-11）
 
 [注103–106](research/LS-U017-notes.md)、[正文](../chapters/017-what-to-take-with-us.md)与[跨单元组合审查](reviews/LS-Q019-01-composition-review.md)。实核NASA 2026-12-10 Voyager工程遥测新事件HTML、NASA运行概念与任务判据HTML、Voyager任务HTML、Brandt 2023原刊设计/寿命/通信/同时功率相关段及2022会议摘要；非完整方案验证。无新定量模型或媒体资产，下一Q020信息时限与目的地观测。
+
+## LS-U018（2026-12-11）
+
+[注107–113](research/LS-U018-notes.md)与[正文](../chapters/018-before-we-arrive.md)。核ESO 2016网页、2025 NIRPS作者摘要、2019 Spitzer原刊摘要/HTML、2026 XMM作者稿HTML及书目、NASA宜居带网页、2024 HARMONI模拟摘要、2020星际通信原刊检索段及2018相关作者稿HTML。直开若干原刊失败，未分析PDF或原始数据。独立固定端点直传/转发时序，返回Q019-02。

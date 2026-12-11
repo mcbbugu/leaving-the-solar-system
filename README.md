@@ -45,3 +45,5 @@
 - [续稿：如何将一个文明的能力传给下一代？](chapters/016-inheriting-capabilities.md)（LS-U016；知识与实践能力、岗位资格组合、交接时限）
 
 - [续稿：究竟需要把什么带走？](chapters/017-what-to-take-with-us.md)（LS-U017；任务系统、共同设计域与先遣探索）
+
+- [续稿：在我们抵达之前，先认识那个世界](chapters/018-before-we-arrive.md)（LS-U018；先遣观测、因果时序及决策截止）

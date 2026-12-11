@@ -386,6 +386,25 @@
       },
       "caption": "四人四并发岗位的资格分布、Hall缺口和假设交接培训",
       "limitations": "四人、四个同时进行且须由不同人员承担的单人岗位，所有人当前可用。集中资格ABC/ABC/D/D；分散资格ABC/ABD/C/D。假设第3人可学习C，需要60小时导师时间，其他训练资源可用且完成后通过独立考核；这仅是教学模型，不是真实训练周期、人员资质或可执行的飞船排班。无抢修时序、疲劳、共同失效、其他工种或操作资源约束。"
+    },
+    {
+      "id": "scout-decision",
+      "unit": "LS-U018",
+      "chapter": "chapters/018-before-we-arrive.md",
+      "evidence": "thought-system/research/LS-U018-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/scout-decision.js",
+      "interactive": "media/labs/index.html#scout-decision",
+      "fallback": "media/figures/scout-decision.svg",
+      "defaults": {
+        "scout": 20,
+        "ship": 10,
+        "lag": 0,
+        "decision": 50,
+        "report": 0
+      },
+      "caption": "先遣与后续航行、直传与地球转发的时空线及决策截止",
+      "limitations": "固定静止端点、直线瞬时加速后匀速，地球/目的地静止坐标年；假定先遣端可在目标位置完成报告并发送，完整报告的最后一位以光速传播，可靠接收、解码及地球转发无额外延迟，地球先收到可随船携带。未计真实探测、加减速、光束指向、功率/带宽、数据错误、处理、目标运动、后续飞船改轨能力。到达时限仅为理想必要条件，不代表真实可通信或载人航行。"
     }
   ],
   "externalImages": [
@@ -450,5 +469,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U016"
+  "latestMediaUnit": "LS-U018"
 }

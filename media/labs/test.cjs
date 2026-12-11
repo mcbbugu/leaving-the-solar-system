@@ -8,6 +8,7 @@ const H=require("./shield-geometry.js");H.install(M);
 const RC=require("./repair-continuity.js");RC.install(M);
 const FR=require("./factory-restart.js");FR.install(M);
 const CL=require("./carbon-loop.js");CL.install(M);
+const SD=require("./scout-decision.js");SD.install(M);console.log("PASS: "+SD.checks()+" scout-specific checks");
 const SC=require("./skill-continuity.js");SC.install(M);console.log("PASS: "+SC.checks()+" skill-specific checks");
 const DM=require("./population-momentum.js");DM.install(M);console.log("PASS: "+DM.checks()+" demography-specific checks");
 const G=require("./genetic-continuity.js");G.install(M);console.log("PASS: "+G.checks()+" genetics-specific checks");
