@@ -27,3 +27,5 @@
 - [续稿：让发动机留在太阳系](chapters/007-engine-left-behind.md)（LS-U007；光压、传播耦合与动量交换）
 
 - [续稿：宇宙真的足够空旷吗？](chapters/008-interstellar-medium.md)（LS-U008；星际介质、入射能量与罕见事件）
+
+- [续稿：一面盾牌的代价](chapters/009-cost-of-a-shield.md)（LS-U009；质子射程、几何质量与阶段性防护）

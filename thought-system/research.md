@@ -43,3 +43,7 @@
 ## LS-U008（2026-12-11）
 
 [注49–53](research/LS-U008-notes.md)与[正文](../chapters/008-interstellar-medium.md)。KA：Swaczyna等2020 ApJ原刊检索摘要/相关讨论和Princeton摘要；NIST CODATA质子质量与能量；Hoang等2017 Harvard DASH与arXiv摘要；Baalmann等2025 A&A检索摘要及ETH摘要。部分原刊直接访问失败，未核PDF或图表。区分局部中性氢估计与假想全程均匀密度；独立推导船系入射功率、固有时及总数闭合；颗粒尺寸三次方和条件泊松，不代入实际失效概率。材料损伤、阻止/次级辐射、结构寿命与屏蔽需下一Q011另证。
+
+## LS-U009（2026-12-11）
+
+[注54–59](research/LS-U009-notes.md)与[正文](../chapters/009-cost-of-a-shield.md)。KA：实际打开NIST PSTAR定义、UCL水中质子投影射程计算表、NASA小型航天器技术综述6.5及ARES高速碰撞物理HTML；查Water Walls、Crew Systems及高速试验公开网页、1992 NTRS Whipple试验摘要；定位2026 Bailer-Jones专著第12章HTML摘要，未核全文。未直接提交NIST动态表单、未读PDF，不外推质子射程或轨道碰撞实验为星际屏蔽设计。独立核固定容积薄壳几何质量、最小点及阶段损耗的出发质量系数。下一Q012核设备失效、维修恢复、共同原因及可持续保障。

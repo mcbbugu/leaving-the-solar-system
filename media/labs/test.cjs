@@ -3,7 +3,8 @@ const M=require("./models.js");
 const S=require("./speed-cost.js");S.install(M);
 const P=require("./propulsion-budget.js");P.install(M);
 const B=require("./beam-range.js");B.install(M);
-const I=require("./medium-exposure.js");I.install(M);console.log("PASS: "+I.checks()+" medium-specific checks");console.log("PASS: "+B.checks()+" beam-specific checks");console.log("PASS: "+P.checks()+" propulsion-specific checks");console.log("PASS: "+S.checks()+" speed-specific checks");
+const I=require("./medium-exposure.js");I.install(M);
+const H=require("./shield-geometry.js");H.install(M);console.log("PASS: "+H.checks()+" shield-specific checks");console.log("PASS: "+I.checks()+" medium-specific checks");console.log("PASS: "+B.checks()+" beam-specific checks");console.log("PASS: "+P.checks()+" propulsion-specific checks");console.log("PASS: "+S.checks()+" speed-specific checks");
 function runChecks(M){
  let count=0;const ok=(c,msg)=>{if(!c)throw Error(msg);count++};const near=(a,b,t,msg)=>ok(Math.abs(a-b)<=t,msg);
  near(M.compute("travel").speed,17,1e-9,"travel speed");

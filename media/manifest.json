@@ -2,7 +2,7 @@
   "version": 1,
   "scope": "Leaving the Solar System only",
   "baseline": "ee542d94e9d84bf22e778dd69acec9ad8d663fc9",
-  "sourceVersion": "a1184ee4f6f1812c663f0015754e445e18572be2",
+  "sourceVersion": "0d695e38331655deb899611f0510e62c82ef3af2",
   "figures": [
     {
       "id": "travel",
@@ -246,6 +246,24 @@
       },
       "caption": "比较固定航程下的粒子总数、累计入射动能、船上单位时间入射功率，并改变假想尘埃直径。",
       "limitations": "均匀静止介质、1 m²迎风截面、直线匀速、无偏转，氢质量取质子质量近似；球形尘埃密度假设3000 kg/m³。三条曲线各自除以同密度、同航程、0.1c时的值。只计几何遭遇和入射动能，不估计实际沉积热、损伤、尘埃丰度或失效概率。"
+    },
+    {
+      "id": "shield-geometry",
+      "unit": "LS-U009",
+      "chapter": "chapters/009-cost-of-a-shield.md",
+      "evidence": "thought-system/research/LS-U009-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/shield-geometry.js",
+      "interactive": "media/labs/index.html#shield-geometry",
+      "fallback": "media/figures/shield-geometry.svg",
+      "defaults": {
+        "volume": 100,
+        "length": 5,
+        "front": 100,
+        "side": 10
+      },
+      "caption": "保持内部圆柱容积不变，改变长度与假设的各面面密度，比较前后端和侧壁的质量。",
+      "limitations": "薄壳几何质量思想实验，前端、侧壁和后端面密度为人为给定的正数，并非经验证的防护需求。长度限定2–80 m；不计厚度占容积、结构强度、姿态、开孔、内部布置、热、尘埃及次级辐射，不输出安全设计。"
     }
   ],
   "externalImages": [
@@ -310,5 +328,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U008"
+  "latestMediaUnit": "LS-U009"
 }
