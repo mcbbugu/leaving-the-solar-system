@@ -608,6 +608,39 @@
       },
       "caption": "后行比先行更早完成的等待和报告时间边界",
       "limitations": "同一科学任务质量和可比性为前提；w+1.1δ=44.5为理想完成时间相等，非工程可行域。"
+    },
+    {
+      "id": "kinetic-power-sail",
+      "unit": "LS-U026",
+      "chapter": "chapters/026-power-from-motion.md",
+      "evidence": "thought-system/research/LS-U026-notes.md",
+      "type": "static",
+      "source": "media/figures/kinetic-power-sail.svg",
+      "fallback": "media/figures/kinetic-power-sail.svg",
+      "defaults": {
+        "beta": 0.2,
+        "diameterM": 4.1
+      },
+      "caption": "运动状态同时进入供能、阻力与通信账目",
+      "limitations": "概念示意，未表示转换器、光学结构或实际尺度；无实测工程能力。"
+    },
+    {
+      "id": "kinetic-power-trajectory",
+      "unit": "LS-U026",
+      "chapter": "chapters/026-power-from-motion.md",
+      "evidence": "thought-system/research/LS-U026-notes.md",
+      "type": "static",
+      "source": "media/figures/kinetic-power-trajectory.svg",
+      "fallback": "media/figures/kinetic-power-trajectory.svg",
+      "defaults": {
+        "distanceLy": 4.367,
+        "initialBeta": 0.2,
+        "totalMassG": 3.6,
+        "sailDiameterM": 4.1,
+        "densityPerCm3": 0.3
+      },
+      "caption": "同一路径的两种理想速度历程",
+      "limitations": "恒质量、完全截停、等量物质近零净出射动量、各向同性排能，均匀静止介质及全帆迎风；匀速为无阻力参照，非真实轨迹或一般收能下界。"
     }
   ],
   "externalImages": [
@@ -672,5 +705,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U025"
+  "latestMediaUnit": "LS-U026"
 }

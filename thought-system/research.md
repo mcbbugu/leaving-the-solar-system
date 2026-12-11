@@ -107,3 +107,7 @@
 ## LS-U025（2026-12-11）
 
 [注152–155](research/LS-U025-notes.md)、[正文](../chapters/025-before-faster-ships.md)、[审查](reviews/LS-U025-review.md)。核Kennedy出版者摘要、作者稿PDF物理第3–4页截图及相关文本，Heller 2017原刊HTML相关段落、2023通信预印本摘要、NASA DS1/Dawn官方HTML；通信HTML直开失败，未复现真实链路及论文图。独立移动端末信号时序、等待阈值和途中学习时限，2171项数值/边界/代数断言；假想速度非预测。返回Q019-08。
+
+## LS-U026（2026-12-11）
+
+[正文](../chapters/026-power-from-motion.md)、[注156–157及继承证据](research/LS-U026-notes.md)、[审查](reviews/LS-U026-review.md)。实际核Parkin 2018/2020原作者PDF相关文本与截图，Campbell 2026原刊HTML、2026直接转换摘要、2020/2023通信公开内容。同参数入射量、限定全截停/排能的动量反馈、变速时序、热/质量/峰均与净数据接口。2014项新断言含独立RK4对照，非真实光帆/链路测试；无实际整船效率。Q024有界返回，下一BookFn-P1。

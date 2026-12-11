@@ -1,0 +1,40 @@
+{
+  "count": 2014,
+  "parameters": {
+    "distanceLy": 4.367,
+    "initialBeta": 0.2,
+    "totalMassG": 3.6,
+    "sailDiameterM": 4.1,
+    "densityPerCm3": 0.3
+  },
+  "areaM2": 13.202543126711104,
+  "massSweptG": 0.27370611254707966,
+  "initialKineticGWh": 1.8532984425306036,
+  "initialIncidentW": 751.3409805739278,
+  "fullStopForceN": 0.00002480885944557885,
+  "maximumBackwardPhotonRecoilFraction": 0.10102051443364408,
+  "recoil100Wfraction": 0.013445361965545579,
+  "minimumOpticalFraction100W": 0.13309536227294946,
+  "thermal300W": 60.639323877272005,
+  "thermal625W": 1142.3242616492755,
+  "nominalFilmG": 2.640508625342221,
+  "replacementFilmG": 9.241780188697772,
+  "constantSpeed": {
+    "beta": 0.2,
+    "encounterYears": 21.834999999999997,
+    "earliestReportYears": 26.201999999999998,
+    "neededReceiverAverageBps": 8.343361720386763
+  },
+  "idealFullStopIsotropic": {
+    "beta": 0.185622293007573,
+    "encounterYears": 22.66971540286873,
+    "earliestReportYears": 27.03671540286873,
+    "incidentW": 596.3718977656044,
+    "neededReceiverAverageBps": 10.693568833957391
+  },
+  "report": {
+    "netBits": 1000000000,
+    "deadlineYears": 30,
+    "idealPPMOpticalPeakW": 102400
+  }
+}

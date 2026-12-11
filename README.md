@@ -61,3 +61,5 @@
 - [续稿：在别处造出一种可以生活的条件](chapters/024-conditions-for-living.md)（LS-U024；从资源与补给到可用的生活条件）
 
 - [续稿：在更快的飞船诞生之前](chapters/025-before-faster-ships.md)（LS-U025；等待、移动发射端完整报告和先行学习）
+
+- [续稿：一艘依靠自身运动获取能源的飞船](chapters/026-power-from-motion.md)（LS-U026；同设计的粒子供能、动量反馈与完整任务）

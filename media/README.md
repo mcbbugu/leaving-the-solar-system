@@ -35,13 +35,14 @@
 | [LS-U022](../chapters/022-more-than-one-home.md) | [灾害作用范围](figures/risk-reach-and-separation.svg) · [条件性文明保障](figures/conditional-survival.svg)（独立静态图） | [引注](../thought-system/research/LS-U022-notes.md) |
 | [LS-U023](../chapters/023-exploration-itself.md) | [凌星光谱观测](figures/transit-knowledge.svg) · [太阳引力透镜观测](figures/solar-lens-observation.svg)（独立静态图） | [引注](../thought-system/research/LS-U023-notes.md) |
 | [LS-U025](../chapters/025-before-faster-ships.md) | [抵达与报告完成](figures/launch-to-evidence.svg) · [等待与报告边界](figures/wait-report-boundary.svg)（独立静态图） | [引注](../thought-system/research/LS-U025-notes.md) |
+| [LS-U026](../chapters/026-power-from-motion.md) | [光帆与粒子供能](figures/kinetic-power-sail.svg) · [粒子截停与速度历程](figures/kinetic-power-trajectory.svg)（独立静态图） | [引注](../thought-system/research/LS-U026-notes.md) |
 
 静态图均为本书模型或概念示意，不是NASA遥测。全部图与实验的稳定ID、默认值、对应原文及限制见 [manifest.json](manifest.json)。[图像来源与许可](images/README.md) 单独记录；官方照片与艺术概念图使用已核URL，原始JPG二进制仍待下载。不可用网络时不影响论证。
 
 ## 维护
 
 - `node media/labs/test.cjs`：独立计算、边界状态、默认值及非有限数检查。
-- `node media/labs/build-static.cjs`：用相同纯JS模型重建既有二十五个模型SVG（另十二幅独立静态SVG（U019–023、U025）直接保存源码），避免不同载体公式漂移。
+- `node media/labs/build-static.cjs`：用相同纯JS模型重建既有二十五个模型SVG（另十四幅独立静态SVG（U019–023、U025–026）直接保存源码），避免不同载体公式漂移。
 - 浏览器打开 `media/labs/index.html`：二十一项实验；时间轴有显式播放、暂停、拖动和恢复默认值。尊重减少动态效果设置；所有默认数值可回到书稿的计算依据。无自动播放。无需安装 npm 包。
 - 浏览器/读者测试尚未完成。提交时的V8验证范围见[实际审查](../thought-system/reviews/LS-MEDIA-001-review.md)。
 
