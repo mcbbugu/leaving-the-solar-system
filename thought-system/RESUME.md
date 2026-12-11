@@ -1,13 +1,13 @@
 # RESUME · 固定恢复入口
 
-2026-12-11。PTS 0.5.4 / CCP 2.0；本轮上游main 1fd4ae6a30ddab0a941328d84b763ad66a72fe40（identical）。继承KA/ODC/CYM/RMW五级/RCRM/CER/MTR/RCC/按需CRA/AR/PER/CCP、中文及父问题返回；[本书适配](README.md)。
+2026-12-11。PTS 0.5.4 / CCP 2.0；上游main 1fd4ae6a30ddab0a941328d84b763ad66a72fe40（identical）。继承本书适配及KA/ODC/CYM/RMW/RCRM/CER/MTR/RCC/AR/PER/CCP、母语校准及父问题返回。
 
-当前检查点 LS-U024 reviewed / Q019-06（目的有界校准完成）。输入 main 8be9519280e7b626ce4c93bd17dd581df66d95ab，上游 1fd4ae6a30ddab0a941328d84b763ad66a72fe40。同一提交：[正文](../chapters/024-conditions-for-living.md)、[注146–151](research/LS-U024-notes.md)、[计算](../calculations/LS-U024.cjs)、[自审](reviews/LS-U024-review.md)。24 个工作稿单元，未规定正式章界；旧正文、21 项离线交互和 35 幅 SVG 未动，未对博客进行发布。原有 4 张 JPEG 离线缺口、U014 原候选、U019 残余速度条件待授权修补、未归档的会话交互及外审都保留。见 [CONTINUITY](CONTINUITY.md)、[THOUGHT_GRAPH](THOUGHT_GRAPH.md)、[arguments](arguments.md)、[questions](questions.md)。
+当前检查点 LS-Q019-07 reviewed（有界组合审查，非全书终验），输入main 84ad54465a14aefd4841e14af28800070ba8b5dc。[审查](reviews/LS-Q019-07-composition-review.md)、[前次组合](reviews/LS-Q019-04-composition-review.md)、[大纲](OUTLINE.md)。最后正式正文仍[U024](../chapters/024-conditions-for-living.md)，24工作稿、21离线交互、35正式SVG、151正式引注。未发布博客。原4JPEG、U014原候选、U019的121年残余速度条件待授权修订、会话交互归档、旧套件及独立验收缺口保留。
 
-局部结果：目标所需供水按同一地点交付边界、任务长度和可靠性比较。当地水含量不等于经测可交付产量。固定外来设备 F、净补水需求 D、可用交付 q、外来运维 m 时，稳定 T 月的质量改善为 (min(D,q)−m)T−F；q=4、m=5 为可产水但增运反例。3,759 个示例与整数网格断言只核质量账，不代表实际产能、自给或安全。对比 ISS 已实现回收、LCROSS 局部冰证据、月球资源/储量技术约束与比邻星 b 的径向速度观测。Q019-06 达有界职责，返回综合，未采纳章界、未发布本单元到博客。
+结果：实际核U001–021正文blob与Q019-04一致、回读U022–024全文及A66–74，三目的各有同地/近地替代反例、实际地点约束、共同路线决策和最先须查证据。第五自然章候选（为何走向另一个世界），U001短导向为后续重构建议，不冻结目录或改正文。抽核Brunton/NRC/Turyshev/NASA回收/LCROSS摘要，修正[147] DOI链接（原为同刊评论，正确10.1126/science.1186986），不改历史正文。并行[RH候选](../candidates/LS-Q019-06-rotating-habitats/README.md)保留未采纳：独立薄环与人工重力核心可待真实载人接口需要重入，资源/三目的后段与U024重复，不计正式篇幅。未重跑计算或全引注、浏览器与独立读者验收。
 
-并行候选保全：[LS-Q019-06-RH 人工重力与结构约束](../candidates/LS-Q019-06-rotating-habitats/README.md)，未采纳，独立引注与图表；正式 U024 及当前检查点不变。Q019-07 先判断该候选对三目的路线选择的增量及重复范围，不自动合并。
+下一原子任务 **LS-Q023（何时出发：技术进步与远航启动决策）**：恢复Q019-07、U018–020/U022必要原文及A55/A58–62/A67–68，选定同一有限科学任务及同一成功终点（证据取得和完整回传）。实际核Kennedy 2006《Interstellar Travel—The Wait Calculation and the Incentive Trap of Progress》出版者摘要及必要原文、2017相对论推广（见Q019-07证据入口），明确模型假设；比较先行与等待的总完成时间及可行性、技术改进未知性、先行学习是否改变后续设计和期限/机会成本。区分抢先抵达、真正完成任务及其他探索价值，不将未来速度增长当预测，不预设发射可行或待未来必然更好。只做有边界的增量研究，达到返回条件后回Q019，避免局部模型清单及重复U018固定速度信息窗口论证。
 
-下一原子任务 **LS-Q019-07 固定范围组合审查**：以实际 HEAD 固定 U001–024，复用 Q019-01、Q019-04 已审边界和 U022–024 的新增目的校准；对三类动机分别问：选择相同地点时是否仍成立、何种目标确需不同地点、改变哪一项共同路线决定及哪个证据缺口最先阻断。优先对子范围进行证据、读者接续和反例检查；如足以改变路线选择，可提出自然阅读组合候选，保留章节边界待审。不要再次做水收支、生态或推进的同构局部模型；不自动采纳目录、不设全书完结。若作者或并行工作已推进，从最新检查点接续。
+CCP §3.1：每单元复验后及重型步骤前实际continue/narrow/handoff；5/3仅复核提示，容量未知不虚构。读取实际最新HEAD及上游，缩小范围恢复；并发前移以最新状态为准。不改旧正文、上游、其他著作、公开可见性或博客；不冻结目录、设字数或提前宣告完结。ChapterFn/PartFn/BookFn终验open。
 
-CCP §3.1：每有效单元验收及重型步骤前实际选 continue/narrow/handoff；容量未知，本轮已限定一单元，没有强制迁移证据。后续全量读取先缩小到有变化的论证，确保可以按固定入口复做。不改上游、其他著作、旧正文、公开可见性或博客。
+固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、CONTINUITY；读取mcbbugu/explorability-of-existence实际最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进；若无更新，从LS-Q023继续，遵循父问题返回、CYM、中文、证据区分及RMW，逐单元审查、原子提交、复验，不预设大纲/结论、不改旧文或其他著作、不发布博客；达到迁移条件给完整交接指令。
