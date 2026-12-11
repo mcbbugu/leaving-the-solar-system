@@ -59,3 +59,5 @@
 - [续稿：如果宇宙不再威胁我们的生存](chapters/023-exploration-itself.md)（LS-U023；远程认识、近端实验与人的亲历）
 
 - [续稿：在别处造出一种可以生活的条件](chapters/024-conditions-for-living.md)（LS-U024；从资源与补给到可用的生活条件）
+
+- [续稿：在更快的飞船诞生之前](chapters/025-before-faster-ships.md)（LS-U025；等待、移动发射端完整报告和先行学习）

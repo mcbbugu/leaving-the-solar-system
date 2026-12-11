@@ -1,0 +1,40 @@
+{
+  "count": 2171,
+  "rows": [
+    {
+      "name": "early",
+      "t": 0,
+      "b": 0.05,
+      "d": 2,
+      "encounter": 84.8,
+      "lastEmit": 86.8,
+      "lastEmitDistanceLy": 4.34,
+      "complete": 91.13999999999999
+    },
+    {
+      "name": "late_fast_link",
+      "t": 30,
+      "b": 0.1,
+      "d": 2,
+      "encounter": 72.4,
+      "lastEmit": 74.4,
+      "lastEmitDistanceLy": 4.44,
+      "complete": 78.84
+    },
+    {
+      "name": "late_slow_link",
+      "t": 30,
+      "b": 0.1,
+      "d": 20,
+      "encounter": 72.4,
+      "lastEmit": 92.4,
+      "lastEmitDistanceLy": 6.24,
+      "complete": 98.64
+    }
+  ],
+  "lateWaitLimitFastLink": 42.3,
+  "lateWaitLimitSlowLink": 22.5,
+  "lateReportYearsBreakEven": 13.18181818181817,
+  "illustrativeLearningAvailable": 13.55,
+  "deadline": 95
+}

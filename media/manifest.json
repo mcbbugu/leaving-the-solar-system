@@ -568,6 +568,46 @@
       },
       "caption": "太阳引力透镜的远程观测位置",
       "limitations": "概念示意，不按比例或真实光线追迹；650AU为2026研究算例，非实现的任务，图像需扫描校准与反演。"
+    },
+    {
+      "id": "launch-to-evidence",
+      "unit": "LS-U025",
+      "chapter": "chapters/025-before-faster-ships.md",
+      "evidence": "thought-system/research/LS-U025-notes.md",
+      "type": "static",
+      "source": "media/figures/launch-to-evidence.svg",
+      "fallback": "media/figures/launch-to-evidence.svg",
+      "defaults": {
+        "distanceLy": 4.24,
+        "earlySpeedC": 0.05,
+        "lateSpeedC": 0.1,
+        "waitYears": 30,
+        "earlyReportYears": 2,
+        "lateReportYears": [
+          2,
+          20
+        ],
+        "deadlineYears": 95
+      },
+      "caption": "先抵达不一定先完成报告",
+      "limitations": "假想匀速径向飞掠、固定端点、坐标时间，可靠接收且无地面附加延迟；非真实任务可行性或预测。"
+    },
+    {
+      "id": "wait-report-boundary",
+      "unit": "LS-U025",
+      "chapter": "chapters/025-before-faster-ships.md",
+      "evidence": "thought-system/research/LS-U025-notes.md",
+      "type": "static",
+      "source": "media/figures/wait-report-boundary.svg",
+      "fallback": "media/figures/wait-report-boundary.svg",
+      "defaults": {
+        "distanceLy": 4.24,
+        "earlySpeedC": 0.05,
+        "earlyReportYears": 2,
+        "lateSpeedC": 0.1
+      },
+      "caption": "后行比先行更早完成的等待和报告时间边界",
+      "limitations": "同一科学任务质量和可比性为前提；w+1.1δ=44.5为理想完成时间相等，非工程可行域。"
     }
   ],
   "externalImages": [
@@ -632,5 +672,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U023"
+  "latestMediaUnit": "LS-U025"
 }

@@ -103,3 +103,7 @@
 ## LS-U023（2026-12-11）
 
 [注138–145](research/LS-U023-notes.md)、[正文](../chapters/023-exploration-itself.md)、[审查](reviews/LS-U023-review.md)。核JWST原刊/NASA、OpenStax理想瑞利判据、2018 NASA NIAC/TechPort、2026 SGL预印本摘要、2025 Bennu当前HTML摘要/2026后续HTML、Apollo任务记录、AEGIS官方实例及2017论文书目。未分析PDF或复现真实实验/反演；48项几何尺度与比例算术核查，区分科学证据、物理实验和亲历目的。下一Q019-06。
+
+## LS-U025（2026-12-11）
+
+[注152–155](research/LS-U025-notes.md)、[正文](../chapters/025-before-faster-ships.md)、[审查](reviews/LS-U025-review.md)。核Kennedy出版者摘要、作者稿PDF物理第3–4页截图及相关文本，Heller 2017原刊HTML相关段落、2023通信预印本摘要、NASA DS1/Dawn官方HTML；通信HTML直开失败，未复现真实链路及论文图。独立移动端末信号时序、等待阈值和途中学习时限，2171项数值/边界/代数断言；假想速度非预测。返回Q019-08。
