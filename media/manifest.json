@@ -2,7 +2,7 @@
   "version": 1,
   "scope": "Leaving the Solar System only",
   "baseline": "ee542d94e9d84bf22e778dd69acec9ad8d663fc9",
-  "sourceVersion": "835aa58bb0e41c2971328c55050da46ea3bc799b",
+  "sourceVersion": "679bedf5fe40d729585398990b3e2df68fa91573",
   "figures": [
     {
       "id": "travel",
@@ -193,6 +193,23 @@
       },
       "caption": "改变保留质量、持续负载和巡航速度，观察两项能量需求的权衡。",
       "limitations": "固定4.24光年，低速牛顿模型，恒质量与负载，匀速，理想加速、制动不回收且不另计制动动力。忽略加减速时间、引力、推进剂和供能设备质量变化及损失；两项能量账目非真实燃料成本。双对数轴。"
+    },
+    {
+      "id": "propulsion-budget",
+      "unit": "LS-U006",
+      "chapter": "chapters/006-propulsion-mass-feedback.md",
+      "evidence": "thought-system/research/LS-U006-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/propulsion-budget.js",
+      "interactive": "media/labs/index.html#propulsion-budget",
+      "fallback": "media/figures/propulsion-budget.svg",
+      "defaults": {
+        "u": 300,
+        "alpha": 10,
+        "years": 100
+      },
+      "caption": "改变排气速度、系统单位功率质量和允许的累计推进时间，检验增大发电功率是否仍有解。",
+      "limitations": "假设独立保留质量1吨、总速度增量600 km/s（加速与自带制动各300），恒排气速度、70%喷流效率、恒电功率，线性系统质量模型。无外部作用或分级、忽略储罐/额外能源质量与退化。累计开机时间不是总航程；不代表实际发动机或星际航线。"
     }
   ],
   "externalImages": [
@@ -257,5 +274,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U005"
+  "latestMediaUnit": "LS-U006"
 }

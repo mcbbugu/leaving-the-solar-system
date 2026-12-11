@@ -1,0 +1,94 @@
+{
+  "default": {
+    "u": 300,
+    "alpha": 10,
+    "years": 100,
+    "ratio": 7.38905609893065,
+    "q": 287507524451.8793,
+    "jetGWhPerTonne": 79.86320123663313,
+    "minYears": 130.1509097432175,
+    "bestSpeed": 376.5002924747926,
+    "bestYears": 125.8220602629372,
+    "feasible": false,
+    "powerKW": null,
+    "retainedTonnes": null
+  },
+  "best": {
+    "u": 376.5002924747926,
+    "alpha": 10,
+    "years": 200,
+    "ratio": 4.921553634567504,
+    "q": 277944957426.75665,
+    "jetGWhPerTonne": 77.20693261854352,
+    "minYears": 125.8220602629372,
+    "bestSpeed": 376.5002924747926,
+    "bestYears": 125.8220602629372,
+    "feasible": true,
+    "powerKW": 169.6219397693389,
+    "retainedTonnes": 2.696219397693389
+  },
+  "rows": [
+    {
+      "u": 30,
+      "accelerationOnly": 22026.465794806718,
+      "alpha": 10,
+      "years": 100,
+      "ratio": 485165195.4097903,
+      "q": 218324337484405630,
+      "jetGWhPerTonne": 60645649.301223785,
+      "minYears": 98832582.54493625,
+      "bestSpeed": 376.5002924747926,
+      "bestYears": 125.8220602629372,
+      "feasible": false,
+      "powerKW": null,
+      "retainedTonnes": null
+    },
+    {
+      "u": 100,
+      "accelerationOnly": 20.085536923187668,
+      "alpha": 10,
+      "years": 100,
+      "ratio": 403.4287934927351,
+      "q": 2012143967463.6755,
+      "jetGWhPerTonne": 558.928879851021,
+      "minYears": 910.8713533636795,
+      "bestSpeed": 376.5002924747926,
+      "bestYears": 125.8220602629372,
+      "feasible": false,
+      "powerKW": null,
+      "retainedTonnes": null
+    },
+    {
+      "u": 300,
+      "accelerationOnly": 2.718281828459045,
+      "alpha": 10,
+      "years": 100,
+      "ratio": 7.38905609893065,
+      "q": 287507524451.8793,
+      "jetGWhPerTonne": 79.86320123663313,
+      "minYears": 130.1509097432175,
+      "bestSpeed": 376.5002924747926,
+      "bestYears": 125.8220602629372,
+      "feasible": false,
+      "powerKW": null,
+      "retainedTonnes": null
+    },
+    {
+      "u": 600,
+      "accelerationOnly": 1.6487212707001282,
+      "alpha": 10,
+      "years": 100,
+      "ratio": 2.718281828459045,
+      "q": 309290729122.6282,
+      "jetGWhPerTonne": 85.91409142295227,
+      "minYears": 140.01188263575548,
+      "bestSpeed": 376.5002924747926,
+      "bestYears": 125.8220602629372,
+      "feasible": false,
+      "powerKW": null,
+      "retainedTonnes": null
+    }
+  ],
+  "checks": 1004
+}
+PASS: actual V8 execution of same model functions.

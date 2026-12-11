@@ -1,6 +1,7 @@
 "use strict";
 const M=require("./models.js");
-const S=require("./speed-cost.js");S.install(M);console.log("PASS: "+S.checks()+" speed-specific checks");
+const S=require("./speed-cost.js");S.install(M);
+const P=require("./propulsion-budget.js");P.install(M);console.log("PASS: "+P.checks()+" propulsion-specific checks");console.log("PASS: "+S.checks()+" speed-specific checks");
 function runChecks(M){
  let count=0;const ok=(c,msg)=>{if(!c)throw Error(msg);count++};const near=(a,b,t,msg)=>ok(Math.abs(a-b)<=t,msg);
  near(M.compute("travel").speed,17,1e-9,"travel speed");

@@ -31,3 +31,7 @@
 ## LS-U005（2026-12-11）
 
 [注31–37](research/LS-U005-notes.md)与[正文](../chapters/005-cost-of-speed.md)。KA/ODC：2023Brandt等Interstellar Probe原刊§7.3–7.4及可靠性相关段、2022IEEE摘要，NASA Voyager历史快照与引力辅助官方HTML，OpenStax相对论能量/时间及经典净功，2017Heller/Hippke原刊HTML摘要/§2.2/3/5相关原文。非完整全文/系统综述；不采用PDF或图中数据。新增低速任务能量权衡及媒体模型，V8复算通过；实际推进、载体质量、外部动力、制动、寿命待核。
+
+## LS-U006（2026-12-11）
+
+[注38–41](research/LS-U006-notes.md)与[正文](../chapters/006-propulsion-mass-feedback.md)。实际核NASA Dawn推进及航天器资料、NASA Glenn火箭方程与Basics of Space Flight、Oliver Jia-Richards 2026原刊HTML摘要及§1–2相关公式。研究已有电推进系统质量权衡，并独立核本书恒u的q及时间条件。未采用检索PDF或未核图中数字。真实能源质量/寿命、喷流损失、材料和实际轨迹未证；下一步Q009外部动量转移。

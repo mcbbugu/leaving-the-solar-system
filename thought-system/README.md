@@ -37,3 +37,6 @@
 
 
 2026-12-11 · 上游 835aa58bb0e41c2971328c55050da46ea3bc799b 新增[RCRM/CER](https://github.com/mcbbugu/explorability-of-existence/blob/835aa58bb0e41c2971328c55050da46ea3bc799b/thought-system/reader-cognitive-resource-management.md)套话语境复核，继承至本书：对当前交付正文实际定位和重构无职责否定表达，保留关键非蕴涵、反例及证据限定，不设禁词或词频配额。见[U005审查](reviews/LS-U005-review.md)。不修改上游。
+
+
+2026-12-11 · 上游 679bedf5fe40d729585398990b3e2df68fa91573 新增[MTR多模态思想表达](https://github.com/mcbbugu/explorability-of-existence/blob/679bedf5fe40d729585398990b3e2df68fa91573/thought-system/reader-cognitive-resource-management.md)及[五级函数契约](https://github.com/mcbbugu/explorability-of-existence/blob/679bedf5fe40d729585398990b3e2df68fa91573/thought-system/structure-functions.md)。与本书LS-MEDIA-001既有持久化契约相容，合并执行：按真实理解困难选最小充分媒介，靠近原文锚点，实际核模型条件/边界与语义，重要信息不只靠颜色，可跳过、重置、静态替代；源码与证据相对路径持久化，不默认联网、记录读者或部署。无读者实测不得宣称收益，按实际成本可撤回，不新增架构层。见[U006审查](reviews/LS-U006-review.md)。不修改上游。

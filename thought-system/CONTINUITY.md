@@ -17,3 +17,6 @@
 
 
 2026-12-11 · LS-U005：输入main b0e25143ecea49b11acc7b4682f470b32ad918f3、上游 835aa58bb0e41c2971328c55050da46ea3bc799b；继承CER最新修订。读U004与A12–14、媒体契约。[正文](../chapters/005-cost-of-speed.md)、[注31–37](research/LS-U005-notes.md)、[计算](../calculations/LS-U005-results.txt)、[审查](reviews/LS-U005-review.md)。实际核2023Interstellar Probe、OpenStax、NASA引力辅助、2017光帆原刊HTML；低速模型E=mv²/2+PD/v及v*，期限与动能对照，制动区别。新增第9项交互/第13张SVG，56项本轮模型断言通过；未重跑旧217项、未做浏览器读者实测。首次组合调用超限后HEAD未变，分块暂存完整树再快进。原有正文不变；下一Q008动量交换/推进质量，Q007整体open。无改上游、其他著作或博客。
+
+
+2026-12-11 · LS-U006：输入main 1e8ec2f2ea3655dc32b55e9c8323c06bbefe3017、上游 679bedf5fe40d729585398990b3e2df68fa91573，恢复最新MTR及五级函数试行。回读U005及A15–17。[正文](../chapters/006-propulsion-mass-feedback.md)、[注38–41](research/LS-U006-notes.md)、[计算](../calculations/LS-U006-results.txt)、[审查](reviews/LS-U006-review.md)。实际核NASA Dawn/理想火箭方程及2026 Jia-Richards原刊HTML相关公式；恒排气速度的质量比、喷流能量、线性设备质量反馈及有限功率解严格时间条件；真实系统仍未证。新增第10项交互/第14张SVG，1004项断言（含971个整数排气速度样本），旧测试未重跑、浏览器/读者测试仍待完成。下一Q009外部动量及供能、传播和制动。旧书稿与其他著作、上游、博客不改。图像原始JPG归档缺口仍在。
