@@ -42,8 +42,10 @@ BookFn-P5d1a reviewed：[独立计算脚本实际验收](reviews/LS-BookFn-P5d1a
 
 BookFn-P5d1b reviewed：[共享模型实跑](reviews/LS-BookFn-P5d1b-shared-calculations.md) · [哈希回执](reviews/LS-BookFn-P5d1b-receipt.json)。输入 main ae6c5d33bdb091b14f6ee40ee157603f097b8f5b、上游 a79334cc4a3803e3922909016d8df8263faa9534，26 正文 blob 与 P1 一致。43 份输入逐 blob 校验；云端 Node v24.24.0 实跑剩余 13 个入口与共享测试，14/14 退出 0 且 stderr 空。历史对照仅 U006 三个、U010 一个字段各差 1 ULP，未改判断；U018 另三个样例无旧快照。共享 655 项，13 个模块重复运行不重复计数。与 P5d1a 合计覆盖全部 25 个正式计算入口（U017 无入口），未验真实浏览器或工程，不改正文/34 项候选/博客。
 
-下一原子任务 **BookFn-P5d2（媒体与实际呈现）**：先恢复实际 HEAD、并行状态与上游。先用固定树审清单、图文件和书内链接映射，分块重生成静态图并区别字节差异与失效；再用云端真实浏览器离线核有代表性的交互控件与回退，明确键盘/辅助技术覆盖及未测项。若并行已前移，勿重做。后续 P5e 连续阅读与修订整合；保留作者采纳、结构、完成与发布决定，保留既有 4 JPEG、历史交互、U014 原逐字稿和工程/独立终验缺口。
+BookFn-P5d2a reviewed：[静态媒体验收](reviews/LS-BookFn-P5d2a-static-media.md) · [回执](reviews/LS-BookFn-P5d2a-media-receipt.json)。固定 main 41464fee40c5ecaf939a0b344caa30424cc04d57、上游 a79334cc4a3803e3922909016d8df8263faa9534，26 正文 blob 一致。88 份输入逐 blob 核对；39 SVG、21 实验锚点、24 篇内 60 项本地图文链接一一匹配。25 模型图实生成，24 逐字节相同；速度图三横坐标各差 1 ULP、渲染像素一致，14 幅手写图未被改写。39 原 SVG 实际转位图均非空；非真实浏览器、读屏或字体终验。4 JPEG 仍仅外链，不改旧正文/资产/34 项候选/博客。
+
+下一原子任务 **BookFn-P5d2b（离线浏览器实测）**：先复查实际 HEAD、作者与并行状态。固定仓库页面用云端真实浏览器打开，选 travel 滑块/重置及键盘、signal 播放/暂停与减少动态效果、一项专用控件与静态图/返回书稿，视平台验证关闭脚本的提示。区分真实浏览器与源检查、离线源仓库与公开博客；限代表性用例，不称全平台。后续 P5e 连续阅读及修订整合，保留既有 4 JPEG、历史会话交互、U014 原逐字稿及工程/独立终验缺口。
 
 CCP §3.1：每单元复验后及重型步骤前实际continue/narrow/handoff；5/3仅复核提示，容量未知不虚构。读取实际最新HEAD及上游，缩小范围恢复；并发前移以最新状态为准。不改旧正文、上游、其他著作、公开可见性或博客；不冻结目录、设字数或提前宣告完结。ChapterFn/PartFn/BookFn终验open。
 
-固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、CONTINUITY；读取mcbbugu/explorability-of-existence实际最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进；若无更新，从BookFn-P5d2继续，遵循父问题返回、CYM、中文、证据区分及RMW，逐单元审查、原子提交、复验，不预设大纲/结论、不改旧文或其他著作、不发布博客；达到迁移条件给完整交接指令。
+固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、CONTINUITY；读取mcbbugu/explorability-of-existence实际最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进；若无更新，从BookFn-P5d2b继续，遵循父问题返回、CYM、中文、证据区分及RMW，逐单元审查、原子提交、复验，不预设大纲/结论、不改旧文或其他著作、不发布博客；达到迁移条件给完整交接指令。

@@ -1,0 +1,1251 @@
+{
+  "baseline": "41464fee40c5ecaf939a0b344caa30424cc04d57",
+  "upstream": "a79334cc4a3803e3922909016d8df8263faa9534",
+  "runtime": {
+    "node": "v24.24.0",
+    "inkscape": "1.4",
+    "exportWidth": 760
+  },
+  "inputs": {
+    "chapters/001-meaning-of-leaving.md": "399eff1775532a435da2a34b29191ed656243de6",
+    "chapters/002-conditions-and-deadlines.md": "5d493afc3613172afa261327722f934f4dd985d2",
+    "chapters/003-sunlight-and-energy.md": "f08b5aedc9c2e175c3c163a1129991eeb28dd091",
+    "chapters/004-carried-energy-and-heat.md": "3bc7e6b9bd9a09976e372376aa3f4128ebc7165b",
+    "chapters/005-cost-of-speed.md": "a6e90a87253026ff28be65f92d1baefc9ee9fbc7",
+    "chapters/006-propulsion-mass-feedback.md": "ed42980ab0bb91de53cd7646b48976260a27421c",
+    "chapters/007-engine-left-behind.md": "2c4d6cce5684f0857de53456340db98794e40627",
+    "chapters/008-interstellar-medium.md": "6b48c635bbc45ad50545ac43847f6e16ddaa46c3",
+    "chapters/009-cost-of-a-shield.md": "1b2a7f5008b1b6fd1aca3069871eb3e2d94e83d8",
+    "chapters/010-self-repairing-ship.md": "37196bb284286256eb7ad1132434ebff341927a2",
+    "chapters/011-factory-that-makes-itself.md": "14b7f195c5501f114de18710073d7b345866a627",
+    "chapters/012-a-small-earth.md": "5979bcc55ddeaffc90674c4dae84da6f5f98ff29",
+    "chapters/013-ecosystem-recovery.md": "e99613ff073f94b8486141bc31d597b79bcd7170",
+    "chapters/014-preserving-and-continuing-life.md": "fb1bd2a0e6ee4d573ae88cc9dd2f92d373225cc7",
+    "chapters/015-born-on-the-ship.md": "0f75569ad4fd62e13b19de8954c3f774efb377cd",
+    "chapters/016-inheriting-capabilities.md": "00d742d3a0d342c57833653b125db3c87db6af0f",
+    "chapters/017-what-to-take-with-us.md": "e8076001713382ec184109e66e7e0a3adc89c974",
+    "chapters/018-before-we-arrive.md": "d23cd65de3fc1e05b7587867dc24683629df401c",
+    "chapters/019-common-design.md": "85a6d09cee48f4afab130dbb853bed5603b25237",
+    "chapters/020-first-interstellar-mission.md": "12eba00f4f13c2ed22804cd4475bbc4fba618572",
+    "chapters/021-first-infrastructure.md": "b50de9f6f48aa763fd7f7c2e28d8d09ebf7869c4",
+    "chapters/022-more-than-one-home.md": "365724a90a0af51c1c3b9140016d501570ab3088",
+    "chapters/023-exploration-itself.md": "3c3b5ec02919e47a81218c946ba3fd85d18f0a38",
+    "chapters/024-conditions-for-living.md": "6f9394f8962cce9787bd1a15aacf2e8fe56ce02e",
+    "chapters/025-before-faster-ships.md": "6e6ffb5a8729ed811c355088c127022038074c45",
+    "chapters/026-power-from-motion.md": "096e1334d85b402ea4c126df4e8da053414b9414",
+    "media/README.md": "d412bb1a181b972056357a06e638cb815d23f628",
+    "media/figures/beam-range.svg": "409fab437e593dc397869943e6d646f47f092346",
+    "media/figures/boundary.svg": "26dd9ff4cfed24619bc5bc0f0fd949f8aa6e90bb",
+    "media/figures/carbon-loop.svg": "82c05dccd00cc1c3af100b212e7f963e98d10fa7",
+    "media/figures/carnot.svg": "0cf7cc2607e8965acd8f6059410eec3ff188b5e1",
+    "media/figures/conditional-survival.svg": "8a70a76bcaff932620dedd8040eafd0e9a932bce",
+    "media/figures/ecosystem-recovery.svg": "40dcf6f2831272fc1483234c58b60b6bed26cc69",
+    "media/figures/escape.svg": "3b917dd727bd08af2c6c24fde7e52bce450d5528",
+    "media/figures/factory-restart.svg": "e37ecc28b9c7ec711c58467cea694e50158280c6",
+    "media/figures/genetic-continuity.svg": "9d62f219a2e1291b5ea6b8eb625d6241cbc44596",
+    "media/figures/harvest.svg": "41b943dd13250dc56b644940e50531bcb68a126e",
+    "media/figures/heat.svg": "cfaf6fb95d3375e74a4fe8b273672c9fa72109e0",
+    "media/figures/interstellar-swarm.svg": "a396fc642df85456bd40516f15cbea105152b85a",
+    "media/figures/inventory.svg": "640f353d317b4dc0e50981294c26c5fdccbb44bd",
+    "media/figures/kinetic-power-sail.svg": "a81a288d488759f21b75179ef517695b1e6e4281",
+    "media/figures/kinetic-power-trajectory.svg": "3868485d3f6b8f8f1ed44d07ef4a783adcea0c35",
+    "media/figures/launch-to-evidence.svg": "9b180d24f850575b41a8613e058d6ca0c3211b79",
+    "media/figures/medium-exposure.svg": "5d91fa3e83bfc5ed811cfc82849f6ec6225cea2e",
+    "media/figures/population-momentum.svg": "4bd85aa8944358a4d556ff2b207b6743396db476",
+    "media/figures/power-window-overlap.svg": "99b79f10bb37c9bcd4380551a97251e983e0dd32",
+    "media/figures/propulsion-budget.svg": "83da3e56a8f1e4108817d6b43a6b002731667f14",
+    "media/figures/radiator.svg": "36b3986a6f26d110c2cef3e619dc3600dad9eddf",
+    "media/figures/receiver-storage-window.svg": "6220ccb63eba015fe2310d73309e5a4e5f50f6d0",
+    "media/figures/repair-continuity.svg": "235999a8e4817f3df6c3edd5fea5c0359dca6c97",
+    "media/figures/risk-reach-and-separation.svg": "ebc78dff4249fd83906877c886b5ec2cb7d90e63",
+    "media/figures/rtg.svg": "f55c7676b22f7bb551210b2f177afb0cf8ddb4da",
+    "media/figures/sail-density-gap.svg": "406deb1aaf6c9c8b99b490200effe6737aea7010",
+    "media/figures/scout-decision.svg": "a083ed236a7d29cf5be50f704d6b745029bc4e5e",
+    "media/figures/shield-geometry.svg": "485cf2e2839882306c62a84d3e03b3efe1b61429",
+    "media/figures/signal.svg": "0242a402ad058555d0fa58ab3e60760450648a9e",
+    "media/figures/skill-continuity.svg": "d62f8fd78692869aeb2cdc9a28e16780f5cce592",
+    "media/figures/solar-lens-observation.svg": "b3ca105263a7e6defa48fcec70dc11023d5fa307",
+    "media/figures/space-time-sampling.svg": "352209501e4c30417d4aa1a02aa892ea0a0e1572",
+    "media/figures/speed-cost.svg": "17b51267f98dd62b2e914760ce20deab7912932d",
+    "media/figures/stellar-braking-route.svg": "7d49b969ced0ad6f55a20180e9f5aade5862ea07",
+    "media/figures/sunlight.svg": "d613f61c6c0e2ad27ef74d34587aaca9b031a45c",
+    "media/figures/transit-knowledge.svg": "9a6503689ca9463d003c139f2b633a14e0608b9b",
+    "media/figures/travel.svg": "b1ce1d3a092981ae5359238a86eda09cfbd69bc8",
+    "media/figures/wait-report-boundary.svg": "a7814efe1081633136fbe235908f235350409598",
+    "media/figures/water.svg": "84fdb85a042aa29c39887d6e772513545dd79b10",
+    "media/images/README.md": "352b6a0e5cfb3c01641bbfe09a427b13b7d25373",
+    "media/labs/app.js": "b37490307e24b829d2be58c1e25159b452100ea2",
+    "media/labs/beam-range.js": "53f5ae81769a03b4d7e3cda61f62bf80d32a4341",
+    "media/labs/build-static.cjs": "13a1c1e555cc512a5e9776de03928fcc36d7c2c2",
+    "media/labs/carbon-loop.js": "c451c2d507aecbfc635ce4e3fc03d95238b0fa5a",
+    "media/labs/ecosystem-recovery.js": "39076975d3b1d2e42ddbc4949c8b3e41c85ac681",
+    "media/labs/factory-restart.js": "e66b1d2b2365c86a3d4bb44d0c8448c6091a3305",
+    "media/labs/genetic-continuity.js": "57880168be6afb25fdbd2a16c6eddc6719c86394",
+    "media/labs/index.html": "91e73f36c4a5a6db2f702986b9c4d1366b48fa37",
+    "media/labs/medium-exposure.js": "65bae32cec5c08a813fbb94c978593a836c7bbb2",
+    "media/labs/models.js": "7e3345d2e6119ccdb56918a0e0995077477b0e4a",
+    "media/labs/population-momentum.js": "b411b5d5448e0e07071ac3b6f8ddbfb092e82522",
+    "media/labs/propulsion-budget.js": "520d718df77ba50ae8ffd1d29d25bbc1c938e2fb",
+    "media/labs/repair-continuity.js": "3ba417b2a0ed3444f8f3d2836a2dddd412be3fce",
+    "media/labs/scout-decision.js": "46605b1c9160023b9cb4013ee9cd79cf126b69da",
+    "media/labs/shield-geometry.js": "012cfa04fbd551016a47d4579dadd12cecc1c4d0",
+    "media/labs/skill-continuity.js": "a27dc5f098bf12dd010ed74837b489ab25c9c1a1",
+    "media/labs/speed-cost.js": "ab85fa71c3500a0b4e5dd460b6d99ca4cb01c98f",
+    "media/labs/style.css": "63aaba06851647c1d88492b7b47e854892856783",
+    "media/labs/test.cjs": "6c4e734d0991de813365cc60bf363a47f61a7054",
+    "media/manifest.json": "faf3d674058e68e1232fda37c33eaad1158e78bc",
+    "thought-system/reviews/LS-BookFn-P1-sources.json": "1c314ed5e143f26a827885341e088796a78a650b"
+  },
+  "static": {
+    "filesVerified": 88,
+    "formalChapters": 26,
+    "diffs": [
+      {
+        "name": "speed-cost.svg",
+        "before": "17b51267f98dd62b2e914760ce20deab7912932d",
+        "after": "11c3753015c90e823f5e9753837b9db67ba2d575",
+        "chars": [
+          10054,
+          10057
+        ]
+      }
+    ],
+    "allAssets": [
+      {
+        "name": "water.svg",
+        "sha": "84fdb85a042aa29c39887d6e772513545dd79b10",
+        "viewBox": "0 0 760 330",
+        "role": "img",
+        "accessibleName": "水循环与补给",
+        "hasDesc": true
+      },
+      {
+        "name": "stellar-braking-route.svg",
+        "sha": "7d49b969ced0ad6f55a20180e9f5aade5862ea07",
+        "viewBox": "0 0 680 344",
+        "role": "img",
+        "accessibleName": "光引力辅助路线概念示意",
+        "hasDesc": true
+      },
+      {
+        "name": "transit-knowledge.svg",
+        "sha": "9a6503689ca9463d003c139f2b633a14e0608b9b",
+        "viewBox": "0 0 680 330",
+        "role": "img",
+        "accessibleName": "凌星光谱观测关系",
+        "hasDesc": true
+      },
+      {
+        "name": "travel.svg",
+        "sha": "b1ce1d3a092981ae5359238a86eda09cfbd69bc8",
+        "viewBox": "0 0 760 330",
+        "role": "img",
+        "accessibleName": "星际航行的距离尺度",
+        "hasDesc": true
+      },
+      {
+        "name": "sunlight.svg",
+        "sha": "d613f61c6c0e2ad27ef74d34587aaca9b031a45c",
+        "viewBox": "0 0 760 342",
+        "role": "img",
+        "accessibleName": "太阳能累计收支",
+        "hasDesc": true
+      },
+      {
+        "name": "wait-report-boundary.svg",
+        "sha": "a7814efe1081633136fbe235908f235350409598",
+        "viewBox": "0 0 690 300",
+        "role": "img",
+        "accessibleName": "等待与报告时间的共同边界",
+        "hasDesc": true
+      },
+      {
+        "name": "rtg.svg",
+        "sha": "f55c7676b22f7bb551210b2f177afb0cf8ddb4da",
+        "viewBox": "0 0 760 342",
+        "role": "img",
+        "accessibleName": "携带式能源随时间衰退",
+        "hasDesc": true
+      },
+      {
+        "name": "shield-geometry.svg",
+        "sha": "485cf2e2839882306c62a84d3e03b3efe1b61429",
+        "viewBox": "0 0 760 346",
+        "role": "img",
+        "accessibleName": "固定圆柱内部容积的前后端质量、侧壁质量和总质量",
+        "hasDesc": true
+      },
+      {
+        "name": "space-time-sampling.svg",
+        "sha": "352209501e4c30417d4aa1a02aa892ea0a0e1572",
+        "viewBox": "0 0 620 320",
+        "role": "img",
+        "accessibleName": "同一飞掠航迹无法区分两种强度场",
+        "hasDesc": true
+      },
+      {
+        "name": "solar-lens-observation.svg",
+        "sha": "b3ca105263a7e6defa48fcec70dc11023d5fa307",
+        "viewBox": "0 0 680 310",
+        "role": "img",
+        "accessibleName": "太阳引力透镜观测关系",
+        "hasDesc": true
+      },
+      {
+        "name": "risk-reach-and-separation.svg",
+        "sha": "ebc78dff4249fd83906877c886b5ec2cb7d90e63",
+        "viewBox": "0 0 720 342",
+        "role": "img",
+        "accessibleName": "危险作用范围与空间分布",
+        "hasDesc": true
+      },
+      {
+        "name": "speed-cost.svg",
+        "sha": "17b51267f98dd62b2e914760ce20deab7912932d",
+        "viewBox": "0 0 760 360",
+        "role": "img",
+        "accessibleName": "速度与两项能量需求的双对数图",
+        "hasDesc": true
+      },
+      {
+        "name": "signal.svg",
+        "sha": "0242a402ad058555d0fa58ab3e60760450648a9e",
+        "viewBox": "0 0 760 330",
+        "role": "img",
+        "accessibleName": "地球回复的因果下限",
+        "hasDesc": true
+      },
+      {
+        "name": "skill-continuity.svg",
+        "sha": "d62f8fd78692869aeb2cdc9a28e16780f5cce592",
+        "viewBox": "0 0 760 372",
+        "role": "img",
+        "accessibleName": "四人四岗位资格覆盖与匹配",
+        "hasDesc": true
+      },
+      {
+        "name": "scout-decision.svg",
+        "sha": "a083ed236a7d29cf5be50f704d6b745029bc4e5e",
+        "viewBox": "0 0 760 372",
+        "role": "img",
+        "accessibleName": "先遣报告的因果时序",
+        "hasDesc": true
+      },
+      {
+        "name": "sail-density-gap.svg",
+        "sha": "406deb1aaf6c9c8b99b490200effe6737aea7010",
+        "viewBox": "0 0 680 244",
+        "role": "img",
+        "accessibleName": "帆膜面密度比较（克/平方米，对数刻度）",
+        "hasDesc": true
+      },
+      {
+        "name": "population-momentum.svg",
+        "sha": "4bd85aa8944358a4d556ff2b207b6743396db476",
+        "viewBox": "0 0 760 372",
+        "role": "img",
+        "accessibleName": "相同初始人数下的不同人口历程",
+        "hasDesc": true
+      },
+      {
+        "name": "launch-to-evidence.svg",
+        "sha": "9b180d24f850575b41a8613e058d6ca0c3211b79",
+        "viewBox": "0 0 720 280",
+        "role": "img",
+        "accessibleName": "先抵达未必先完成报告",
+        "hasDesc": true
+      },
+      {
+        "name": "propulsion-budget.svg",
+        "sha": "83da3e56a8f1e4108817d6b43a6b002731667f14",
+        "viewBox": "0 0 760 340",
+        "role": "img",
+        "accessibleName": "排气速度、最低推进时间与任务时间对照",
+        "hasDesc": true
+      },
+      {
+        "name": "power-window-overlap.svg",
+        "sha": "99b79f10bb37c9bcd4380551a97251e983e0dd32",
+        "viewBox": "0 0 720 350",
+        "role": "img",
+        "accessibleName": "源端与接收端工作窗口的重合",
+        "hasDesc": true
+      },
+      {
+        "name": "repair-continuity.svg",
+        "sha": "235999a8e4817f3df6c3edd5fea5c0359dca6c97",
+        "viewBox": "0 0 760 340",
+        "role": "img",
+        "accessibleName": "长期可用性参考线和连续运行概率随任务时长的变化",
+        "hasDesc": true
+      },
+      {
+        "name": "radiator.svg",
+        "sha": "36b3986a6f26d110c2cef3e619dc3600dad9eddf",
+        "viewBox": "0 0 760 342",
+        "role": "img",
+        "accessibleName": "冷端温度越低，辐射面积越大",
+        "hasDesc": true
+      },
+      {
+        "name": "receiver-storage-window.svg",
+        "sha": "6220ccb63eba015fe2310d73309e5a4e5f50f6d0",
+        "viewBox": "0 0 720 335",
+        "role": "img",
+        "accessibleName": "有效窗口、接收电量与接收侧储能",
+        "hasDesc": true
+      },
+      {
+        "name": "kinetic-power-trajectory.svg",
+        "sha": "3868485d3f6b8f8f1ed44d07ef4a783adcea0c35",
+        "viewBox": "0 0 700 335",
+        "role": "img",
+        "accessibleName": "同一路径的两种理想速度历程",
+        "hasDesc": true
+      },
+      {
+        "name": "medium-exposure.svg",
+        "sha": "5d91fa3e83bfc5ed811cfc82849f6ec6225cea2e",
+        "viewBox": "0 0 760 342",
+        "role": "img",
+        "accessibleName": "固定均匀介质与路径的相对粒子总数、累计入射动能和入射功率",
+        "hasDesc": true
+      },
+      {
+        "name": "kinetic-power-sail.svg",
+        "sha": "a81a288d488759f21b75179ef517695b1e6e4281",
+        "viewBox": "0 0 700 340",
+        "role": "img",
+        "accessibleName": "光帆、粒子与通信的关系",
+        "hasDesc": true
+      },
+      {
+        "name": "factory-restart.svg",
+        "sha": "e37ecc28b9c7ec711c58467cea694e50158280c6",
+        "viewBox": "0 0 760 346",
+        "role": "img",
+        "accessibleName": "两台设备的互修依赖与最短可执行路径",
+        "hasDesc": true
+      },
+      {
+        "name": "inventory.svg",
+        "sha": "640f353d317b4dc0e50981294c26c5fdccbb44bd",
+        "viewBox": "0 0 760 342",
+        "role": "img",
+        "accessibleName": "补给抵达时间决定连续活动",
+        "hasDesc": true
+      },
+      {
+        "name": "genetic-continuity.svg",
+        "sha": "9d62f219a2e1291b5ea6b8eb625d6241cbc44596",
+        "viewBox": "0 0 760 372",
+        "role": "img",
+        "accessibleName": "恒定有效大小与经历瓶颈的预期杂合度",
+        "hasDesc": true
+      },
+      {
+        "name": "conditional-survival.svg",
+        "sha": "8a70a76bcaff932620dedd8040eafd0e9a932bce",
+        "viewBox": "0 0 720 286",
+        "role": "img",
+        "accessibleName": "100个等权重假想历程的政策比较",
+        "hasDesc": true
+      },
+      {
+        "name": "heat.svg",
+        "sha": "cfaf6fb95d3375e74a4fe8b273672c9fa72109e0",
+        "viewBox": "0 0 760 330",
+        "role": "img",
+        "accessibleName": "整船能量边界与排热",
+        "hasDesc": true
+      },
+      {
+        "name": "interstellar-swarm.svg",
+        "sha": "a396fc642df85456bd40516f15cbea105152b85a",
+        "viewBox": "0 0 680 412",
+        "role": "img",
+        "accessibleName": "星际探测集群概念示意",
+        "hasDesc": true
+      },
+      {
+        "name": "escape.svg",
+        "sha": "3b917dd727bd08af2c6c24fde7e52bce450d5528",
+        "viewBox": "0 0 760 342",
+        "role": "img",
+        "accessibleName": "太阳逃逸速度随距离变化",
+        "hasDesc": true
+      },
+      {
+        "name": "carnot.svg",
+        "sha": "0cf7cc2607e8965acd8f6059410eec3ff188b5e1",
+        "viewBox": "0 0 760 342",
+        "role": "img",
+        "accessibleName": "卡诺效率与散热面积不是同一目标",
+        "hasDesc": true
+      },
+      {
+        "name": "harvest.svg",
+        "sha": "41b943dd13250dc56b644940e50531bcb68a126e",
+        "viewBox": "0 0 760 342",
+        "role": "img",
+        "accessibleName": "固定匀速航行中的累计太阳能比例",
+        "hasDesc": true
+      },
+      {
+        "name": "ecosystem-recovery.svg",
+        "sha": "40dcf6f2831272fc1483234c58b60b6bed26cc69",
+        "viewBox": "0 0 760 372",
+        "role": "img",
+        "accessibleName": "底物抑制模型中物质库存的扰动恢复轨迹",
+        "hasDesc": true
+      },
+      {
+        "name": "beam-range.svg",
+        "sha": "409fab437e593dc397869943e6d646f47f092346",
+        "viewBox": "0 0 760 348",
+        "role": "img",
+        "accessibleName": "光束截获比例上界与动能上界的空间积分",
+        "hasDesc": true
+      },
+      {
+        "name": "boundary.svg",
+        "sha": "26dd9ff4cfed24619bc5bc0f0fd949f8aa6e90bb",
+        "viewBox": "0 0 760 330",
+        "role": "img",
+        "accessibleName": "两种太阳系疆域的距离尺度",
+        "hasDesc": true
+      },
+      {
+        "name": "carbon-loop.svg",
+        "sha": "82c05dccd00cc1c3af100b212e7f963e98d10fa7",
+        "viewBox": "0 0 760 365",
+        "role": "img",
+        "accessibleName": "简化碳循环中植物固定与呼吸返回的物质收支",
+        "hasDesc": true
+      }
+    ],
+    "runtime": {
+      "interactive": [
+        [
+          "travel",
+          "LS-U001",
+          {
+            "logSpeed": 1.2304489213782739
+          }
+        ],
+        [
+          "water",
+          "LS-U002",
+          {
+            "rate": 98,
+            "years": 10
+          }
+        ],
+        [
+          "inventory",
+          "LS-U002",
+          {
+            "arrival": 4
+          }
+        ],
+        [
+          "signal",
+          "LS-U002",
+          {
+            "distance": 4.24,
+            "fraction": 0.1,
+            "progress": 100
+          }
+        ],
+        [
+          "sunlight",
+          "LS-U003",
+          {
+            "area": 100,
+            "load": 1,
+            "distance": 120
+          }
+        ],
+        [
+          "rtg",
+          "LS-U004",
+          {
+            "units": 10,
+            "years": 100
+          }
+        ],
+        [
+          "radiator",
+          "LS-U004",
+          {
+            "heat": 100,
+            "temp": 300
+          }
+        ],
+        [
+          "carnot",
+          "LS-U004",
+          {
+            "hot": 600,
+            "power": 1,
+            "ratio": 0.75
+          }
+        ],
+        [
+          "speed-cost",
+          "LS-U005",
+          {
+            "mass": 1,
+            "load": 1,
+            "logSpeed": 2.4771212547196626
+          }
+        ],
+        [
+          "propulsion-budget",
+          "LS-U006",
+          {
+            "u": 300,
+            "alpha": 10,
+            "years": 100
+          }
+        ],
+        [
+          "beam-range",
+          "LS-U007",
+          {
+            "power": 1,
+            "scale": 1,
+            "mass": 1,
+            "ratio": 10
+          }
+        ],
+        [
+          "medium-exposure",
+          "LS-U008",
+          {
+            "beta": 0.1,
+            "density": 0.2,
+            "distance": 4.24,
+            "diameter": 10
+          }
+        ],
+        [
+          "shield-geometry",
+          "LS-U009",
+          {
+            "volume": 100,
+            "length": 5,
+            "front": 100,
+            "side": 10
+          }
+        ],
+        [
+          "repair-continuity",
+          "LS-U010",
+          {
+            "lambda": 0.2,
+            "months": 1,
+            "years": 100,
+            "kappa": 0.005
+          }
+        ],
+        [
+          "factory-restart",
+          "LS-U011",
+          {
+            "a": 0,
+            "b": 0,
+            "sa": 0,
+            "sb": 1,
+            "deadline": 3
+          }
+        ],
+        [
+          "carbon-loop",
+          "LS-U012",
+          {
+            "q": 100,
+            "f": 0.6,
+            "h": 0.5,
+            "r": 1
+          }
+        ],
+        [
+          "ecosystem-recovery",
+          "LS-U013",
+          {
+            "load": 5,
+            "shock": 8
+          }
+        ],
+        [
+          "genetic-continuity",
+          "LS-U014",
+          {
+            "ne": 100,
+            "generations": 100,
+            "bottleneck": 10
+          }
+        ],
+        [
+          "population-momentum",
+          "LS-U015",
+          {
+            "skew": 100,
+            "capacity": 170,
+            "years": 200
+          }
+        ],
+        [
+          "skill-continuity",
+          "LS-U016",
+          {
+            "layout": 0,
+            "weeks": 4,
+            "hours": 10
+          }
+        ],
+        [
+          "scout-decision",
+          "LS-U018",
+          {
+            "scout": 20,
+            "ship": 10,
+            "lag": 0,
+            "decision": 50,
+            "report": 0
+          }
+        ]
+      ],
+      "extra": [
+        "boundary",
+        "escape",
+        "harvest",
+        "heat"
+      ]
+    },
+    "exactGenerated": 24,
+    "manual": 14,
+    "issues": []
+  },
+  "raster": [
+    {
+      "name": "carbon-loop.svg",
+      "resolution": [
+        760,
+        365
+      ],
+      "rgbaSha256": "85b6714211e1aa2f717d6c99aa438db738b9930ab3ddc322488a1727f88cf72e"
+    },
+    {
+      "name": "boundary.svg",
+      "resolution": [
+        760,
+        330
+      ],
+      "rgbaSha256": "a511c363566c0158464bff5fef2b03879688e368ab035c9f7bbb7b519eca89fc"
+    },
+    {
+      "name": "beam-range.svg",
+      "resolution": [
+        760,
+        348
+      ],
+      "rgbaSha256": "544f31cf6158fdec919c909073b03fa3569b597640ed4217171919ed54267a85"
+    },
+    {
+      "name": "ecosystem-recovery.svg",
+      "resolution": [
+        760,
+        372
+      ],
+      "rgbaSha256": "c1582c80db7f3c6918bbc338e351f8fa7db10dce9705655538d0147f0a464a69"
+    },
+    {
+      "name": "harvest.svg",
+      "resolution": [
+        760,
+        342
+      ],
+      "rgbaSha256": "3c425bf1229811cf93a615a0dffe3d283699cea5f9fa25ff77aa3b1ee58fae0a"
+    },
+    {
+      "name": "carnot.svg",
+      "resolution": [
+        760,
+        342
+      ],
+      "rgbaSha256": "f60f45a6d81c9b055c715b05d62ae000ff0a822d66272fbfb15955bbe0143518"
+    },
+    {
+      "name": "escape.svg",
+      "resolution": [
+        760,
+        342
+      ],
+      "rgbaSha256": "7965a6caee690a89bdaadb92a5a2a2419af8a57e134e1b0752d7b32bcaf0b12e"
+    },
+    {
+      "name": "interstellar-swarm.svg",
+      "resolution": [
+        760,
+        460
+      ],
+      "rgbaSha256": "61507a0752165b79accd0b6dcb178bd66b2c4a79f8b74a78048624c2fbc8c07e"
+    },
+    {
+      "name": "heat.svg",
+      "resolution": [
+        760,
+        330
+      ],
+      "rgbaSha256": "ed5d02cbcf14f0efe54fff836c011126c8608461accdb995b1474dbba103c47a"
+    },
+    {
+      "name": "conditional-survival.svg",
+      "resolution": [
+        760,
+        302
+      ],
+      "rgbaSha256": "df001ef253a6bea0c80f84e9e205b02b3870e6d8ff7ac7d01666d176daba5f19"
+    },
+    {
+      "name": "genetic-continuity.svg",
+      "resolution": [
+        760,
+        372
+      ],
+      "rgbaSha256": "3db67e536afcc5eb0cb15bb149b6b9a460400d4b54268e94a0790ec571ee7079"
+    },
+    {
+      "name": "inventory.svg",
+      "resolution": [
+        760,
+        342
+      ],
+      "rgbaSha256": "8510ccbd90fbaf62c95378deb2bd2e96ee4ab25e6d9a08b9acb7e5bac34b321b"
+    },
+    {
+      "name": "factory-restart.svg",
+      "resolution": [
+        760,
+        346
+      ],
+      "rgbaSha256": "82a72220e6bd146c87398f49032fd9cef263f2fcb336a36b1b40ac7bd16af7a5"
+    },
+    {
+      "name": "kinetic-power-sail.svg",
+      "resolution": [
+        760,
+        369
+      ],
+      "rgbaSha256": "26ccb6a602fbaf9b86dee6ab7ea0f5c324996992764503ce383a2ffb7f679f12"
+    },
+    {
+      "name": "medium-exposure.svg",
+      "resolution": [
+        760,
+        342
+      ],
+      "rgbaSha256": "01884de9a449dfabcc83a0a52a225bbb8f93eac9ea4cd3b8a0e7e05450f4e064"
+    },
+    {
+      "name": "kinetic-power-trajectory.svg",
+      "resolution": [
+        760,
+        364
+      ],
+      "rgbaSha256": "5bc15ef9171d7da05217d7544d51e4293bfcb7778325d6385d4ee723c22e8b53"
+    },
+    {
+      "name": "receiver-storage-window.svg",
+      "resolution": [
+        760,
+        354
+      ],
+      "rgbaSha256": "aab8ad3baa6177e91c2600bd8725785a506109fe5a35a61dd711e5019d50c2ba"
+    },
+    {
+      "name": "radiator.svg",
+      "resolution": [
+        760,
+        342
+      ],
+      "rgbaSha256": "b31f749bf28a0530f6222adf07a298d46e0de8d050ac5edc8b22f70d3438aa89"
+    },
+    {
+      "name": "repair-continuity.svg",
+      "resolution": [
+        760,
+        340
+      ],
+      "rgbaSha256": "7010a48d0c436051c5fec227b71d5370707c3e8d89747be89fd150572655e539"
+    },
+    {
+      "name": "power-window-overlap.svg",
+      "resolution": [
+        760,
+        369
+      ],
+      "rgbaSha256": "4d1c28ef5aebfed6cd12b38870ba976c87ac8905f2dfc83340b6802fd83cdd84"
+    },
+    {
+      "name": "propulsion-budget.svg",
+      "resolution": [
+        760,
+        340
+      ],
+      "rgbaSha256": "808b6b08d9bb7474a88bd61ee0e631ad95604ade5077508decaa55ba9f08e5ce"
+    },
+    {
+      "name": "launch-to-evidence.svg",
+      "resolution": [
+        760,
+        296
+      ],
+      "rgbaSha256": "2ae7ec8f4680119c185d189e1349b3f7bf08a9d04e0979973b7dd875d35f90a1"
+    },
+    {
+      "name": "population-momentum.svg",
+      "resolution": [
+        760,
+        372
+      ],
+      "rgbaSha256": "36a8e1b3fc441a98675f151e5181afd5741d1a0d865cc7a1e349a14efbbb17e4"
+    },
+    {
+      "name": "sail-density-gap.svg",
+      "resolution": [
+        760,
+        273
+      ],
+      "rgbaSha256": "cb113a95090c4852795745ec9adaab6d062c776dbeca9c195c17e1921c874aa3"
+    },
+    {
+      "name": "scout-decision.svg",
+      "resolution": [
+        760,
+        372
+      ],
+      "rgbaSha256": "cc4ba09b256a45e59cad0e49a327525fa73ff88f7ac6b6ef16ef29911807419c"
+    },
+    {
+      "name": "skill-continuity.svg",
+      "resolution": [
+        760,
+        372
+      ],
+      "rgbaSha256": "f6212ea17373df3eecaa19ac0aa2f9750bda7fbf28d80f782015859d08b57fee"
+    },
+    {
+      "name": "signal.svg",
+      "resolution": [
+        760,
+        330
+      ],
+      "rgbaSha256": "ebd43a4cd54589355cfb858f9043d875a0d20d41668f0a9efd9971422c8f9757"
+    },
+    {
+      "name": "speed-cost.svg",
+      "resolution": [
+        760,
+        360
+      ],
+      "rgbaSha256": "32498ccf6aeeecd1fae7bea7e7bbc16a942a3096d6f188b6964f53ab1f2a4c45"
+    },
+    {
+      "name": "risk-reach-and-separation.svg",
+      "resolution": [
+        760,
+        361
+      ],
+      "rgbaSha256": "cafb203dfdb01f652f2d804bc5ba8e8d7d35e7886ef74f2451a831fd6c13d9eb"
+    },
+    {
+      "name": "solar-lens-observation.svg",
+      "resolution": [
+        760,
+        346
+      ],
+      "rgbaSha256": "9027c90e945f68db2b05551f7116c3532d6a94546bb5e537575172ead78205f2"
+    },
+    {
+      "name": "space-time-sampling.svg",
+      "resolution": [
+        760,
+        392
+      ],
+      "rgbaSha256": "7ad3395ec13c5946d2319519d348e140a54ec789344b5ba2a3a7e5ca57cf2c50"
+    },
+    {
+      "name": "shield-geometry.svg",
+      "resolution": [
+        760,
+        346
+      ],
+      "rgbaSha256": "e0b175ea64117948908b84d4a87279a6cd4a53ee2c96a138e63ba8e485a47882"
+    },
+    {
+      "name": "rtg.svg",
+      "resolution": [
+        760,
+        342
+      ],
+      "rgbaSha256": "f3f11fd3fd65ee9c3446fcbfe0d3d8393d152dfd0ab103ad8d97d0d6bacfed7e"
+    },
+    {
+      "name": "wait-report-boundary.svg",
+      "resolution": [
+        760,
+        330
+      ],
+      "rgbaSha256": "2604c14c30f414ab5ea35e601ff15789b1e26c13b4af15c857dc60b1704241b0"
+    },
+    {
+      "name": "sunlight.svg",
+      "resolution": [
+        760,
+        342
+      ],
+      "rgbaSha256": "300bf1b34d8ffe95cf3915f812ae709a95376d20f1cdcf09c3d64ea6129caa81"
+    },
+    {
+      "name": "travel.svg",
+      "resolution": [
+        760,
+        330
+      ],
+      "rgbaSha256": "9ca050c5f311c66e7d7562ed756bef7231fd799596529e993060b24c6e63bea0"
+    },
+    {
+      "name": "transit-knowledge.svg",
+      "resolution": [
+        760,
+        369
+      ],
+      "rgbaSha256": "642c5301fa13fa0d5cb24c0bf75840aa582519483a0214ed88b6a6c1e25a60e5"
+    },
+    {
+      "name": "stellar-braking-route.svg",
+      "resolution": [
+        760,
+        384
+      ],
+      "rgbaSha256": "769ad08d0b307c8b5ea7927b6746e9f183fe4e8587e9f32c9e0c4e7a97fde2d3"
+    },
+    {
+      "name": "water.svg",
+      "resolution": [
+        760,
+        330
+      ],
+      "rgbaSha256": "625729644331563273042c778535b1cf042d63a5b7676045ad0919baba790a92"
+    }
+  ],
+  "differences": {
+    "speedCost": {
+      "coordinateBefore": 172.8936923385762,
+      "coordinateAfter": 172.89369233857616,
+      "attributesChanged": 3,
+      "oneULP": true,
+      "rgbaEqualAt760px": true
+    }
+  },
+  "chapterLinks": {
+    "chapters/003-sunlight-and-energy.md": [
+      [
+        "media/figures/harvest.svg",
+        null
+      ],
+      [
+        "media/figures/sunlight.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "sunlight"
+      ]
+    ],
+    "chapters/002-conditions-and-deadlines.md": [
+      [
+        "media/figures/water.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "water"
+      ],
+      [
+        "media/figures/inventory.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "inventory"
+      ],
+      [
+        "media/figures/signal.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "signal"
+      ]
+    ],
+    "chapters/007-engine-left-behind.md": [
+      [
+        "media/figures/beam-range.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "beam-range"
+      ]
+    ],
+    "chapters/008-interstellar-medium.md": [
+      [
+        "media/figures/medium-exposure.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "medium-exposure"
+      ]
+    ],
+    "chapters/006-propulsion-mass-feedback.md": [
+      [
+        "media/figures/propulsion-budget.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "propulsion-budget"
+      ]
+    ],
+    "chapters/004-carried-energy-and-heat.md": [
+      [
+        "media/figures/rtg.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "rtg"
+      ],
+      [
+        "media/figures/radiator.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "radiator"
+      ],
+      [
+        "media/figures/heat.svg",
+        null
+      ],
+      [
+        "media/figures/carnot.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "carnot"
+      ]
+    ],
+    "chapters/001-meaning-of-leaving.md": [
+      [
+        "media/figures/boundary.svg",
+        null
+      ],
+      [
+        "media/figures/travel.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "travel"
+      ],
+      [
+        "media/figures/escape.svg",
+        null
+      ]
+    ],
+    "chapters/010-self-repairing-ship.md": [
+      [
+        "media/figures/repair-continuity.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "repair-continuity"
+      ]
+    ],
+    "chapters/005-cost-of-speed.md": [
+      [
+        "media/figures/speed-cost.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "speed-cost"
+      ]
+    ],
+    "chapters/009-cost-of-a-shield.md": [
+      [
+        "media/figures/shield-geometry.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "shield-geometry"
+      ]
+    ],
+    "chapters/013-ecosystem-recovery.md": [
+      [
+        "media/figures/ecosystem-recovery.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "ecosystem-recovery"
+      ]
+    ],
+    "chapters/015-born-on-the-ship.md": [
+      [
+        "media/figures/population-momentum.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "population-momentum"
+      ]
+    ],
+    "chapters/016-inheriting-capabilities.md": [
+      [
+        "media/figures/skill-continuity.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "skill-continuity"
+      ]
+    ],
+    "chapters/011-factory-that-makes-itself.md": [
+      [
+        "media/figures/factory-restart.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "factory-restart"
+      ]
+    ],
+    "chapters/014-preserving-and-continuing-life.md": [
+      [
+        "media/figures/genetic-continuity.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "genetic-continuity"
+      ]
+    ],
+    "chapters/020-first-interstellar-mission.md": [
+      [
+        "media/figures/interstellar-swarm.svg",
+        null
+      ],
+      [
+        "media/figures/space-time-sampling.svg",
+        null
+      ]
+    ],
+    "chapters/018-before-we-arrive.md": [
+      [
+        "media/figures/scout-decision.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "scout-decision"
+      ]
+    ],
+    "chapters/012-a-small-earth.md": [
+      [
+        "media/figures/carbon-loop.svg",
+        null
+      ],
+      [
+        "media/labs/index.html",
+        "carbon-loop"
+      ]
+    ],
+    "chapters/019-common-design.md": [
+      [
+        "media/figures/stellar-braking-route.svg",
+        null
+      ],
+      [
+        "media/figures/sail-density-gap.svg",
+        null
+      ]
+    ],
+    "chapters/021-first-infrastructure.md": [
+      [
+        "media/figures/power-window-overlap.svg",
+        null
+      ],
+      [
+        "media/figures/receiver-storage-window.svg",
+        null
+      ]
+    ],
+    "chapters/022-more-than-one-home.md": [
+      [
+        "media/figures/risk-reach-and-separation.svg",
+        null
+      ],
+      [
+        "media/figures/conditional-survival.svg",
+        null
+      ]
+    ],
+    "chapters/023-exploration-itself.md": [
+      [
+        "media/figures/transit-knowledge.svg",
+        null
+      ],
+      [
+        "media/figures/solar-lens-observation.svg",
+        null
+      ]
+    ],
+    "chapters/025-before-faster-ships.md": [
+      [
+        "media/figures/launch-to-evidence.svg",
+        null
+      ],
+      [
+        "media/figures/wait-report-boundary.svg",
+        null
+      ]
+    ],
+    "chapters/026-power-from-motion.md": [
+      [
+        "media/figures/kinetic-power-sail.svg",
+        null
+      ],
+      [
+        "media/figures/kinetic-power-trajectory.svg",
+        null
+      ]
+    ]
+  },
+  "localPhotographsNotArchived": [
+    "media/images/PIA21728.jpg",
+    "media/images/PIA14172.jpg",
+    "media/images/PIA20703.jpg",
+    "media/images/PIA14111.jpg"
+  ],
+  "browserTested": false
+}
