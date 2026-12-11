@@ -1,0 +1,61 @@
+{
+  "default": {
+    "lambda": 0.2,
+    "months": 1,
+    "years": 100,
+    "kappa": 0.005,
+    "mu": 12,
+    "availability": 0.999462654486835,
+    "continuous": 0.5300752207248532,
+    "common": 0.32150687332356503,
+    "noRepair": 4.122307240628762e-9
+  },
+  "horizons": [
+    {
+      "lambda": 0.2,
+      "months": 1,
+      "years": 10,
+      "kappa": 0.005,
+      "mu": 12,
+      "availability": 0.999462654486835,
+      "continuous": 0.9389251186927773,
+      "common": 0.8931332003033952,
+      "noRepair": 0.25235492758449124
+    },
+    {
+      "lambda": 0.2,
+      "months": 1,
+      "years": 50,
+      "kappa": 0.005,
+      "mu": 12,
+      "availability": 0.999462654486835,
+      "continuous": 0.7282463408011148,
+      "common": 0.5671588204847934,
+      "noRepair": 0.00009079779837134727
+    },
+    {
+      "lambda": 0.2,
+      "months": 1,
+      "years": 100,
+      "kappa": 0.005,
+      "mu": 12,
+      "availability": 0.999462654486835,
+      "continuous": 0.5300752207248532,
+      "common": 0.32150687332356503,
+      "noRepair": 4.122307240628762e-9
+    },
+    {
+      "lambda": 0.2,
+      "months": 1,
+      "years": 200,
+      "kappa": 0.005,
+      "mu": 12,
+      "availability": 0.999462654486835,
+      "continuous": 0.28083800958306315,
+      "common": 0.10331453002511744,
+      "noRepair": 8.496708510583178e-18
+    }
+  ],
+  "checks": 441
+}
+PASS: actual V8 execution of same model functions.

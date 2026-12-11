@@ -2,7 +2,7 @@
   "version": 1,
   "scope": "Leaving the Solar System only",
   "baseline": "ee542d94e9d84bf22e778dd69acec9ad8d663fc9",
-  "sourceVersion": "0d695e38331655deb899611f0510e62c82ef3af2",
+  "sourceVersion": "9f8a1dc219411db09d93dca8f7ce2e25d0bd467f",
   "figures": [
     {
       "id": "travel",
@@ -264,6 +264,24 @@
       },
       "caption": "保持内部圆柱容积不变，改变长度与假设的各面面密度，比较前后端和侧壁的质量。",
       "limitations": "薄壳几何质量思想实验，前端、侧壁和后端面密度为人为给定的正数，并非经验证的防护需求。长度限定2–80 m；不计厚度占容积、结构强度、姿态、开孔、内部布置、热、尘埃及次级辐射，不输出安全设计。"
+    },
+    {
+      "id": "repair-continuity",
+      "unit": "LS-U010",
+      "chapter": "chapters/010-self-repairing-ship.md",
+      "evidence": "thought-system/research/LS-U010-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/repair-continuity.js",
+      "interactive": "media/labs/index.html#repair-continuity",
+      "fallback": "media/figures/repair-continuity.svg",
+      "defaults": {
+        "lambda": 0.2,
+        "months": 1,
+        "years": 100,
+        "kappa": 0.005
+      },
+      "caption": "比较长期可用性与任务全程从未全停的概率，改变失效率、维修时长、任务时长与独立共同致命事件率。",
+      "limitations": "两台同时工作、任一足够，独立恒故障率、单一指数维修通道、完美修复、无限备件、即时诊断和切换。长期可用性参考允许全停后修复且不含共同致命事件；连续性首次全停判失败，共同事件另设独立永久致命泊松过程。参数是假设，非真实航天器数据。"
     }
   ],
   "externalImages": [
@@ -328,5 +346,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U009"
+  "latestMediaUnit": "LS-U010"
 }

@@ -29,3 +29,5 @@
 - [续稿：宇宙真的足够空旷吗？](chapters/008-interstellar-medium.md)（LS-U008；星际介质、入射能量与罕见事件）
 
 - [续稿：一面盾牌的代价](chapters/009-cost-of-a-shield.md)（LS-U009；质子射程、几何质量与阶段性防护）
+
+- [续稿：一艘能够修复自己的飞船](chapters/010-self-repairing-ship.md)（LS-U010；功能恢复、连续性与维修依赖）

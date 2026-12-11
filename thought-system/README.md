@@ -46,3 +46,5 @@
 2026-12-11 · LS-U008实际恢复上游 a1184ee4f6f1812c663f0015754e445e18572be2，与c0195e3比较的3次提交只涉及上游候选、审查及恢复记录，未见架构规范更新。继续执行MTR/CER、CYM、RMW、CCP，见[审查](reviews/LS-U008-review.md)。
 
 2026-12-11 · LS-U009实际恢复上游 0d695e38331655deb899611f0510e62c82ef3af2，与a1184ee比较的3次提交只涉及上游书稿/补丁、审查、涌现大纲及恢复记录，未见架构规范更新。继续执行MTR/CER、CYM、RMW、CCP，见[审查](reviews/LS-U009-review.md)。
+
+2026-12-11 · LS-U010实际恢复上游 9f8a1dc219411db09d93dca8f7ce2e25d0bd467f，与0d695e3比较的2次提交仅涉及上游重构书稿、审查及恢复记录，未见架构规范变更。继续MTR/CER、CYM、RMW、CCP，见[审查](reviews/LS-U010-review.md)。

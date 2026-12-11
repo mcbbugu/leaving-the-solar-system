@@ -47,3 +47,7 @@
 ## LS-U009（2026-12-11）
 
 [注54–59](research/LS-U009-notes.md)与[正文](../chapters/009-cost-of-a-shield.md)。KA：实际打开NIST PSTAR定义、UCL水中质子投影射程计算表、NASA小型航天器技术综述6.5及ARES高速碰撞物理HTML；查Water Walls、Crew Systems及高速试验公开网页、1992 NTRS Whipple试验摘要；定位2026 Bailer-Jones专著第12章HTML摘要，未核全文。未直接提交NIST动态表单、未读PDF，不外推质子射程或轨道碰撞实验为星际屏蔽设计。独立核固定容积薄壳几何质量、最小点及阶段损耗的出发质量系数。下一Q012核设备失效、维修恢复、共同原因及可持续保障。
+
+## LS-U010（2026-12-11）
+
+[注60–65](research/LS-U010-notes.md)与[正文](../chapters/010-self-repairing-ship.md)。KA：NASA Voyager 2024-04/06官方HTML、NIST指数与选模/可修复系统HTML、NASA Ames 2025 RAMS共同原因报告记录、2025 ICES生命维持可靠性研究和2026 ISS寿命延伸记录、2011/2016/2020航天支持性研究摘要。未分析PDF/PPTX、未采用实际失效率；独立推导可恢复与吸收态模型并复算解析解，核四组RK4积分。下一Q013核在轨制造、工艺依赖和有限任务资源选择。
