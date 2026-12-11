@@ -35,3 +35,5 @@
 - [续稿：一座能够制造自己的工厂](chapters/011-factory-that-makes-itself.md)（LS-U011；公共原料、生产依赖与重启）
 
 - [续稿：飞船之内，一颗缩小的地球](chapters/012-a-small-earth.md)（LS-U012；碳氧循环、食物来源与物质形态）
+
+- [续稿：如何让一个生态系统活过一千年？](chapters/013-ecosystem-recovery.md)（LS-U013；生态动力学、扰动与恢复）

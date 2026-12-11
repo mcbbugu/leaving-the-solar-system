@@ -38,3 +38,6 @@
 
 
 2026-12-11 · LS-U012：输入main d2e0208f0abc5e21b26057ae85ae9f2a3898df9b、上游 2f643c5f722a598bffff451051bb0ec31ad8f906。恢复U011末段、U002及既有物质/热/维修依赖。[正文](../chapters/012-a-small-earth.md)、[注72–77](research/LS-U012-notes.md)、[计算](../calculations/LS-U012-results.txt)、[审查](reviews/LS-U012-review.md)。实际核1994生物圈二号原刊HTML摘要、NASA ECLSS及归档NGLS、UAB MELiSSA与2021原刊摘要/相关段落、Wheeler 2003 NTRS摘要（期刊直接访问失败）、2026技术综述检索摘要；未分析PDF或全部实验数据。理想CH₂O当量模型P=fQ/h、W=P−fQ、I=(1−f)Q、L=(1−r)W；ΔCO₂=I−L，ΔO₂=−ΔCO₂，碳守恒。仅调r平衡气体条件f≥h（W=0需I=0），气体平衡仍可伴随食物库存向残余库转移；不宣称真实生态已闭合。新增第16项交互、第20张SVG，624项断言通过，180组参数组合；未重跑旧测试、未做浏览器/独立读者验收，旧4张JPEG仍未离线归档。下一Q015为动态扰动、容量与生态恢复；旧正文、上游、其他著作和博客不改。
+
+
+2026-12-11 · LS-U013：输入main 27b52b71341b3b5d52debc1a75860b0e59a4f2a5、上游 a6b3dbc4381f6c044b68007e5f1048a35b389430，无架构规范变更。恢复U012末段及A36–38等既有依赖，核CCP §3.1。[正文](../chapters/013-ecosystem-recovery.md)、[注78–83](research/LS-U013-notes.md)、[计算](../calculations/LS-U013-results.txt)、[审查](reviews/LS-U013-review.md)。核2021 MELiSSA原刊HTML扰动/恢复、1968与2004抑制动力学摘要、DWSIM HTML、2024 ETH摘要，未分析PDF或原始数据。单状态Haldane型假设给出峰值、稳定低根与不稳定高根、严格冲击分界及分流恢复时间/容量上界，单调饱和反例；非实验拟合、安全或真实生态生存验证。第17项交互、第21张SVG，520项新模型断言通过，含30负荷×5冲击及步长减半；旧测试未重跑，浏览器/独立读者未验收，旧4张JPEG仍未离线归档。下一Q016活体种群代际与功能延续。旧正文、其他著作、上游、博客不改。

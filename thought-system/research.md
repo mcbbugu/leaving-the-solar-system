@@ -59,3 +59,7 @@
 ## LS-U012（2026-12-11）
 
 [注72–77](research/LS-U012-notes.md)与[正文](../chapters/012-a-small-earth.md)。KA：1994 Severinghaus原刊HTML摘要、Biosphere 2历程研究检索片段；NASA ECLSS官方HTML与归档NGLS；UAB MELiSSA中试官方HTML、Garcia-Gragera等2021原刊摘要/引言/表3及液相结果相关文字；Wheeler 2003 NTRS摘要与期刊检索摘要（原刊打开失败）；2026 Space Habitation综述摘要。未核完整原始数据/图表，未分析PDF。独立化学计量与碳氧模型复算，食物来源和收获/氧化比例耦合；不推断实际人体膳食或安全。下一Q015定位MELiSSA硝化容量与恢复及2024营养回收综述。
+
+## LS-U013（2026-12-11）
+
+[注78–83](research/LS-U013-notes.md)与[正文](../chapters/013-ecosystem-recovery.md)。KA：实际查Garcia-Gragera等2021 Frontiers原刊HTML液相与讨论段（L525、562–582），六天恢复、负荷1740→1400 N-ppm/d、最大辐照度285 W/m²、110日供氧；核Andrews 1968 Wiley摘要、2004硝化抑制原刊检索摘要、DWSIM Haldane函数HTML及Frossard等2024 ETH机构摘要。未分析PDF正文/图表或原始数据。独立单库存模型及根、符号、RK4与分流上界复算，不拟合实验。下一Q016核跨代活体及功能延续。

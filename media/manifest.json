@@ -2,7 +2,7 @@
   "version": 1,
   "scope": "Leaving the Solar System only",
   "baseline": "ee542d94e9d84bf22e778dd69acec9ad8d663fc9",
-  "sourceVersion": "2f643c5f722a598bffff451051bb0ec31ad8f906",
+  "sourceVersion": "a6b3dbc4381f6c044b68007e5f1048a35b389430",
   "figures": [
     {
       "id": "travel",
@@ -319,6 +319,22 @@
       },
       "caption": "改变食物来源、植物净固定碳可食比例和残余物氧化比例，比较碳固定、CO₂返回、气体及碳库净变化。",
       "limitations": "CH₂O当量、净光合/有氧氧化1:1摩尔计量、当期恒流，库存食物来自出发时携带；无其他源汇、泄漏、时延或旧残余氧化；资源和处理能力假定充足。参数非真实膳食、浓度、安全或生存预测。"
+    },
+    {
+      "id": "ecosystem-recovery",
+      "unit": "LS-U013",
+      "chapter": "chapters/013-ecosystem-recovery.md",
+      "evidence": "thought-system/research/LS-U013-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/ecosystem-recovery.js",
+      "interactive": "media/labs/index.html#ecosystem-recovery",
+      "fallback": "media/figures/ecosystem-recovery.svg",
+      "defaults": {
+        "load": 5,
+        "shock": 8
+      },
+      "caption": "改变持续负荷与一次性物质冲击，比较稳定低平衡、不稳定分界及16天库存轨迹。",
+      "limitations": "固定容积、有效生物量及其他条件，单一待处理库存，Haldane型假设速率。输入来自系统内其他库，产物另计；非MELiSSA拟合，不预测真实浓度、毒性、安全或长期无限积累。"
     }
   ],
   "externalImages": [
@@ -383,5 +399,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U012"
+  "latestMediaUnit": "LS-U013"
 }
