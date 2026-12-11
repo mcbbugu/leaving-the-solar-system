@@ -1,0 +1,27 @@
+{
+  "count": 10322,
+  "scenarioCount": 100,
+  "rows": [
+    {
+      "earthFails": 10,
+      "rescue": 0,
+      "globalFails": 10,
+      "conditionalRescue": 0
+    },
+    {
+      "earthFails": 15,
+      "rescue": 4,
+      "globalFails": 11,
+      "conditionalRescue": 0.26666666666666666
+    },
+    {
+      "earthFails": 15,
+      "rescue": 6,
+      "globalFails": 9,
+      "conditionalRescue": 0.4
+    }
+  ],
+  "breakEvenRescuedHistories": 5,
+  "strictImprovementAtLeast": 6,
+  "supernovaApproxLy": 163.078
+}

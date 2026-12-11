@@ -53,3 +53,5 @@
 - [续稿：人类第一次抵达另一颗恒星，应该做什么？](chapters/020-first-interstellar-mission.md)（LS-U020；飞掠、集群与驻留的科学职责）
 
 - [续稿：在另一颗恒星附近，点亮第一盏灯](chapters/021-first-infrastructure.md)（LS-U021；部署、工作窗口与可供后来者使用的能源服务）
+
+- [续稿：当文明不再只有一个故乡](chapters/022-more-than-one-home.md)（LS-U022；灾害作用范围、关键依赖及分散政策的条件性风险比较）

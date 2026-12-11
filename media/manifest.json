@@ -512,6 +512,36 @@
       },
       "caption": "单窗口周期的可接收电量与接收侧储能下界",
       "limitations": "从首个有效接收窗口开始空储能；无损、无充放电功率限制、持续负载、无其他源、允许弃能；电量门槛与容量门槛均须满足，图只显示0–11小时。"
+    },
+    {
+      "id": "risk-reach-and-separation",
+      "unit": "LS-U022",
+      "chapter": "chapters/022-more-than-one-home.md",
+      "evidence": "thought-system/research/LS-U022-notes.md",
+      "type": "static",
+      "source": "media/figures/risk-reach-and-separation.svg",
+      "fallback": "media/figures/risk-reach-and-separation.svg",
+      "defaults": {},
+      "caption": "不同风险范围与地点分布的关系",
+      "limitations": "不按比例，不是实际风险地图或灭绝半径；同范围不等于相同损害，跨地点共享依赖另核。"
+    },
+    {
+      "id": "conditional-survival",
+      "unit": "LS-U022",
+      "chapter": "chapters/022-more-than-one-home.md",
+      "evidence": "thought-system/research/LS-U022-notes.md",
+      "type": "static",
+      "source": "media/figures/conditional-survival.svg",
+      "fallback": "media/figures/conditional-survival.svg",
+      "defaults": {
+        "histories": 100,
+        "earthPolicyFails": 10,
+        "distributedEarthFails": 15,
+        "rescuedA": 4,
+        "rescuedB": 6
+      },
+      "caption": "假想100历程的政策风险比较",
+      "limitations": "纯假想等权重历程，不是实际统计或文明风险率；同期限末与成功判据，未评价全部伦理和成本。"
     }
   ],
   "externalImages": [
@@ -576,5 +606,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U021"
+  "latestMediaUnit": "LS-U022"
 }

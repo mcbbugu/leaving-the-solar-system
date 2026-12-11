@@ -95,3 +95,7 @@
 ## LS-U021（2026-12-11）
 
 [注125–130](research/LS-U021-notes.md)、[正文](../chapters/021-first-infrastructure.md)、[审查](reviews/LS-U021-review.md)。实核ESA Philae 2015/2016官方HTML、NASA Ingenuity 2021官方HTML、Caltech MAPLE 2023机构HTML、NASA Power及Lunar Surface Technology官方HTML与2026月面技术公告。未分析PDF或复现实验。独立周期交付窗口重叠与接收侧储能条件，2667项实例/边界/算术断言通过；非实际星际部署/传输/寿命证明。下一Q019-04回整体组合审查。
+
+## LS-U022（2026-12-11）
+
+[注131–137](research/LS-U022-notes.md)、[正文](../chapters/022-more-than-one-home.md)、[审查](reviews/LS-U022-review.md)。实际核2010 Chicxulub摘要、2023 DART原刊HTML、2014 NRC在线书章§2.4.6/2.5、2021脱氧模型摘要及2015气候原刊HTML、NASA恒星演化HTML、2023超新星作者摘要与Chandra机构HTML、2021 Kovic摘要、2025 Jones NTRS摘要。若干直开失败，未分析PDF/PPTX或重跑真实模型。风险作用范围、地外保障实际生效和条件概率政策比较；10322项假想历程枚举及算术断言，不拟合现实风险。返回Q019-05探索动机。
