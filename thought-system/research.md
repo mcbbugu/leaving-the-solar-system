@@ -91,3 +91,7 @@
 ## LS-U020（2026-12-11）
 
 [注120–124](research/LS-U020-notes.md)、[正文](../chapters/020-first-interstellar-mission.md)、[审查](reviews/LS-U020-review.md)。核NASA新视野号2016官方HTML、2024 NIAC方案HTML及名单、2026 Eubanks预印本摘要、2023 Shuster原刊HTML摘要/通俗摘要/引言、2023 Messerschmitt预印本HTML§1–2。未分析PDF、复现论文或链路。独立2 AU时窗与仿射时空模型，2861项断言通过；不保证真实仪器或观测可辨识性。下一Q021目的地有限物理功能建立。
+
+## LS-U021（2026-12-11）
+
+[注125–130](research/LS-U021-notes.md)、[正文](../chapters/021-first-infrastructure.md)、[审查](reviews/LS-U021-review.md)。实核ESA Philae 2015/2016官方HTML、NASA Ingenuity 2021官方HTML、Caltech MAPLE 2023机构HTML、NASA Power及Lunar Surface Technology官方HTML与2026月面技术公告。未分析PDF或复现实验。独立周期交付窗口重叠与接收侧储能条件，2667项实例/边界/算术断言通过；非实际星际部署/传输/寿命证明。下一Q019-04回整体组合审查。

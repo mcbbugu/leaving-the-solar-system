@@ -31,13 +31,14 @@
 | [LS-U018](../chapters/018-before-we-arrive.md) | [先遣报告能赶上决定吗？](figures/scout-decision.svg) · [实验源码入口](labs/index.html#scout-decision) | [引注](../thought-system/research/LS-U018-notes.md) |
 | [LS-U019](../chapters/019-common-design.md) | [光引力辅助路线概念图](figures/stellar-braking-route.svg) · [帆膜面密度尺度](figures/sail-density-gap.svg)（独立静态图） | [引注](../thought-system/research/LS-U019-notes.md) |
 | [LS-U020](../chapters/020-first-interstellar-mission.md) | [星际集群概念](figures/interstellar-swarm.svg) · [时空采样反例](figures/space-time-sampling.svg)（独立静态图） | [引注](../thought-system/research/LS-U020-notes.md) |
+| [LS-U021](../chapters/021-first-infrastructure.md) | [交付窗口重叠](figures/power-window-overlap.svg) · [接收侧储能门槛](figures/receiver-storage-window.svg)（独立静态图） | [引注](../thought-system/research/LS-U021-notes.md) |
 
 静态图均为本书模型或概念示意，不是NASA遥测。全部图与实验的稳定ID、默认值、对应原文及限制见 [manifest.json](manifest.json)。[图像来源与许可](images/README.md) 单独记录；官方照片与艺术概念图使用已核URL，原始JPG二进制仍待下载。不可用网络时不影响论证。
 
 ## 维护
 
 - `node media/labs/test.cjs`：独立计算、边界状态、默认值及非有限数检查。
-- `node media/labs/build-static.cjs`：用相同纯JS模型重建既有二十五个模型SVG（另四幅U019–020独立静态SVG直接保存源码），避免不同载体公式漂移。
+- `node media/labs/build-static.cjs`：用相同纯JS模型重建既有二十五个模型SVG（另六幅U019–021独立静态SVG直接保存源码），避免不同载体公式漂移。
 - 浏览器打开 `media/labs/index.html`：二十一项实验；时间轴有显式播放、暂停、拖动和恢复默认值。尊重减少动态效果设置；所有默认数值可回到书稿的计算依据。无自动播放。无需安装 npm 包。
 - 浏览器/读者测试尚未完成。提交时的V8验证范围见[实际审查](../thought-system/reviews/LS-MEDIA-001-review.md)。
 

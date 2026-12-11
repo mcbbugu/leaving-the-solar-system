@@ -51,3 +51,5 @@
 - [续稿：抵达一颗恒星，需要多少条件同时成立？](chapters/019-common-design.md)（LS-U019；光引力制动、共同面密度预算与有限任务时窗）
 
 - [续稿：人类第一次抵达另一颗恒星，应该做什么？](chapters/020-first-interstellar-mission.md)（LS-U020；飞掠、集群与驻留的科学职责）
+
+- [续稿：在另一颗恒星附近，点亮第一盏灯](chapters/021-first-infrastructure.md)（LS-U021；部署、工作窗口与可供后来者使用的能源服务）

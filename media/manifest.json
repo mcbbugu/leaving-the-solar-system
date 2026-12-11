@@ -466,6 +466,52 @@
       },
       "caption": "同一航迹的相同记录与额外测点",
       "limitations": "两个不同的仿射场分别为10+2x和10+2t；坐标归一化、无噪声，非实测辐射；额外测量/先验和实际误差可改变结论。"
+    },
+    {
+      "id": "power-window-overlap",
+      "unit": "LS-U021",
+      "chapter": "chapters/021-first-infrastructure.md",
+      "evidence": "thought-system/research/LS-U021-notes.md",
+      "type": "static",
+      "source": "media/figures/power-window-overlap.svg",
+      "fallback": "media/figures/power-window-overlap.svg",
+      "defaults": {
+        "cycleHours": 24,
+        "sourceWindow": [
+          0,
+          8
+        ],
+        "receiverAligned": [
+          2,
+          8
+        ],
+        "receiverShifted": [
+          6,
+          12
+        ],
+        "transmitW": 60,
+        "efficiency": 0.8
+      },
+      "caption": "同样工作时长的源端和接收端，由相对时序决定交付窗口",
+      "limitations": "人工周期、固定窗口与效率，忽略传播延迟或已折入时序；非实际轨道/传能参数。"
+    },
+    {
+      "id": "receiver-storage-window",
+      "unit": "LS-U021",
+      "chapter": "chapters/021-first-infrastructure.md",
+      "evidence": "thought-system/research/LS-U021-notes.md",
+      "type": "static",
+      "source": "media/figures/receiver-storage-window.svg",
+      "fallback": "media/figures/receiver-storage-window.svg",
+      "defaults": {
+        "cycleHours": 24,
+        "receivedW": 48,
+        "loadW": 10,
+        "minContactHours": 5,
+        "plotMaxHours": 11
+      },
+      "caption": "单窗口周期的可接收电量与接收侧储能下界",
+      "limitations": "从首个有效接收窗口开始空储能；无损、无充放电功率限制、持续负载、无其他源、允许弃能；电量门槛与容量门槛均须满足，图只显示0–11小时。"
     }
   ],
   "externalImages": [
@@ -530,5 +576,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U020"
+  "latestMediaUnit": "LS-U021"
 }

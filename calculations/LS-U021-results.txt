@@ -1,0 +1,20 @@
+{
+  "count": 2667,
+  "overlapAligned": 6,
+  "overlapShifted": 2,
+  "receivedWh": [
+    96,
+    192,
+    240,
+    288
+  ],
+  "localBufferWh": [
+    220,
+    200,
+    190,
+    180
+  ],
+  "minContactHours": 5,
+  "cycles": 30,
+  "loadWh": 7200
+}
