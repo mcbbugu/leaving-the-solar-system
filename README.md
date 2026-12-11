@@ -41,3 +41,5 @@
 - [续稿：保存生命与延续生命](chapters/014-preserving-and-continuing-life.md)（LS-U014；种质储备、遗传漂变与生态功能）
 
 - [续稿：在飞船上出生的一代人](chapters/015-born-on-the-ship.md)（LS-U015；人口年龄结构、容量历程与跨代任务判据）
+
+- [续稿：如何将一个文明的能力传给下一代？](chapters/016-inheriting-capabilities.md)（LS-U016；知识与实践能力、岗位资格组合、交接时限）

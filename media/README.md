@@ -27,14 +27,15 @@
 | [LS-U013](../chapters/013-ecosystem-recovery.md) | [平衡之外：生态处理系统还能回来吗？](figures/ecosystem-recovery.svg) · [实验源码入口](labs/index.html#ecosystem-recovery) | [引注](../thought-system/research/LS-U013-notes.md) |
 | [LS-U014](../chapters/014-preserving-and-continuing-life.md) | [规模恢复之后，遗传多样性会回来吗？](figures/genetic-continuity.svg) · [实验源码入口](labs/index.html#genetic-continuity) | [引注](../thought-system/research/LS-U014-notes.md) |
 | [LS-U015](../chapters/015-born-on-the-ship.md) | [同样120人，未来人口会一样吗？](figures/population-momentum.svg) · [实验源码入口](labs/index.html#population-momentum) | [引注](../thought-system/research/LS-U015-notes.md) |
+| [LS-U016](../chapters/016-inheriting-capabilities.md) | [资格覆盖与同时履职](figures/skill-continuity.svg) · [实验源码入口](labs/index.html#skill-continuity) | [引注](../thought-system/research/LS-U016-notes.md) |
 
 静态图均为本书模型或概念示意，不是NASA遥测。全部图与实验的稳定ID、默认值、对应原文及限制见 [manifest.json](manifest.json)。[图像来源与许可](images/README.md) 单独记录；官方照片与艺术概念图使用已核URL，原始JPG二进制仍待下载。不可用网络时不影响论证。
 
 ## 维护
 
 - `node media/labs/test.cjs`：独立计算、边界状态、默认值及非有限数检查。
-- `node media/labs/build-static.cjs`：用相同纯JS模型重建二十三个SVG，避免不同载体公式漂移。
-- 浏览器打开 `media/labs/index.html`：十九项实验；时间轴有显式播放、暂停、拖动和恢复默认值。尊重减少动态效果设置；所有默认数值可回到书稿的计算依据。无自动播放。无需安装 npm 包。
+- `node media/labs/build-static.cjs`：用相同纯JS模型重建二十四个SVG，避免不同载体公式漂移。
+- 浏览器打开 `media/labs/index.html`：二十项实验；时间轴有显式播放、暂停、拖动和恢复默认值。尊重减少动态效果设置；所有默认数值可回到书稿的计算依据。无自动播放。无需安装 npm 包。
 - 浏览器/读者测试尚未完成。提交时的V8验证范围见[实际审查](../thought-system/reviews/LS-MEDIA-001-review.md)。
 
 ## 后续书稿默认契约（作者2026-12-11授权）

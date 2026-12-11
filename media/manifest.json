@@ -369,6 +369,23 @@
       },
       "caption": "同初始人数和递推规则，不同年龄结构的普查人口历程与容量反例",
       "limitations": "四个20年年龄组；假设前三组全数进入下一组，最后一组全部退出；按起始成人组计入下一普查时的新增人数0.75A+0.25B。无迁移、无其他死亡，年龄粗分、系数固定且为任意假设。连续数值是模型人口期望/量级，非逐人预测；仅比较普查时点，不能断言区间峰值或真实生命保障。系数不是对个人的生育要求，年龄也不规定劳动能力。"
+    },
+    {
+      "id": "skill-continuity",
+      "unit": "LS-U016",
+      "chapter": "chapters/016-inheriting-capabilities.md",
+      "evidence": "thought-system/research/LS-U016-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/skill-continuity.js",
+      "interactive": "media/labs/index.html#skill-continuity",
+      "fallback": "media/figures/skill-continuity.svg",
+      "defaults": {
+        "layout": 0,
+        "weeks": 4,
+        "hours": 10
+      },
+      "caption": "四人四并发岗位的资格分布、Hall缺口和假设交接培训",
+      "limitations": "四人、四个同时进行且须由不同人员承担的单人岗位，所有人当前可用。集中资格ABC/ABC/D/D；分散资格ABC/ABD/C/D。假设第3人可学习C，需要60小时导师时间，其他训练资源可用且完成后通过独立考核；这仅是教学模型，不是真实训练周期、人员资质或可执行的飞船排班。无抢修时序、疲劳、共同失效、其他工种或操作资源约束。"
     }
   ],
   "externalImages": [
@@ -433,5 +450,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U015"
+  "latestMediaUnit": "LS-U016"
 }

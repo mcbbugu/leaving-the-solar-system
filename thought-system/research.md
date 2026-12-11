@@ -71,3 +71,7 @@
 ## LS-U015（2026-12-11）
 
 [注91–96](research/LS-U015-notes.md)与[正文](../chapters/015-born-on-the-ship.md)。核HERITAGE预印本/期刊摘要，2011人口惯性PubMed与可见HTML（直开PMC验证码）、Leslie/Keyfitz身份，2025生殖伦理原刊可见段（直开失败）和PubMed、2026综述摘要、WHO/UNFPA权利HTML。未读PDF或重跑HERITAGE。独立四年龄组模型、守恒量、收敛及容量反例；真实生殖和治理不作推断。下一Q018知识技能与实际能力。
+
+## LS-U016（2026-12-11）
+
+[注97–102](research/LS-U016-notes.md)与[正文](../chapters/016-inheriting-capabilities.md)。核2025技能元分析PubMed摘要（直开验证码），NASA HRR 2025任务HTML、2020地面阶段NTRS HTML，2024 AMOS两份NTRS摘要/HTML，1935 Hall身份、2026 Cameron原刊HTML可见定理/概要。未分析PDF、全样本或原始图像。独立4×4资格矩阵/全子集判据与全排列核查，训练小时示例；真实能力开放，返回路线综合Q019。

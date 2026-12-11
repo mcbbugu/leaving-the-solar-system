@@ -1,0 +1,10 @@
+# LS-U016 · 引注97–102
+
+- [97] Tatel, C. E. & Ackerman, P. L. (2025), Procedural skill retention and decay: A meta-analytic review. Psychological Bulletin 151(6):696–736. https://doi.org/10.1037/bul0000481 ; https://pubmed.ncbi.nlm.nih.gov/40455501/ 。实际核检索可见PubMed完整摘要及NYU摘要转载；PubMed直开验证码。457报告/1344效应量、非使用间隔与表现下降及可能调节因素。涉及动作成分的程序性技能；不套用平均衰退时间于航天、认知技能或所有专业。
+- [98] NASA HRR, Training for Generalizable Skills & Knowledge: Integrating Principles and Procedures, PI Dorrit Billman, 网页更新2025-05-13。https://humanresearchroadmap.nasa.gov/Tasks/task.aspx?i=1886 。实读HTML L46–70、78–86：任务目标、训练迁移问题及交付物；不宣称训练有效性已实证。
+- [99] Barshi et al. (2020-08-01), Effects of Long-Duration Space Flight on Training Retention and Transfer, NASA NTRS 20205004143. https://ntrs.nasa.gov/citations/20205004143 。实读HTML L16–19、32–51，地面阶段结果，学生表现不能直接预测宇航员表现，空间迁移仍需研究。未分析报告PDF、全部样本数据或最新飞行研究。
+- [100] Gilkey et al. (2024-07-29), ISS Technology Demonstrations for Future Spaceflight Medical Systems, NASA NTRS 20240004905, https://ntrs.nasa.gov/citations/20240004905 ; Ebert et al. (2024-11-11), Autonomous Medical Officer Support (AMOS) Software Technology Demonstrations on the International Space Station (ISS), NTRS 20240012964, https://ntrs.nasa.gov/citations/20240012964 。前者实读HTML L29–32、79–89，两次演示2020年4月/2022年6月，相关无预先训练或实时指导，取得具临床用途图像；后者实读HTML L16–19、28–30、49–55，为期刊预印本记录，验证特定成像引导概念。未取得全文、原始图像、具体操作者既有背景或独立临床结果，不推断所有医学能力可替代，不提供医学操作指导。
+- [101] Hall, P. (1935), On Representatives of Subsets, J. London Math. Soc. s1-10(1):26–30. https://doi.org/10.1112/jlms/s1-10.37.26 。核原刊网页文献身份、出版日期；未分析原PDF。
+- [102] Cameron, P. J. (2026-01-06), Hall's marriage theorem, J. London Math. Soc. 113(1):e70378. https://doi.org/10.1112/jlms.70378 ; https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/jlms.70378 。核原刊检索可见HTML摘要、§1定义及Theorem 1.1、证明概要；§2等价形式可见段。用有限不同代表元定理，角色为集合索引、人为元素。非新数学定理、非对人类价值评价，也不是社会制度论证。未读全文PDF。
+
+T/F：规定四个并发单人岗位A–D，四人全部可用，各自至多承担一个，资格完全确定。集中矩阵按人行比特掩码7/7/8/8；分散7/11/4/8；每行资格数3/3/1/1，每列2。集中Hall缺口S=ABC，邻域{1,2}，最大匹配3；分散匹配4。假设自愿训练且所有其他资源可用，P3额外C资格需60导师小时及考核，10h/wk下6周可达训练量，考核通过是额外假设；4周40h不足。改变条件可改变结果，真实工种、岗位时序、疲劳、资格时效、设备、安全及团队协作另证。旧U011合法转移的人员前提得到有界细化。无真实最低人员数、培训周期或安全验证。媒体原创模型/静态SVG；文字表独立可读，无外部图片。

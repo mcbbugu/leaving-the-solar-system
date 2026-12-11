@@ -1,0 +1,6 @@
+2026-12-11 LS-U016 actual V8 execution of serialized createContinuityLab(): PASS 131226 assertions.
+65536 binary 4x4 matrices: Hall condition and recursive matching independently compared to all 24 complete assignments.
+Cluster: {"rows":[7,7,8,8],"counts":[2,2,2,2],"assignment":[[1,0],[2,1],[3,2]],"hall":{"ok":false,"witness":7,"neighbors":3,"deficit":1},"credit":40}
+Spread: {"rows":[7,11,4,8],"counts":[2,2,2,2],"assignment":[[0,0],[1,1],[2,2],[3,3]],"hall":{"ok":true,"witness":0,"neighbors":0,"deficit":0}}
+Cluster after assumed training: {"rows":[7,7,12,8],"counts":[2,2,3,2],"assignment":[[0,0],[1,1],[2,2],[3,3]],"hall":{"ok":true,"witness":0,"neighbors":0,"deficit":0},"credit":60}
+Old suite, browser and assistive technology not rerun.
