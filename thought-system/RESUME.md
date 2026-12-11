@@ -1,13 +1,13 @@
 # RESUME · 固定恢复入口
 
-2026-12-11。PTS 0.5.4 / CCP 2.0；本轮上游main 3f400f157d576dcd80f26a6c1f48c96124e2c8ae（identical）。继承KA/ODC/CYM/RMW五级/RCRM/CER/MTR/RCC/按需CRA/AR/PER/CCP、中文及父问题返回；[本书适配](README.md)。
+2026-12-11。PTS 0.5.4 / CCP 2.0；本轮上游main 1fd4ae6a30ddab0a941328d84b763ad66a72fe40（较3f400f1仅上游BookFn文献审查/恢复记录变化，无架构机制更新）。继承KA/ODC/CYM/RMW五级/RCRM/CER/MTR/RCC/按需CRA/AR/PER/CCP、中文及父问题返回；[本书适配](README.md)。
 
-当前检查点 LS-U021 reviewed / Q021，输入main 90154804c21723f49f31a755e8f231d1cafb0d67。[正文](../chapters/021-first-infrastructure.md)、[注125–130](research/LS-U021-notes.md)、[计算](../calculations/LS-U021.cjs)、[审查](reviews/LS-U021-review.md)、[媒体](../media/README.md)同一提交；实际接受以远端HEAD/树复验为准。21份未出版工作稿（非正式章界），21项交互、31张SVG（6幅独立静态图）。4项JPEG未离线归档，U014原候选完整原文未取回，浏览器/辅助技术/独立读者未验收；旧全套测试未重跑。博客未接入本书、无发布授权。查[CONTINUITY](CONTINUITY.md)、[THOUGHT_GRAPH](THOUGHT_GRAPH.md)、[arguments](arguments.md)、[questions](questions.md)。
+当前检查点 LS-Q019-04 reviewed（有界组合审查，非ChapterFn/PartFn/BookFn终验），输入main 9fde1298e9eee7c377a53f40d84dd347ddbea187。[审查](reviews/LS-Q019-04-composition-review.md)、[旧组合审查](reviews/LS-Q019-01-composition-review.md)、[大纲](OUTLINE.md)。最后正文仍LS-U021；21份未出版工作稿（非正式章界）、21项交互、31张SVG（6幅独立静态图）不变。4项JPEG未离线归档、U014原候选完整原文缺失、旧全套未重跑、浏览器/辅助技术/独立读者未验收；U020会话交互尚未编入离线交互实验。博客未接入本书、无发布授权。查[CONTINUITY](CONTINUITY.md)、[THOUGHT_GRAPH](THOUGHT_GRAPH.md)、[arguments](arguments.md)、[questions](questions.md)。
 
-局部结果：Philae真实着陆/受光/唤醒与通信门槛（约5.5/19W、−45°C及几何）、Ingenuity部署首夜自供能/热控、MAPLE有限在轨传能实验、LunaGrid-Lite月面技术示范设计，均不证明星际设施。自行规定两设备已部署，30个24h周期10W连续服务，无其他供电；60W源端、效率.8、8h源窗口/6h接收窗口可重叠6h或2h，交付288/96Wh（需求240Wh）；固定单窗口、空储能从窗口开始、无损无限功率、允许弃能：qh≥PT且接收侧B≥P(T−h)为必要充分，h≥5h、6h需180Wh。真实时序/损耗/预充/多段另建。2667项实例断言通过；未复现实验或证真实部署/链路/寿命。Q021有界支撑达到；章部书终验open。
+组合结果：21个正文blob核对，U001–016与Q019-01一致，继承先前已审范围；U001全篇、U017–021定向组合复核。第四自然论证簇（任务路线与跨时空认识/物理能力交接）出现，前三簇职责保留，不冻结章界。U019的121年名义轨迹明确还依赖1280 km/s残余速度吸收假设，未来修订需在首次数字处说明；U018固定端点报告时序不能直接用于飞掠继续远离后的全链路；U021已部署理想电站不能拼接U019名义帆船或U020集群。真实共同可行域、资源、部署、寿命、科学证据与文明持续仍open。抽核2017原刊、NASA/ESA任务/技术HTML、2025 NASA架构白皮书文本（截图失败）和系统工程HTML。未新增正文或模型，不将审查当科学增量。全书核心问题的更高优先缺口为目标与竞争路线：为何需要跨恒星？
 
-下一原子任务 **LS-Q019-04（回归父问题，新增路线簇组合审查）**：固定U017–021范围，恢复Q019-01的U001–016职责与限制、A51–65及相关原文/证据。比较飞掠、驻留、先遣认识、目的地物理服务、载人及长期延续之间的任务关系、时序/资源与证据接口，辨别实际阻断条件；检查U017–021自然逻辑边界及与前文的关系，按需要触发有界高层审查，选择下一真正影响全书核心问题的研究，而非重复能源或观测局部模型。先固定范围，不冻结目录、不预设成功路线或全书完成；如需重型读写按CCP拆分。
+下一原子任务 **LS-Q022（核心问题校准）**：恢复U001/A01–05、Q019-04、A30–35/A51–65与必要原文。以文明延续/降低可界定灾害风险为首个可反驳动机，比较地球、太阳系内分散、跨恒星分散的作用范围、相关风险、共同依赖、当地持续能力与可执行期限；先核真实自然灾害尺度与可靠性/风险研究，不虚构实际灾害概率，不将信息保存等同生命或文明延续。区分探索价值、风险分散与建立新生活条件，不预设离开必要、目标唯一或某路线可行；允许太阳系内竞争路线。获得具体目标—风险—路线条件即返回Q019，决定下一实质问题，不泛化灾难百科或一般哲学。必要高层审查按固定范围分块，不冻结大纲、不宣告全书完成。
 
 固定执行：KA/ODC/CYM整体边际判定、RMW五级/RCRM/CER/MTR/RCC/按需CRA/AR/PER/CCP及中文、父问题返回；每有效单元局部审查、原子提交与远端复验；必要媒体同批持久化；高层自然边界触发；每有效单元后及重型步骤前实际continue/narrow/handoff；5/3仅复核提示，不虚构容量。不设篇幅/目录/结论；不改旧正文、上游、其他著作，不发布博客或改可见性（另有明确作者授权再处理）。
 
-固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、依赖、CONTINUITY；读取mcbbugu/explorability-of-existence最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进，若无更新从LS-Q019-04继续；严格执行父问题返回、CYM、中文、CER/MTR/RCC，逐单元审查、原子提交并复验，不预设大纲/结论，不改上游/其他著作，不发布博客；达到迁移条件给完整交接指令。
+固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、依赖、CONTINUITY；读取mcbbugu/explorability-of-existence最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进，若无更新从LS-Q022继续；严格执行父问题返回、CYM、中文、CER/MTR/RCC，逐单元审查、原子提交并复验，不预设大纲/结论，不改上游/其他著作，不发布博客；达到迁移条件给完整交接指令。
