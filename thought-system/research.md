@@ -63,3 +63,7 @@
 ## LS-U013（2026-12-11）
 
 [注78–83](research/LS-U013-notes.md)与[正文](../chapters/013-ecosystem-recovery.md)。KA：实际查Garcia-Gragera等2021 Frontiers原刊HTML液相与讨论段（L525、562–582），六天恢复、负荷1740→1400 N-ppm/d、最大辐照度285 W/m²、110日供氧；核Andrews 1968 Wiley摘要、2004硝化抑制原刊检索摘要、DWSIM Haldane函数HTML及Frossard等2024 ETH机构摘要。未分析PDF正文/图表或原始数据。独立单库存模型及根、符号、RK4与分流上界复算，不拟合实验。下一Q016核跨代活体及功能延续。
+
+## LS-U014（2026-12-11）
+
+[注84–90](research/LS-U014-notes.md)与[恢复重建正文](../chapters/014-preserving-and-continuing-life.md)。核2020/2026长期种子保存HTML，2017长时演化作者稿HTML，2005海草实验HTML方法及结果，2024等位基因变化与2014保护建议原刊摘要；Wright1931仅原刊身份，未分析PDF，独立二项抽样公式与变规模乘积。下一Q017人口学等。

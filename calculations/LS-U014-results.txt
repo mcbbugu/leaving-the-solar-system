@@ -1,0 +1,8 @@
+2026-12-11 LS-U014 actual V8 execution of createGeneticsLab() and checks() in same serialized source: PASS 488 assertions.
+50 0.3660323412732292
+100 0.6057704364907279
+500 0.9047921471137089
+1000 0.9512175302423342
+constant 0.6057704364907279
+with bottleneck 0.38134084098960996
+Old test suite and browser/assistive technology not rerun.

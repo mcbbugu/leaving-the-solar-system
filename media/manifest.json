@@ -335,6 +335,23 @@
       },
       "caption": "改变持续负荷与一次性物质冲击，比较稳定低平衡、不稳定分界及16天库存轨迹。",
       "limitations": "固定容积、有效生物量及其他条件，单一待处理库存，Haldane型假设速率。输入来自系统内其他库，产物另计；非MELiSSA拟合，不预测真实浓度、毒性、安全或长期无限积累。"
+    },
+    {
+      "id": "genetic-continuity",
+      "unit": "LS-U014",
+      "chapter": "chapters/014-preserving-and-continuing-life.md",
+      "evidence": "thought-system/research/LS-U014-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/genetic-continuity.js",
+      "interactive": "media/labs/index.html#genetic-continuity",
+      "fallback": "media/figures/genetic-continuity.svg",
+      "defaults": {
+        "ne": 100,
+        "generations": 100,
+        "bottleneck": 10
+      },
+      "caption": "理想中性模型中恒定有效大小与开头瓶颈后规模恢复的预期杂合度",
+      "limitations": "理想二倍体Wright–Fisher抽样；中性位点，无突变、迁入、选择；世代互不重叠。展示预期杂合度相对初值，不是物种存活概率、实际人数、等位基因数或功能可靠性。瓶颈在最初若干代，之后恢复到常态有效大小，未使用种质补充。所有数值均为假设，非实际飞船设计。"
     }
   ],
   "externalImages": [
@@ -399,5 +416,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U013"
+  "latestMediaUnit": "LS-U014"
 }

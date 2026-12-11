@@ -1,0 +1,25 @@
+"use strict";
+const LSGeneticsLab=(function createGeneticsLab(){
+ const lab={id:"genetic-continuity",unit:"LS-U014",title:"18 · 种群规模恢复之后，遗传多样性会回来吗？",intro:"比较恒定有效大小与经历短期瓶颈的理想种群。两者在瓶颈之后拥有相同有效大小，但可能有不同的遗传多样性历史。",controls:[{key:"ne",label:"常态有效大小",min:10,max:1000,step:10,value:100,unit:"（二倍体）"},{key:"generations",label:"经历世代",min:0,max:200,step:1,value:100,unit:"代"},{key:"bottleneck",label:"开头有效大小10的瓶颈时长",min:0,max:10,step:1,value:10,unit:"代"}],note:"理想二倍体Wright–Fisher抽样；中性位点，无突变、迁入、选择；世代互不重叠。展示预期杂合度相对初值，不是物种存活概率、实际人数、等位基因数或功能可靠性。瓶颈在最初若干代，之后恢复到常态有效大小，未使用种质补充。所有数值均为假设，非实际飞船设计。"};
+ function retention(n,t){if(!Number.isInteger(n)||n<1||!Number.isInteger(t)||t<0)throw Error("integer domain");return (1-1/(2*n))**t}
+ function normalize(raw={}){return Object.fromEntries(lab.controls.map(c=>{let v=Number(raw[c.key]??c.value);return[c.key,Math.round(Math.min(c.max,Math.max(c.min,Number.isFinite(v)?v:c.value)))]}))}
+ function compute(raw={}){const p=normalize(raw),m=Math.min(p.generations,p.bottleneck),t=p.generations,constant=retention(p.ne,t),withBottleneck=retention(10,m)*retention(p.ne,t-m);return{...p,m,constant,withBottleneck,reference:[50,100,500,1000].map(n=>({n,ratio:retention(n,t)})),points:Array.from({length:t+1},(_,i)=>({i,constant:retention(p.ne,i),withBottleneck:retention(10,Math.min(i,m))*retention(p.ne,Math.max(0,i-m))}))}}
+ const pct=x=>(100*x).toFixed(2)+"%";
+ function render(raw={}){const d=compute(raw),x=i=>78+620*i/Math.max(d.generations,1),y=v=>270-206*v,txt=(a,b,s,anchor="start",size=13)=>`<text x="${a}" y="${b}" fill="#26364b" text-anchor="${anchor}" font-size="${size}" font-family="sans-serif">${s}</text>`,line=(a,b,c,e,col="#d0dbe4",dash="")=>`<line x1="${a}" y1="${b}" x2="${c}" y2="${e}" stroke="${col}" ${dash?`stroke-dasharray="${dash}"`:""}/>`,path=(key,col,dash="")=>`<polyline fill="none" stroke="${col}" stroke-width="3" ${dash?`stroke-dasharray="${dash}"`:""} points="${d.points.map(p=>x(p.i)+","+y(p[key])).join(" ")}"/>`;
+ let g=txt(30,32,"预期杂合度：历史留下的差异","start",19);
+ for(const v of [0,.25,.5,.75,1])g+=line(78,y(v),698,y(v))+txt(66,y(v)+4,Math.round(v*100)+"%","end");
+ if(d.m>0)g+=`<rect x="78" y="64" width="${x(d.m)-78}" height="206" fill="#e7d6b4" opacity=".42"/>`;
+ g+=path("constant","#326d9d")+path("withBottleneck","#a16d32","7 4");
+ g+=`<circle cx="${x(d.generations)}" cy="${y(d.constant)}" r="4" fill="#326d9d"/><circle cx="${x(d.generations)}" cy="${y(d.withBottleneck)}" r="4" fill="#a16d32"/>`;
+ g+=txt(78,290,"0代")+txt(698,290,d.generations+"代","end")+line(85,312,115,312,"#326d9d")+txt(124,316,"恒定 "+d.ne+"："+pct(d.constant))+line(390,312,420,312,"#a16d32","7 4")+txt(429,316,"瓶颈 "+d.m+" 代："+pct(d.withBottleneck))+txt(30,350,"预期值；不代表实际生存率。瓶颈有效大小10，随后恢复；无新遗传输入。");
+ const figure=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 372" role="img" aria-labelledby="title desc"><title id="title">恒定有效大小与经历瓶颈的预期杂合度</title><desc id="desc">纵轴为初始杂合度比例，横轴为世代。实线恒定有效大小${d.ne}，虚线在前${d.m}代有效大小为10，之后恢复至${d.ne}。终点分别为${pct(d.constant)}与${pct(d.withBottleneck)}。不是存活率。</desc><rect width="760" height="372" rx="10" fill="#faf9f6"/>${g}</svg>`;
+ const metrics=[["恒定有效大小",pct(d.constant)],["经历瓶颈后",pct(d.withBottleneck)],...d.reference.map(a=>["恒定有效大小 "+a.n,pct(a.ratio)])];return{data:d,figure,metrics,summary:metrics.map(x=>x.join("：")).join("；")}}
+ function install(M){if(M.byId[lab.id])return M;M.labs.push(lab);M.byId[lab.id]=lab;const C=M.compute,R=M.render;M.compute=(id,raw)=>id===lab.id?compute(raw):C(id,raw);M.render=(id,raw)=>id===lab.id?render(raw):R(id,raw);return M}
+ function checks(){let count=0;const ok=(b,m)=>{if(!b)throw Error(m);count++},near=(a,b)=>Math.abs(a-b)<1e-12;
+ for(const n of [10,50,100,500,1000])for(const t of [0,1,10,25,100,200])for(const b of [0,1,5,10]){const d=compute({ne:n,generations:t,bottleneck:b});let a=1,c=1;for(let i=0;i<t;i++){a*=1-1/(2*n);c*=1-1/(2*(i<b?10:n))}ok(near(d.constant,a)&&near(d.withBottleneck,c),"independent recurrence");ok(d.withBottleneck<=d.constant+1e-12&&d.withBottleneck>0&&d.constant<=1,"bounds");ok(d.points.length===t+1&&near(d.points.at(-1).withBottleneck,c),"trace");ok(!/NaN|Infinity|undefined/.test(render({ne:n,generations:t,bottleneck:b}).figure),"finite SVG")}
+ for(const [n,v] of [[50,.3660323412732292],[100,.6057704364907279],[500,.9047921471137089],[1000,.9512175302423343]])ok(near(retention(n,100),v),"100 generation reference");
+ const d=compute();ok(near(d.withBottleneck,.38134084098960996),"bottleneck default");ok(compute({ne:NaN}).ne===100,"NaN");ok(compute({generations:0}).withBottleneck===1,"zero");let stub={labs:[],byId:{},compute:id=>"old:"+id,render:id=>"old:"+id};install(stub);install(stub);ok(stub.labs.length===1&&stub.compute("old")==="old:old"&&stub.render(lab.id).figure===render().figure,"integration");return count}
+ return {lab,retention,compute,render,install,checks}
+})();
+if(typeof module!=="undefined"&&module.exports)module.exports=LSGeneticsLab;
+if(typeof globalThis!=="undefined"&&globalThis.LSModels)LSGeneticsLab.install(globalThis.LSModels);

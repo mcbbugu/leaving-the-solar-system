@@ -9,6 +9,7 @@ require("./repair-continuity.js").install(M);
 require("./factory-restart.js").install(M);
 require("./carbon-loop.js").install(M);
 require("./ecosystem-recovery.js").install(M);
+require("./genetic-continuity.js").install(M);
 const dir=path.resolve(__dirname,"../figures");fs.mkdirSync(dir,{recursive:true});
 for(const l of M.labs)fs.writeFileSync(path.join(dir,l.id+".svg"),M.render(l.id).figure+"\n");
 for(const [id,svg] of Object.entries(M.extra()))fs.writeFileSync(path.join(dir,id+".svg"),svg+"\n");
