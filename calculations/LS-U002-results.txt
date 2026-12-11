@@ -1,0 +1,13 @@
+{
+  "D": 4.24,
+  "roundTrip": 8.48,
+  "shipment": 42.4,
+  "reactive": 46.64,
+  "waterLoss10y": 292.2000000000003,
+  "waterWithoutRecovery": 14610,
+  "rows": [
+    {"arrival_day": 2, "minimum": 0.5, "final": 0.5},
+    {"arrival_day": 4, "minimum": -1.5, "final": 0.5}
+  ]
+}
+PASS: standard JS runtime assertions checked.

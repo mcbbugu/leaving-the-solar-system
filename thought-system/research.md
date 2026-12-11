@@ -15,3 +15,7 @@
 有界检索词组：Voyager heliopause interstellar plasma Oort cloud boundary；Voyager 1/2 plasma density 2013/2019；NASA Oort cloud facts；Oort cloud galactic tides stellar encounters 2026；NASA Voyager speed；JPL astrodynamic parameters；OpenStax escape velocity；NASA Proxima Centauri；IMAP mission。参考来源及确切范围见引注。2026综述用于核对仍有研究的不确定性而非“越新越真”。原刊多为摘要，未宣称系统综述或原始仪器数据复分析。
 
 待补领域随Q004进入：航天任务工程及可靠性、热力学和能量收支、生命支持的物质流与损耗、星际通信延迟、计算载体及维修、人口/社会维持、环境/资源与伦理；跨域关系须有实际推论职责。推进方案与相对论高速模型并非首单元证成所需，不预设未来章节。
+
+## LS-U002（2026-12-11）
+
+[注13–17及核查范围](research/LS-U002-notes.md)；[正文](../chapters/002-conditions-and-deadlines.md)。实际KA：NASA ISS 2023水回收实测（官方HTML）；Lynch等2026 ECLSS质量权衡（原始会议论文NTRS摘要）；NASA 2025通信延迟研究与Vera演讲摘要；2026 DTN运行说明（官方HTML）；库存守恒与固定端点因果模型（JS数值验证）。检索词 ISS 98% water recovery, life support spares logistics, deep space Earth Independent Operations communication delay, NTRS minimum-mass ECLSS, DTN. 无全文系统综述；不从有限案例外推全生态、自主或工程可行。能源、热、推进、材料/制造和社会维持待有界推进。2026 NASA太阳辐照度资料已初步定位：[Goddard TSI](https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/science)、[JPL inverse square](https://www.jpl.nasa.gov/edu/resources/lesson-plan/calculating-solar-power-in-space/)，仅作为Q005入口，不算当前能源论证完成。
