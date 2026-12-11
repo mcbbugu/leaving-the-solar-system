@@ -35,3 +35,7 @@
 ## LS-U006（2026-12-11）
 
 [注38–41](research/LS-U006-notes.md)与[正文](../chapters/006-propulsion-mass-feedback.md)。实际核NASA Dawn推进及航天器资料、NASA Glenn火箭方程与Basics of Space Flight、Oliver Jia-Richards 2026原刊HTML摘要及§1–2相关公式。研究已有电推进系统质量权衡，并独立核本书恒u的q及时间条件。未采用检索PDF或未核图中数字。真实能源质量/寿命、喷流损失、材料和实际轨迹未证；下一步Q009外部动量转移。
+
+## LS-U007（2026-12-11）
+
+[注42–48](research/LS-U007-notes.md)与[正文](../chapters/007-engine-left-behind.md)。实际KA：JAXA 2010 IKAROS官方HTML、OpenStax辐射压力及有限孔径衍射、Kipping 2017原刊§2.1和2018光行时勘误、Parkin 2018原刊及预印本摘要、Michaeli等2025原刊摘要、Sengupta等2026评估摘要/Highlights；另定位2026光帆稳定性理论摘要。未分析PDF或宣称全文通读。物理实证、理论模型、工程概念分开；独立复算光能动量关系和固定传播力积分上界，不作实际光学设计。下一Q010查星际气体与尘埃、高速材料损伤及统计不确定性。

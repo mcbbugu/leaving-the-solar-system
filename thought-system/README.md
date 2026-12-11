@@ -40,3 +40,5 @@
 
 
 2026-12-11 · 上游 679bedf5fe40d729585398990b3e2df68fa91573 新增[MTR多模态思想表达](https://github.com/mcbbugu/explorability-of-existence/blob/679bedf5fe40d729585398990b3e2df68fa91573/thought-system/reader-cognitive-resource-management.md)及[五级函数契约](https://github.com/mcbbugu/explorability-of-existence/blob/679bedf5fe40d729585398990b3e2df68fa91573/thought-system/structure-functions.md)。与本书LS-MEDIA-001既有持久化契约相容，合并执行：按真实理解困难选最小充分媒介，靠近原文锚点，实际核模型条件/边界与语义，重要信息不只靠颜色，可跳过、重置、静态替代；源码与证据相对路径持久化，不默认联网、记录读者或部署。无读者实测不得宣称收益，按实际成本可撤回，不新增架构层。见[U006审查](reviews/LS-U006-review.md)。不修改上游。
+
+2026-12-11 · LS-U007实际恢复上游 c0195e3b2de4b75c27fb0f90c38e7e3dc33a6f0b，与679bedf比较仅有上游书稿、审查和恢复记录变更，未发现架构规范更新。继续执行已有MTR/CER与CYM、RMW、CCP，见[审查](reviews/LS-U007-review.md)。

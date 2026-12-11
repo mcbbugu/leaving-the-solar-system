@@ -2,7 +2,7 @@
   "version": 1,
   "scope": "Leaving the Solar System only",
   "baseline": "ee542d94e9d84bf22e778dd69acec9ad8d663fc9",
-  "sourceVersion": "679bedf5fe40d729585398990b3e2df68fa91573",
+  "sourceVersion": "c0195e3b2de4b75c27fb0f90c38e7e3dc33a6f0b",
   "figures": [
     {
       "id": "travel",
@@ -210,6 +210,24 @@
       },
       "caption": "改变排气速度、系统单位功率质量和允许的累计推进时间，检验增大发电功率是否仍有解。",
       "limitations": "假设独立保留质量1吨、总速度增量600 km/s（加速与自带制动各300），恒排气速度、70%喷流效率、恒电功率，线性系统质量模型。无外部作用或分级、忽略储罐/额外能源质量与退化。累计开机时间不是总航程；不代表实际发动机或星际航线。"
+    },
+    {
+      "id": "beam-range",
+      "unit": "LS-U007",
+      "chapter": "chapters/007-engine-left-behind.md",
+      "evidence": "thought-system/research/LS-U007-notes.md",
+      "type": "interactive-with-static-fallback",
+      "source": "media/labs/beam-range.js",
+      "interactive": "media/labs/index.html#beam-range",
+      "fallback": "media/figures/beam-range.svg",
+      "defaults": {
+        "power": 1,
+        "scale": 1,
+        "mass": 1,
+        "ratio": 10
+      },
+      "caption": "改变假想光束的发射功率、耦合距离尺度和总质量，观察固定传播条件下的动能上界。",
+      "limitations": "固定惯性系，理想反射帆从静止出发，不回收反射光。假定截获比例上界 f=1（z≤L）、(L/z)²（z>L），L为抽象耦合尺度，非实际光学系统设计。忽略引力、指向、热、结构、制动与其他能量/动量交换。动能、速度均为上界而非轨迹预测。"
     }
   ],
   "externalImages": [
@@ -274,5 +292,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U006"
+  "latestMediaUnit": "LS-U007"
 }

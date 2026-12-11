@@ -23,3 +23,5 @@
 - [续稿：速度的代价](chapters/005-cost-of-speed.md)（LS-U005；动能、任务时长及抵达状态）
 
 - [续稿：为了抵达，必须留下些什么](chapters/006-propulsion-mass-feedback.md)（LS-U006；推进剂、功率及系统质量反馈）
+
+- [续稿：让发动机留在太阳系](chapters/007-engine-left-behind.md)（LS-U007；光压、传播耦合与动量交换）

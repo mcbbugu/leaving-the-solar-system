@@ -20,3 +20,6 @@
 
 
 2026-12-11 · LS-U006：输入main 1e8ec2f2ea3655dc32b55e9c8323c06bbefe3017、上游 679bedf5fe40d729585398990b3e2df68fa91573，恢复最新MTR及五级函数试行。回读U005及A15–17。[正文](../chapters/006-propulsion-mass-feedback.md)、[注38–41](research/LS-U006-notes.md)、[计算](../calculations/LS-U006-results.txt)、[审查](reviews/LS-U006-review.md)。实际核NASA Dawn/理想火箭方程及2026 Jia-Richards原刊HTML相关公式；恒排气速度的质量比、喷流能量、线性设备质量反馈及有限功率解严格时间条件；真实系统仍未证。新增第10项交互/第14张SVG，1004项断言（含971个整数排气速度样本），旧测试未重跑、浏览器/读者测试仍待完成。下一Q009外部动量及供能、传播和制动。旧书稿与其他著作、上游、博客不改。图像原始JPG归档缺口仍在。
+
+
+2026-12-11 · LS-U007：输入main 57c5ad55ba953685a0d72a28ba665445e743f69f、上游 c0195e3b2de4b75c27fb0f90c38e7e3dc33a6f0b；无架构条款更新，继承MTR/CER。恢复U006、A18–20及U005制动职责。[正文](../chapters/007-engine-left-behind.md)、[注42–48](research/LS-U007-notes.md)、[计算](../calculations/LS-U007-results.txt)、[审查](reviews/LS-U007-review.md)。实际核JAXA IKAROS、OpenStax、Kipping 2017原刊和2018勘误、Parkin 2018及2025/2026论文摘要/可见原文；单次反射累计能量与动量守恒，规定截获上界下的有限空间功积分，区别外部供能与动量、制动职责。新增第11项交互、第15张SVG；249项同源模型断言通过，未重跑旧测试或做浏览器/独立读者验收。Q009实际设施与制动仍open，下一Q010转入各种高速推进路线共通的星际介质风险。未改旧正文、上游、其他著作或博客。历史4张JPL原图仍未离线归档。

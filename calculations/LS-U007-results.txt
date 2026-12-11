@@ -1,0 +1,55 @@
+{
+  "default": {
+    "power": 1,
+    "scale": 1,
+    "mass": 1,
+    "ratio": 10,
+    "capture": 0.01,
+    "workFraction": 0.95,
+    "forceBound": 0.06671281903963042,
+    "distanceAU": 10,
+    "K_GWh": 0.5267272718270539,
+    "Kmax_GWh": 0.5544497598179515,
+    "vBound_kms": 61.58275925235899,
+    "vMax_kms": 63.18257780197194,
+    "requiredK_GWh": 12.500009387992682
+  },
+  "atOne": {
+    "power": 1,
+    "scale": 1,
+    "mass": 1,
+    "ratio": 1,
+    "capture": 1,
+    "workFraction": 0.5,
+    "forceBound": 6.671281903963041,
+    "distanceAU": 1,
+    "K_GWh": 0.27722487990897576,
+    "Kmax_GWh": 0.5544497598179515,
+    "vBound_kms": 44.67682958870146,
+    "vMax_kms": 63.18257780197194,
+    "requiredK_GWh": 12.500009387992682
+  },
+  "far": {
+    "power": 1,
+    "scale": 1,
+    "mass": 1,
+    "ratio": 100,
+    "capture": 0.0001,
+    "workFraction": 0.995,
+    "forceBound": 0.0006671281903963041,
+    "distanceAU": 100,
+    "K_GWh": 0.5516775110188618,
+    "Kmax_GWh": 0.5544497598179515,
+    "vBound_kms": 63.024423421998364,
+    "vMax_kms": 63.18257780197194,
+    "requiredK_GWh": 12.500009387992682
+  },
+  "photon": {
+    "K": 45000033796773.66,
+    "incident": 44991391232491730,
+    "reflected": 44946391198694960,
+    "efficiency": 0.0010001920937327158
+  },
+  "checks": 249
+}
+PASS: actual V8 execution of same model functions.
