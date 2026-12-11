@@ -57,3 +57,5 @@
 - [续稿：当文明不再只有一个故乡](chapters/022-more-than-one-home.md)（LS-U022；灾害作用范围、关键依赖及分散政策的条件性风险比较）
 
 - [续稿：如果宇宙不再威胁我们的生存](chapters/023-exploration-itself.md)（LS-U023；远程认识、近端实验与人的亲历）
+
+- [续稿：在别处造出一种可以生活的条件](chapters/024-conditions-for-living.md)（LS-U024；从资源与补给到可用的生活条件）
