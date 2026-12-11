@@ -16,8 +16,10 @@ BookFn-P2b reviewed：[审查](reviews/LS-BookFn-P2b-propulsion-medium-shield.md
 
 BookFn-P3a reviewed：[审查](reviews/LS-BookFn-P3a-repair-industry-ecology.md)，输入main c4f4cd8bca3765b8187ed297263fe2d88a7ca21d、上游ec19bcd469ca96d629de70b0222fe6cf8d5d8f8a（identical）。实际回读U010–013全文、注60–83/A30–41及四项媒体关键源码/manifest；核NASA Voyager/NIST/Jones、ESA制造、Owens/de Weck、Li2026摘要及机构书目、Biosphere2/NASA ECLSS/Wheeler、MELiSSA2021原刊、Andrews1968摘要、Frossard机构摘要，部分旧URL直开失败，未分析PDF/原始数据。18597项独立算术/RK4/枚举/积分断言，非旧全套或实证。U010 99.946%长期可用/53.01%连续/32.15%另设共因；U011恢复4/3/2日等；U012碳氧/边界通过。U013 3.605339天、7.210678mol N均为保守上界，7.22充分非必要；同指定历程积分约2.618145天/5.23629mol，回送需另核余量与功能时限。R1措辞必要修正，R2回送/整体恢复、R3 MELiSSA不同鼠组与短期容量、R4 ESA链接/认证边界、R5跨块术语候选未采纳；未改旧正文/媒体/正式引注。P3a有界返回。
 
-下一原子任务 **BookFn-P3b（U014–016 跨代生命、人口及知识能力）**：先核实际HEAD、上游及并行进度，固定U014–016正文blob，全文回读实际引注与A42起相关命题，核种质保存及实际遗传变化、有效群体/中性模型限制、跨代年龄人口结构和资源/照护、居民自主及生殖伦理、知识与并发岗位能力的时序/资格条件。明确U014重建稿及原候选缺失的来源边界，不虚构原始稿；定向核关键原始资料及必要复算、媒体限制。保留未证真实跨代生活和规范性结论，登记必要修订，P3b完成再转P4 U017–021/U025–026，随后P5全局终验准备；均未预设通过，不增加同构模型、不改历史正文或冻结目录。P1/P2/P3a候选待后续采纳，原4JPEG、U014候选缺失、U019残余速度条件、会话交互、旧套件、独立验收与伦理缺口保留。
+BookFn-P3b reviewed：[审查](reviews/LS-BookFn-P3b-generations-and-capability.md)，输入 main 8cf3eea76f0041f110e3456e8c54378b9faf71cb，上游 ec19bcd469ca96d629de70b0222fe6cf8d5d8f8a。实读 U014–016 全文、注84–102/A42–50 及相关媒体和模型。278 项独立算术/守恒/岗位核查；U015 第二配置 60 年普查低于 170 后 80 年再次超出；U016 核 AMOS 2026 正式版，限制为评定图像的特定在轨概念验证，不是普遍资格或诊疗证据。登记三项候选，未改原文；保留 U014 原逐字稿缺口、实际生殖/照护可行性及独立终验。跨单元以同一任务时段统合材料、生活资源、合格履职和独立验收。不增正文、引注、交互或图。
+ 
+下一原子任务 **BookFn-P4（U017–021、U025–026 路线与系统接口）**：核实际 HEAD、上游及并行；按必要负担分批回读，分别沿路线核能源、防护、维修、耗材、回传、建成条件与时间轴；只有确需跨代的任务继承 P3 的条件，不能并到所有路线。登记证据和修订候选，随后 P5 全局终验准备；不预设通过，不改旧正文、旧图或正式注号。原4JPEG、U014原候选缺失、U019残余速度、会话交互、旧套件及独立验收缺口保留。
 
 CCP §3.1：每单元复验后及重型步骤前实际continue/narrow/handoff；5/3仅复核提示，容量未知不虚构。读取实际最新HEAD及上游，缩小范围恢复；并发前移以最新状态为准。不改旧正文、上游、其他著作、公开可见性或博客；不冻结目录、设字数或提前宣告完结。ChapterFn/PartFn/BookFn终验open。
 
-固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、CONTINUITY；读取mcbbugu/explorability-of-existence实际最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进；若无更新，从BookFn-P3b继续，遵循父问题返回、CYM、中文、证据区分及RMW，逐单元审查、原子提交、复验，不预设大纲/结论、不改旧文或其他著作、不发布博客；达到迁移条件给完整交接指令。
+固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、CONTINUITY；读取mcbbugu/explorability-of-existence实际最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进；若无更新，从BookFn-P4继续，遵循父问题返回、CYM、中文、证据区分及RMW，逐单元审查、原子提交、复验，不预设大纲/结论、不改旧文或其他著作、不发布博客；达到迁移条件给完整交接指令。
