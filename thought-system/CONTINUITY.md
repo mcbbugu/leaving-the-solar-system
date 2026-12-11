@@ -119,3 +119,5 @@
 2026-12-12 · BookFn-P5e1 reviewed：[开篇连续阅读](reviews/LS-BookFn-P5e1-opening-read.md)。输入 cbd90696f2ec203e016c856774cddabec00fcede、上游 a79334cc4a3803e3922909016d8df8263faa9534；实读 U001–006，核五处相邻承接、26 正文 blob 和 P5a 现有 34 项的模拟应用。提出两项未采纳读取候选：固定太阳能模型的峰值储能随减速增加；澄清低速算例与两个百年条件。未修改正式稿、旧候选、媒体或博客；浏览器与独立读者未验。下一 U007–013，CCP narrow。
 
 2026-12-12 · BookFn-P5e2 reviewed：[巡航到生态恢复的连续阅读](reviews/LS-BookFn-P5e2-cruise-and-recovery-read.md)。输入 38d158da32938a8bda9198767ec117bd3fb452ea、上游 a79334cc4a3803e3922909016d8df8263faa9534。26 篇固定正文相符，实际读 U007–013 与相邻入口。两处候选：推进方式转巡航暴露；同一 MELiSSA 试验由连接转向故障恢复。不重复已有术语及来源提案；新旧候选皆未采纳，不改正文和博客。下一 U014–018，CCP narrow。
+
+2026-12-12 · BookFn-P5e3 reviewed：[跨代能力与先遣决策](reviews/LS-BookFn-P5e3-inheritance-and-decision-read.md)。固定输入 5c2ec34c101755ed399cac71facead0832395421、上游 a79334cc4a3803e3922909016d8df8263faa9534；26 篇正文 blob 一致，实读 U014–018 与邻接入口。保存两项待采纳候选：人员能力可由经验证替代办法承担，完整报告而非先遣飞船在约第23.13年追上后续飞船。未改原稿、既有候选、图和博客。下一 U019–021，CCP narrow。

@@ -50,8 +50,10 @@ BookFn-P5e1 reviewed（开篇连续阅读）：[报告](reviews/LS-BookFn-P5e1-o
 
 BookFn-P5e2 reviewed（巡航、维修与生态恢复连续阅读）：[报告](reviews/LS-BookFn-P5e2-cruise-and-recovery-read.md) · [两项阅读候选](../candidates/BookFn-P5e2-reading-candidates.json)。固定输入 38d158da32938a8bda9198767ec117bd3fb452ea、上游 a79334cc4a3803e3922909016d8df8263faa9534；核 26 篇正文 blob，实读 U007–013 及相邻 U006 末尾、U014 入口。两项未采纳候选分别衔接加速后的巡航风险、指明 U012/U013 使用同一 MELiSSA 试验；F01/E06 与新候选可顺序模拟。正文、旧候选、媒介与博客均不动。
 
-下一原子任务 **BookFn-P5e3**：恢复当前 HEAD 与作者并行状态，连续阅读 U014–018，核 U013 的固定参数边界怎样转成跨代生命、人口、履职能力、有限任务及先遣决策；只在实践上可能误读处登记候选，不重新做 P3b/P4a 的分块证据审查。P5d2b 真实浏览器、4 JPEG、历史会话交互、U014 原逐字稿和工程/独立终验仍待补。
+BookFn-P5e3 reviewed（跨代能力及先遣决策连续阅读）：[报告](reviews/LS-BookFn-P5e3-inheritance-and-decision-read.md) · [两项阅读候选](../candidates/BookFn-P5e3-reading-candidates.json)。输入 5c2ec34c101755ed399cac71facead0832395421、上游 a79334cc4a3803e3922909016d8df8263faa9534。26 篇固定正文一致；实读 U014–018 与 U013/U019 局部接缝。区分人员继任与已验替代办法，复算 U018 是报告末位在约第23.13年追上飞船而不是两船会合。新增两项未采纳阅读候选，E07 可先应用；旧稿、旧候选、媒体与博客不动。
+
+下一原子任务 **BookFn-P5e4a**：按实际 HEAD 和作者进度恢复，连续阅读 U019–021，核束缚轨道任务、观测净数据、当地设施在同一任务条件下如何接续，先保留现有证据审查与候选，再考虑是否有真正需要处理的阅读接口。后续 U022–026 与整合决策。真实浏览器、外链 4 JPEG、历史会话交互、U014 原逐字稿与工程/独立终验不视为完成。
 
 CCP §3.1：每单元复验后及重型步骤前实际continue/narrow/handoff；5/3仅复核提示，容量未知不虚构。读取实际最新HEAD及上游，缩小范围恢复；并发前移以最新状态为准。不改旧正文、上游、其他著作、公开可见性或博客；不冻结目录、设字数或提前宣告完结。ChapterFn/PartFn/BookFn终验open。
 
-固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、CONTINUITY；读取mcbbugu/explorability-of-existence实际最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进；若无更新，继续 BookFn-P5e3，遵循父问题返回、CYM、中文、证据区分及RMW，逐单元审查、原子提交、复验，不预设大纲/结论、不改旧文或其他著作、不发布博客；达到迁移条件给完整交接指令。
+固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、CONTINUITY；读取mcbbugu/explorability-of-existence实际最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进；若无更新，继续 BookFn-P5e4a，遵循父问题返回、CYM、中文、证据区分及RMW，逐单元审查、原子提交、复验，不预设大纲/结论、不改旧文或其他著作、不发布博客；达到迁移条件给完整交接指令。

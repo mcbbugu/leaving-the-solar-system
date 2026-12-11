@@ -1,0 +1,79 @@
+{
+  "status": "unadopted-reading-candidates",
+  "input": "5c2ec34c101755ed399cac71facead0832395421",
+  "upstream": "a79334cc4a3803e3922909016d8df8263faa9534",
+  "read": [
+    {
+      "path": "chapters/014-preserving-and-continuing-life.md",
+      "sha": "fb1bd2a0e6ee4d573ae88cc9dd2f92d373225cc7"
+    },
+    {
+      "path": "chapters/015-born-on-the-ship.md",
+      "sha": "0f75569ad4fd62e13b19de8954c3f774efb377cd"
+    },
+    {
+      "path": "chapters/016-inheriting-capabilities.md",
+      "sha": "00d742d3a0d342c57833653b125db3c87db6af0f"
+    },
+    {
+      "path": "chapters/017-what-to-take-with-us.md",
+      "sha": "e8076001713382ec184109e66e7e0a3adc89c974"
+    },
+    {
+      "path": "chapters/018-before-we-arrive.md",
+      "sha": "d23cd65de3fc1e05b7587867dc24683629df401c"
+    }
+  ],
+  "adjacent": [
+    {
+      "path": "chapters/013-ecosystem-recovery.md",
+      "sha": "e99613ff073f94b8486141bc31d597b79bcd7170"
+    },
+    {
+      "path": "chapters/019-common-design.md",
+      "sha": "85a6d09cee48f4afab130dbb853bed5603b25237"
+    }
+  ],
+  "edits": [
+    {
+      "id": "R-HANDOVER-01",
+      "path": "chapters/015-born-on-the-ship.md",
+      "before": "如果不能恢复这种能力，此前那座能够制造自己的工厂，就只在有限的人生中能够运转。",
+      "after": "如果关键操作仍依赖最初那批人，既无人接手，也没有经过验证的替代办法，再完备的工厂也可能随他们离开而失去生产能力。",
+      "reason": "传下去的是经验证的履职能力；不把最初的人类操作者或人对人培训硬写成唯一实现。",
+      "baseBlob": "0f75569ad4fd62e13b19de8954c3f774efb377cd"
+    },
+    {
+      "id": "R-PRECURSOR-01",
+      "path": "chapters/018-before-we-arrive.md",
+      "before": "从目标发出的信息，要再过2.12年才经过航程中点。因此，即便先遣器比后续飞船快一倍，也无法赶上后续飞船在中点处必须作出的决定。它们的相遇将发生在约第23.13年，距地球约2.31光年处。",
+      "after": "从目标返回的报告还要飞行2.12年才经过航程中点，而后续飞船此时已经越过中点。即使先遣器的航速是后续飞船的两倍，报告仍赶不上中点的决定。在这个理想算例里，报告的最后一位约在第23.13年追上后续飞船，距地球约2.31光年。",
+      "reason": "消除‘它们’可能被理解为两艘飞船的歧义；与正文的完整报告末位模型一致。",
+      "baseBlob": "d23cd65de3fc1e05b7587867dc24683629df401c"
+    }
+  ],
+  "checks": [
+    {
+      "id": "R-HANDOVER-01",
+      "unique": true,
+      "reverseExact": true,
+      "citationOrderUnchanged": true,
+      "composesWith": []
+    },
+    {
+      "id": "R-PRECURSOR-01",
+      "unique": true,
+      "reverseExact": true,
+      "citationOrderUnchanged": true,
+      "composesWith": [
+        "E07"
+      ]
+    }
+  ],
+  "idealizedTiming": {
+    "reportArrivalYears": 23.12727272727272,
+    "intersectionDistanceLy": 2.312727272727272,
+    "middleSignalYears": 23.32,
+    "middleShipYears": 21.2
+  }
+}
