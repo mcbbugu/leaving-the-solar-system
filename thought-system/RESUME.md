@@ -38,8 +38,10 @@ BookFn-P5c1 reviewed：[关键引注首组](reviews/LS-BookFn-P5c1-key-evidence.
 
 BookFn-P5c2 reviewed：[剩余高影响引注与交叉引用](reviews/LS-BookFn-P5c2-remaining-evidence.md)，输入main 360bfdd9711573d42932b8c91e1359f500811f0e、上游 a79334cc4a3803e3922909016d8df8263faa9534，26固定正文blob一致。实际核[157]正式书目及摘要（详情直开失败）、[67]ESA完整HTML、[23]JPL发射/着陆任务资料、[41]原刊可见式与近似范围、[44]2018更正、[48]Caltech正式记录/2024预印本、[63]NTRS摘要、[142]2026-11-23更正与现行原刊摘要、[143]2026原刊摘要/结果。未见推翻核心论证项；光力版本70fN/110W·cm⁻²与80fN/100W·cm⁻²分开，贝努更正仅相关胺定量、原文未采用其丰度；[63]/[142–143]映射有效。更新E14、新增E15/E16，现34项未采纳操作；10项blob/唯一锚点复核通过，模拟manifest可解析。非全部157引注原文终验，不改旧正文或发布；P5c有界返回。
 
-下一原子任务 **BookFn-P5d1（实际计算与离线媒体验收）**：固定实际HEAD与上游，盘点计算、测试、媒体源及可执行环境；实际运行可取得的计算与测试，记录输出、错误、模型默认及边界，核链接与文件存在性，不将静态检查或历史记录冒充本轮运行。按实际负担分组并持久化；继而P5d2媒体呈现和P5e连续阅读/修订整合。保留[15]修订全文、4JPEG、U014原逐字稿、历史交互及独立/真实工程缺口；不自动采纳34项候选、修改正文或发布博客。
+BookFn-P5d1a reviewed：[独立计算脚本实际验收](reviews/LS-BookFn-P5d1a-independent-calculations.md)，输入main 1450c01f91f1c6cc79deaab7c86d00abd47bf0e2，上游 a79334cc4a3803e3922909016d8df8263faa9534；26正文blob一致。Git直连DNS失败、固定归档无法取得，改由GitHub连接读取固定源码并本地重建验证12/12 blob；Python 3.13.5与Node 22.16.0实际运行U001–004、U019–026，12/12退出0且stderr空。8份stdout与历史blob一致，U002–004三份历史文本复验原blob并JSON精确相等（格式及PASS说明差异），U024断言通过且本身无输出。七份程序自报count共21429，另U024 3759断言；非全套、独立实验或真实工程验证。没有改旧结果、正文、正式注、媒体或34项待采纳操作。
+
+下一原子任务 **BookFn-P5d1b（共享模型与计算入口）**：核实际HEAD/并行状态及上游，取得media/labs/models.js与专用模块及test.cjs实际依赖，按大小分块恢复并核源码blob；实际执行剩余U005–016及U018共13个入口和共享测试，比较旧输出并记录失败。原12个不必重跑；若无法完整取得源或运行明确阻塞，不以静态检查/历史记录冒充本轮执行。随后P5d2媒体文件、链接、图生成与实际呈现可用性，P5e连续阅读/修订整合。保持作者采纳、结构、完成、发布决定；4JPEG、历史会话交互、U014原逐字稿、独立及真实工程缺口仍在。
 
 CCP §3.1：每单元复验后及重型步骤前实际continue/narrow/handoff；5/3仅复核提示，容量未知不虚构。读取实际最新HEAD及上游，缩小范围恢复；并发前移以最新状态为准。不改旧正文、上游、其他著作、公开可见性或博客；不冻结目录、设字数或提前宣告完结。ChapterFn/PartFn/BookFn终验open。
 
-固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、CONTINUITY；读取mcbbugu/explorability-of-existence实际最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进；若无更新，从BookFn-P5d1继续，遵循父问题返回、CYM、中文、证据区分及RMW，逐单元审查、原子提交、复验，不预设大纲/结论、不改旧文或其他著作、不发布博客；达到迁移条件给完整交接指令。
+固定恢复指令：继续《离开太阳系》。读取mcbbugu/leaving-the-solar-system实际最新main、thought-system/RESUME.md及必要原文、证据、CONTINUITY；读取mcbbugu/explorability-of-existence实际最新main的PTS与必要规范，按CCP 2.0 §3.1独立验收。以实际有效检查点推进；若无更新，从BookFn-P5d1b继续，遵循父问题返回、CYM、中文、证据区分及RMW，逐单元审查、原子提交、复验，不预设大纲/结论、不改旧文或其他著作、不发布博客；达到迁移条件给完整交接指令。
