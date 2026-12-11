@@ -72,3 +72,5 @@
 2026-12-11 · [BookFn-P3a](reviews/LS-BookFn-P3a-repair-industry-ecology.md)：U010–013有界审查，18597项独立核查；区分可用性、持续、恢复初态、物质可用性与完整库存恢复；候选未采纳。下一P3b U014–016，之后P4/P5按实际结果，不冻结章界或发布。
 
 2026-12-11 · [BookFn-P4a](reviews/LS-BookFn-P4a-mission-scout-braking.md)：U017–019有界审查，7222项独立核查，强化121年轨迹最终制动条件及86g质量分配，候选未采纳。P4b U020–021，P4c U025–026，P5全局终验准备依实际结果；不冻结目录或发布。
+
+2026-12-11 · [BookFn-P4b](reviews/LS-BookFn-P4b-science-and-infrastructure.md)：U020–021有界审查，1867项独立核查，保留观测/证据/服务边界及四处未采纳候选。P4c U025–026与路线综合，之后P5全局终验准备；不冻结目录或发布。
