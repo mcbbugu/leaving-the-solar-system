@@ -99,3 +99,7 @@
 ## LS-U022（2026-12-11）
 
 [注131–137](research/LS-U022-notes.md)、[正文](../chapters/022-more-than-one-home.md)、[审查](reviews/LS-U022-review.md)。实际核2010 Chicxulub摘要、2023 DART原刊HTML、2014 NRC在线书章§2.4.6/2.5、2021脱氧模型摘要及2015气候原刊HTML、NASA恒星演化HTML、2023超新星作者摘要与Chandra机构HTML、2021 Kovic摘要、2025 Jones NTRS摘要。若干直开失败，未分析PDF/PPTX或重跑真实模型。风险作用范围、地外保障实际生效和条件概率政策比较；10322项假想历程枚举及算术断言，不拟合现实风险。返回Q019-05探索动机。
+
+## LS-U023（2026-12-11）
+
+[注138–145](research/LS-U023-notes.md)、[正文](../chapters/023-exploration-itself.md)、[审查](reviews/LS-U023-review.md)。核JWST原刊/NASA、OpenStax理想瑞利判据、2018 NASA NIAC/TechPort、2026 SGL预印本摘要、2025 Bennu当前HTML摘要/2026后续HTML、Apollo任务记录、AEGIS官方实例及2017论文书目。未分析PDF或复现真实实验/反演；48项几何尺度与比例算术核查，区分科学证据、物理实验和亲历目的。下一Q019-06。

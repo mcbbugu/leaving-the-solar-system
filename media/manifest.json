@@ -542,6 +542,32 @@
       },
       "caption": "假想100历程的政策风险比较",
       "limitations": "纯假想等权重历程，不是实际统计或文明风险率；同期限末与成功判据，未评价全部伦理和成本。"
+    },
+    {
+      "id": "transit-knowledge",
+      "unit": "LS-U023",
+      "chapter": "chapters/023-exploration-itself.md",
+      "evidence": "thought-system/research/LS-U023-notes.md",
+      "type": "static",
+      "source": "media/figures/transit-knowledge.svg",
+      "fallback": "media/figures/transit-knowledge.svg",
+      "defaults": {},
+      "caption": "凌星光谱中的信息联系",
+      "limitations": "概念示意，非真实天体大小、数据或光路；通过大气的部分星光及参照观测用于光谱推断。"
+    },
+    {
+      "id": "solar-lens-observation",
+      "unit": "LS-U023",
+      "chapter": "chapters/023-exploration-itself.md",
+      "evidence": "thought-system/research/LS-U023-notes.md",
+      "type": "static",
+      "source": "media/figures/solar-lens-observation.svg",
+      "fallback": "media/figures/solar-lens-observation.svg",
+      "defaults": {
+        "focalDistanceAU": 650
+      },
+      "caption": "太阳引力透镜的远程观测位置",
+      "limitations": "概念示意，不按比例或真实光线追迹；650AU为2026研究算例，非实现的任务，图像需扫描校准与反演。"
     }
   ],
   "externalImages": [
@@ -606,5 +632,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U022"
+  "latestMediaUnit": "LS-U023"
 }

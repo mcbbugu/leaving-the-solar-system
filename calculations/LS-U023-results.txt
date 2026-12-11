@@ -1,0 +1,25 @@
+{
+  "count": 48,
+  "samples": [
+    {
+      "separationKm": 12742,
+      "diameterKm": 2.11239653301768
+    },
+    {
+      "separationKm": 1000,
+      "diameterKm": 26.91615662371128
+    },
+    {
+      "separationKm": 100,
+      "diameterKm": 269.1615662371128
+    }
+  ],
+  "nearMm": 6.71,
+  "focalLy": 0.010278129816383428,
+  "assumptions": {
+    "wavelengthNm": 550,
+    "distanceLy": 4.24,
+    "nearDistanceKm": 1000000,
+    "criterion": "ideal circular aperture, Rayleigh, small-angle"
+  }
+}
