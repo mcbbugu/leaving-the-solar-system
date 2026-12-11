@@ -87,3 +87,7 @@
 ## LS-U019（2026-12-11）
 
 [注114–119](research/LS-U019-notes.md)、[正文](../chapters/019-common-design.md)与[审查](reviews/LS-U019-review.md)。KA：2017 Heller/Hippke原刊检索HTML摘要及§2.2、3、5、Heller/Hippke/Kervella后续原刊摘要及meta §3.1，2026 Campbell等材料实验HTML方法/面密度/讨论，2018 Parkin、2017 Hoang等、2020 Messerschmitt等摘要。部分直开失败，未复算轨迹或核PDF/原始实验。独立名义面积质量、材料密度比及任务时窗账目，1346项V8断言通过；共同可行域未证。返回Q019-03。
+
+## LS-U020（2026-12-11）
+
+[注120–124](research/LS-U020-notes.md)、[正文](../chapters/020-first-interstellar-mission.md)、[审查](reviews/LS-U020-review.md)。核NASA新视野号2016官方HTML、2024 NIAC方案HTML及名单、2026 Eubanks预印本摘要、2023 Shuster原刊HTML摘要/通俗摘要/引言、2023 Messerschmitt预印本HTML§1–2。未分析PDF、复现论文或链路。独立2 AU时窗与仿射时空模型，2861项断言通过；不保证真实仪器或观测可辨识性。下一Q021目的地有限物理功能建立。

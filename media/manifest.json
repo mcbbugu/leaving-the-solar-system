@@ -435,6 +435,37 @@
       },
       "caption": "对数尺度：2017名义帆膜与2026波纹样品面密度",
       "limitations": "面积与面密度换算，不同光学/力学设计域，非可直接互换或真实放大证明。"
+    },
+    {
+      "id": "interstellar-swarm",
+      "unit": "LS-U020",
+      "chapter": "chapters/020-first-interstellar-mission.md",
+      "evidence": "thought-system/research/LS-U020-notes.md",
+      "type": "static",
+      "source": "media/figures/interstellar-swarm.svg",
+      "fallback": "media/figures/interstellar-swarm.svg",
+      "defaults": {},
+      "caption": "星际集群的多点观测与协同通信",
+      "limitations": "概念示意，非真实部署、轨迹或比例；位置为自绘布局，非实际网络。"
+    },
+    {
+      "id": "space-time-sampling",
+      "unit": "LS-U020",
+      "chapter": "chapters/020-first-interstellar-mission.md",
+      "evidence": "thought-system/research/LS-U020-notes.md",
+      "type": "static",
+      "source": "media/figures/space-time-sampling.svg",
+      "fallback": "media/figures/space-time-sampling.svg",
+      "defaults": {
+        "a": 10,
+        "b": 2,
+        "k": 2,
+        "v": 1,
+        "extraX": 0,
+        "extraT": 1
+      },
+      "caption": "同一航迹的相同记录与额外测点",
+      "limitations": "两个不同的仿射场分别为10+2x和10+2t；坐标归一化、无噪声，非实测辐射；额外测量/先验和实际误差可改变结论。"
     }
   ],
   "externalImages": [
@@ -499,5 +530,5 @@
       "usage": "Editorial/informational use, credit exactly as source; no endorsement. Recheck third-party and recognizable-person rules for commercial/promotional use."
     }
   ],
-  "latestMediaUnit": "LS-U019"
+  "latestMediaUnit": "LS-U020"
 }

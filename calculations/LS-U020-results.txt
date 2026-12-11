@@ -1,0 +1,13 @@
+{
+  "count": 2861,
+  "seconds": 4990.047838361564,
+  "minutes": 83.16746397269273,
+  "exampleSamePath": [
+    10,
+    12,
+    14
+  ],
+  "extraPointA": 10,
+  "extraPointB": 12,
+  "determinant": 1
+}

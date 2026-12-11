@@ -49,3 +49,5 @@
 - [续稿：在我们抵达之前，先认识那个世界](chapters/018-before-we-arrive.md)（LS-U018；先遣观测、因果时序及决策截止）
 
 - [续稿：抵达一颗恒星，需要多少条件同时成立？](chapters/019-common-design.md)（LS-U019；光引力制动、共同面密度预算与有限任务时窗）
+
+- [续稿：人类第一次抵达另一颗恒星，应该做什么？](chapters/020-first-interstellar-mission.md)（LS-U020；飞掠、集群与驻留的科学职责）
