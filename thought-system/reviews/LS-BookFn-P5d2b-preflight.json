@@ -1,0 +1,159 @@
+{
+  "parent": "593f12892fb5d41fe24fd2ac0eea00b0b45747b5",
+  "upstream": "a79334cc4a3803e3922909016d8df8263faa9534",
+  "browserTests": "not run",
+  "fixedManuscripts": 26,
+  "gitBlobs": [
+    {
+      "path": "chapters/001-meaning-of-leaving.md",
+      "sha": "399eff1775532a435da2a34b29191ed656243de6"
+    },
+    {
+      "path": "chapters/002-conditions-and-deadlines.md",
+      "sha": "5d493afc3613172afa261327722f934f4dd985d2"
+    },
+    {
+      "path": "chapters/014-preserving-and-continuing-life.md",
+      "sha": "fb1bd2a0e6ee4d573ae88cc9dd2f92d373225cc7"
+    },
+    {
+      "path": "chapters/015-born-on-the-ship.md",
+      "sha": "0f75569ad4fd62e13b19de8954c3f774efb377cd"
+    },
+    {
+      "path": "media/figures/population-momentum.svg",
+      "sha": "4bd85aa8944358a4d556ff2b207b6743396db476"
+    },
+    {
+      "path": "media/figures/signal.svg",
+      "sha": "0242a402ad058555d0fa58ab3e60760450648a9e"
+    },
+    {
+      "path": "media/figures/travel.svg",
+      "sha": "b1ce1d3a092981ae5359238a86eda09cfbd69bc8"
+    },
+    {
+      "path": "media/labs/app.js",
+      "sha": "b37490307e24b829d2be58c1e25159b452100ea2"
+    },
+    {
+      "path": "media/labs/beam-range.js",
+      "sha": "53f5ae81769a03b4d7e3cda61f62bf80d32a4341"
+    },
+    {
+      "path": "media/labs/carbon-loop.js",
+      "sha": "c451c2d507aecbfc635ce4e3fc03d95238b0fa5a"
+    },
+    {
+      "path": "media/labs/ecosystem-recovery.js",
+      "sha": "39076975d3b1d2e42ddbc4949c8b3e41c85ac681"
+    },
+    {
+      "path": "media/labs/factory-restart.js",
+      "sha": "e66b1d2b2365c86a3d4bb44d0c8448c6091a3305"
+    },
+    {
+      "path": "media/labs/genetic-continuity.js",
+      "sha": "57880168be6afb25fdbd2a16c6eddc6719c86394"
+    },
+    {
+      "path": "media/labs/index.html",
+      "sha": "91e73f36c4a5a6db2f702986b9c4d1366b48fa37"
+    },
+    {
+      "path": "media/labs/medium-exposure.js",
+      "sha": "65bae32cec5c08a813fbb94c978593a836c7bbb2"
+    },
+    {
+      "path": "media/labs/models.js",
+      "sha": "7e3345d2e6119ccdb56918a0e0995077477b0e4a"
+    },
+    {
+      "path": "media/labs/population-momentum.js",
+      "sha": "b411b5d5448e0e07071ac3b6f8ddbfb092e82522"
+    },
+    {
+      "path": "media/labs/propulsion-budget.js",
+      "sha": "520d718df77ba50ae8ffd1d29d25bbc1c938e2fb"
+    },
+    {
+      "path": "media/labs/repair-continuity.js",
+      "sha": "3ba417b2a0ed3444f8f3d2836a2dddd412be3fce"
+    },
+    {
+      "path": "media/labs/scout-decision.js",
+      "sha": "46605b1c9160023b9cb4013ee9cd79cf126b69da"
+    },
+    {
+      "path": "media/labs/shield-geometry.js",
+      "sha": "012cfa04fbd551016a47d4579dadd12cecc1c4d0"
+    },
+    {
+      "path": "media/labs/skill-continuity.js",
+      "sha": "a27dc5f098bf12dd010ed74837b489ab25c9c1a1"
+    },
+    {
+      "path": "media/labs/speed-cost.js",
+      "sha": "ab85fa71c3500a0b4e5dd460b6d99ca4cb01c98f"
+    },
+    {
+      "path": "media/labs/style.css",
+      "sha": "63aaba06851647c1d88492b7b47e854892856783"
+    },
+    {
+      "path": "thought-system/reviews/LS-BookFn-P1-sources.json",
+      "sha": "1c314ed5e143f26a827885341e088796a78a650b"
+    },
+    {
+      "path": "media/README.md",
+      "sha": "d412bb1a181b972056357a06e638cb815d23f628"
+    }
+  ],
+  "method": "Node vm; minimal fake DOM plus manually dispatched handlers and animation frames",
+  "runs": [
+    {
+      "reducedMotionStub": false,
+      "scripts": 15,
+      "labs": 21,
+      "travel": "17→1000→17 km/s",
+      "signal": "play 0→10, pause leaves 10, reset 100",
+      "population": "182.5→120→182.5",
+      "duplicateInlineSvgIds": {
+        "title": [
+          "genetic-continuity",
+          "population-momentum",
+          "skill-continuity",
+          "scout-decision"
+        ],
+        "desc": [
+          "genetic-continuity",
+          "population-momentum",
+          "skill-continuity",
+          "scout-decision"
+        ]
+      }
+    },
+    {
+      "reducedMotionStub": true,
+      "scripts": 15,
+      "labs": 21,
+      "travel": "17→1000→17 km/s",
+      "signal": "manual 100→50→100; no play",
+      "population": "182.5→120→182.5",
+      "duplicateInlineSvgIds": {
+        "title": [
+          "genetic-continuity",
+          "population-momentum",
+          "skill-continuity",
+          "scout-decision"
+        ],
+        "desc": [
+          "genetic-continuity",
+          "population-momentum",
+          "skill-continuity",
+          "scout-decision"
+        ]
+      }
+    }
+  ]
+}
