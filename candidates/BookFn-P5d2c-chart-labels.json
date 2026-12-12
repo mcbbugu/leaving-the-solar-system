@@ -1,0 +1,80 @@
+{
+  "status": "unadopted-media-only-not-in-P5f1",
+  "baseline": "f1dcf46f45c5e10387cf7e43cfe1e72643c9a570",
+  "production": "556a017872eed866415eb140527035754e4fa200",
+  "verification": "exact anchors, per-SVG label and description IDs, reversible; repaired render not executed",
+  "edits": [
+    {
+      "path": "media/labs/genetic-continuity.js",
+      "baseBlob": "57880168be6afb25fdbd2a16c6eddc6719c86394",
+      "before": "aria-labelledby=\"title desc\"",
+      "after": "aria-labelledby=\"genetic-continuity-chart-title\" aria-describedby=\"genetic-continuity-chart-desc\""
+    },
+    {
+      "path": "media/labs/genetic-continuity.js",
+      "baseBlob": "57880168be6afb25fdbd2a16c6eddc6719c86394",
+      "before": "<title id=\"title\">",
+      "after": "<title id=\"genetic-continuity-chart-title\">"
+    },
+    {
+      "path": "media/labs/genetic-continuity.js",
+      "baseBlob": "57880168be6afb25fdbd2a16c6eddc6719c86394",
+      "before": "<desc id=\"desc\">",
+      "after": "<desc id=\"genetic-continuity-chart-desc\">"
+    },
+    {
+      "path": "media/labs/population-momentum.js",
+      "baseBlob": "b411b5d5448e0e07071ac3b6f8ddbfb092e82522",
+      "before": "aria-labelledby=\"title desc\"",
+      "after": "aria-labelledby=\"population-momentum-chart-title\" aria-describedby=\"population-momentum-chart-desc\""
+    },
+    {
+      "path": "media/labs/population-momentum.js",
+      "baseBlob": "b411b5d5448e0e07071ac3b6f8ddbfb092e82522",
+      "before": "<title id=\"title\">",
+      "after": "<title id=\"population-momentum-chart-title\">"
+    },
+    {
+      "path": "media/labs/population-momentum.js",
+      "baseBlob": "b411b5d5448e0e07071ac3b6f8ddbfb092e82522",
+      "before": "<desc id=\"desc\">",
+      "after": "<desc id=\"population-momentum-chart-desc\">"
+    },
+    {
+      "path": "media/labs/skill-continuity.js",
+      "baseBlob": "a27dc5f098bf12dd010ed74837b489ab25c9c1a1",
+      "before": "aria-labelledby=\"title desc\"",
+      "after": "aria-labelledby=\"skill-continuity-chart-title\" aria-describedby=\"skill-continuity-chart-desc\""
+    },
+    {
+      "path": "media/labs/skill-continuity.js",
+      "baseBlob": "a27dc5f098bf12dd010ed74837b489ab25c9c1a1",
+      "before": "<title id=\"title\">",
+      "after": "<title id=\"skill-continuity-chart-title\">"
+    },
+    {
+      "path": "media/labs/skill-continuity.js",
+      "baseBlob": "a27dc5f098bf12dd010ed74837b489ab25c9c1a1",
+      "before": "<desc id=\"desc\">",
+      "after": "<desc id=\"skill-continuity-chart-desc\">"
+    },
+    {
+      "path": "media/labs/scout-decision.js",
+      "baseBlob": "46605b1c9160023b9cb4013ee9cd79cf126b69da",
+      "before": "aria-labelledby=\"title desc\"",
+      "after": "aria-labelledby=\"scout-decision-chart-title\" aria-describedby=\"scout-decision-chart-desc\""
+    },
+    {
+      "path": "media/labs/scout-decision.js",
+      "baseBlob": "46605b1c9160023b9cb4013ee9cd79cf126b69da",
+      "before": "<title id=\"title\">",
+      "after": "<title id=\"scout-decision-chart-title\">"
+    },
+    {
+      "path": "media/labs/scout-decision.js",
+      "baseBlob": "46605b1c9160023b9cb4013ee9cd79cf126b69da",
+      "before": "<desc id=\"desc\">",
+      "after": "<desc id=\"scout-decision-chart-desc\">"
+    }
+  ]
+}
